@@ -1,6 +1,5 @@
 package nightkosh.withered_lands.block;
 
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -28,8 +27,6 @@ public class Skull extends Block {
 
     private static final VoxelShape SHAPE = Block.box(3, 0, 3, 13, 7, 13);
 
-    private static final MapCodec<Skull> CODEC = simpleCodec(Skull::new);
-
     public Skull(Properties properties) {
         super(properties);
 
@@ -42,14 +39,8 @@ public class Skull extends Block {
                 .setId(id)
                 .sound(SoundType.BONE_BLOCK)
                 .noCollision()
-                .pushReaction(PushReaction.DESTROY)
+                .pushReaction(PushReaction.POPPED)
                 .strength(0.1F, 0));
-    }
-
-    @Nonnull
-    @Override
-    protected MapCodec<? extends Skull> codec() {
-        return CODEC;
     }
 
     @Override

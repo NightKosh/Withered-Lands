@@ -5,8 +5,7 @@
     {
       "type": "withered_lands:hollow_stalker",
       "weight": 20,
-      "minCount": 1,
-      "maxCount": 1
+      "count": 1
     }
   ]
 }

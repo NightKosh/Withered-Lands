@@ -20,14 +20,20 @@
         {
           "type": "withered_lands:slime_molten",
           "weight": 200,
-          "minCount": 7,
-          "maxCount": 10
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 10
+          }
         },
         {
           "type": "withered_lands:bat_blazing",
           "weight": 100,
-          "minCount": 5,
-          "maxCount": 10
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 5,
+            "max_inclusive": 10
+          }
         }
       ]
     }

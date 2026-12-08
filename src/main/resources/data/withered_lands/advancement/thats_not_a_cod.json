@@ -1,9 +1,15 @@
 {
   "parent": "withered_lands:somethings_wrong",
   "display": {
-    "icon": { "id": "minecraft:cod" },
-    "title": { "translate": "advancement.withered_lands.thats_not_a_cod" },
-    "description": { "translate": "advancement.withered_lands.thats_not_a_cod.desc" },
+    "icon": {
+      "id": "minecraft:cod"
+    },
+    "title": {
+      "translate": "advancement.withered_lands.thats_not_a_cod"
+    },
+    "description": {
+      "translate": "advancement.withered_lands.thats_not_a_cod.desc"
+    },
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": true,
@@ -13,43 +19,37 @@
   "criteria": {
     "withered_lands:minnow": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:minnow"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:minnow"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:piranha": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:piranha"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:piranha"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:pike": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:pike"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:pike"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

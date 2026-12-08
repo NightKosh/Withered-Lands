@@ -3,25 +3,23 @@
   "pools": [
     {
       "rolls": 1,
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance_with_enchanted_bonus",
-          "enchantment": "minecraft:looting",
-          "unenchanted_chance": 0.3,
-          "enchanted_chance": {
-            "type": "minecraft:linear",
-            "base": 0.2,
-            "per_level_above_first": 0.1
-          }
-        }
-      ],
       "entries": [
         {
           "weight": 30,
           "type": "item",
           "name": "withered_lands:bat_wing"
         }
-      ]
+      ],
+      "condition": {
+        "enchantment": "minecraft:looting",
+        "unenchanted_chance": 0.3,
+        "enchanted_chance": {
+          "type": "minecraft:linear",
+          "base": 0.2,
+          "per_level_above_first": 0.1
+        },
+        "type": "minecraft:random_chance_with_enchanted_bonus"
+      }
     },
     {
       "rolls": 1,
@@ -30,7 +28,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:melon_seeds",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
@@ -38,7 +36,7 @@
                 "max": 1,
                 "min": 0
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             },
             {
               "count": {
@@ -47,7 +45,7 @@
                 "min": 0
               },
               "enchantment": "minecraft:looting",
-              "function": "minecraft:enchanted_count_increase"
+              "type": "minecraft:enchanted_count_increase"
             }
           ]
         }
@@ -60,7 +58,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:cocoa_beans",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
@@ -68,7 +66,7 @@
                 "max": 1,
                 "min": 0
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             },
             {
               "count": {
@@ -77,7 +75,7 @@
                 "min": 0
               },
               "enchantment": "minecraft:looting",
-              "function": "minecraft:enchanted_count_increase"
+              "type": "minecraft:enchanted_count_increase"
             }
           ]
         }

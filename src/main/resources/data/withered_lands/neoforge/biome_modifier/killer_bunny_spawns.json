@@ -24,8 +24,7 @@
     {
       "type": "withered_lands:killer_bunny",
       "weight": 5,
-      "minCount": 1,
-      "maxCount": 1
+      "count": 1
     }
   ]
 }

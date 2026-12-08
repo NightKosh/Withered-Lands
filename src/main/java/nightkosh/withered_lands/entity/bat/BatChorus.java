@@ -22,6 +22,8 @@ import nightkosh.withered_lands.entity.ADayMonster;
 
 import javax.annotation.Nonnull;
 
+import static net.minecraft.tags.BlockTags.*;
+
 /**
  * Withered Lands
  *
@@ -60,7 +62,7 @@ public class BatChorus extends AHostileBat {
 
                 var vec3 = entity.position();
                 var event = EventHooks.onItemConsumptionTeleport(entity, new ItemStack(Items.CHORUS_FRUIT), x, y, z);
-                if (!event.isCanceled() && entity.randomTeleport(event.getTargetX(), event.getTargetY(), event.getTargetZ(), true)) {
+                if (!event.isCanceled() && entity.randomTeleport(event.getTargetX(), event.getTargetY(), event.getTargetZ(), true, CONSUMABLE_DOES_NOT_TELEPORT_TO)) {
                     level.gameEvent(GameEvent.TELEPORT, vec3, GameEvent.Context.of(entity));
 
                     level.playSound(entity, entity.getX(), entity.getY(), entity.getZ(),

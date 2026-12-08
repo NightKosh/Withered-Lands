@@ -15,8 +15,7 @@
     {
       "type": "withered_lands:jellyfish_white",
       "weight": 30,
-      "minCount": 1,
-      "maxCount": 1
+      "count": 1
     }
   ]
 }

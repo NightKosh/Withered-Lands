@@ -16,8 +16,11 @@
     {
       "type": "withered_lands:piranha",
       "weight": 60,
-      "minCount": 3,
-      "maxCount": 7
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 3,
+        "max_inclusive": 7
+      }
     }
   ]
 }

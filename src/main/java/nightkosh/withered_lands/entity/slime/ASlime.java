@@ -62,7 +62,7 @@ public abstract class ASlime extends Slime {
     }
 
     @Override
-    protected boolean isDealsDamage() {
+    protected boolean canDealDamage() {
         return this.isEffectiveAi();
     }
 

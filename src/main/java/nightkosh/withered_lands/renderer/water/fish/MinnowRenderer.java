@@ -41,10 +41,10 @@ public class MinnowRenderer extends MobRenderer<Minnow, LivingEntityRenderState,
     protected void setupRotations(LivingEntityRenderState state, @Nonnull PoseStack poseStack, float bodyRot, float scale) {
         super.setupRotations(state, poseStack, bodyRot, scale);
         float f = 4.3F * Mth.sin(0.6F * state.ageInTicks);
-        poseStack.mulPose(Axis.YP.rotationDegrees(f));
+        poseStack.rotate(Axis.YP.rotationDegrees(f));
         if (!state.isInWater) {
             poseStack.translate(0.1F, 0.1F, -0.1F);
-            poseStack.mulPose(Axis.ZP.rotationDegrees(90));
+            poseStack.rotate(Axis.ZP.rotationDegrees(90));
         }
     }
 

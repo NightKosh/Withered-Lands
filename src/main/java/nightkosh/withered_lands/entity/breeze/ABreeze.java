@@ -60,9 +60,9 @@ public abstract class ABreeze extends ADayMonster {
             BreezeAi.SENSOR_TYPES,
             BreezeAi::getActivities);
 
-    private static final ProjectileDeflection PROJECTILE_DEFLECTION = (projectile, entity, randomSource) -> {
+    private static final ProjectileDeflection PROJECTILE_DEFLECTION = (projectile, entity, randomSource, hitDirection) -> {
         entity.level().playSound(null, entity, SoundEvents.BREEZE_DEFLECT, entity.getSoundSource(), 1, 1);
-        ProjectileDeflection.REVERSE.deflect(projectile, entity, randomSource);
+        ProjectileDeflection.REVERSE.deflect(projectile, entity, randomSource, hitDirection);
     };
 
     public ABreeze(EntityType<? extends ABreeze> entityType, Level level) {

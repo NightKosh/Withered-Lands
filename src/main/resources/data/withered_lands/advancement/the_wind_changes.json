@@ -1,9 +1,15 @@
 {
   "parent": "withered_lands:friendly_fire",
   "display": {
-    "icon": { "id": "minecraft:wind_charge" },
-    "title": { "translate": "advancement.withered_lands.the_wind_changes" },
-    "description": { "translate": "advancement.withered_lands.the_wind_changes.desc" },
+    "icon": {
+      "id": "minecraft:wind_charge"
+    },
+    "title": {
+      "translate": "advancement.withered_lands.the_wind_changes"
+    },
+    "description": {
+      "translate": "advancement.withered_lands.the_wind_changes.desc"
+    },
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": true,
@@ -13,57 +19,49 @@
   "criteria": {
     "withered_lands:thunderstorm": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:thunderstorm"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:thunderstorm"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:blizzard": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:blizzard"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:blizzard"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:sand_devil": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:sand_devil"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:sand_devil"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:dirge_gale": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:dirge_gale"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:dirge_gale"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

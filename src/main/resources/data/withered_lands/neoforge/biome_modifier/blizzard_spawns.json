@@ -20,8 +20,7 @@
     {
       "type": "withered_lands:blizzard",
       "weight": 13,
-      "minCount": 1,
-      "maxCount": 1
+      "count": 1
     }
   ]
 }

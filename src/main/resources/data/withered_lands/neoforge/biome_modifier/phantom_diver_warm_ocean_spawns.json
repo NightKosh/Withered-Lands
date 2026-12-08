@@ -7,8 +7,7 @@
     {
       "type": "withered_lands:phantom_diver",
       "weight": 10,
-      "minCount": 1,
-      "maxCount": 1
+      "count": 1
     }
   ]
 }

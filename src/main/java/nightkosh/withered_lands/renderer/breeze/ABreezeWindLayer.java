@@ -36,7 +36,7 @@ public abstract class ABreezeWindLayer extends RenderLayer<BreezeRenderState, En
         nodeCollector.order(1)
                 .submitModel(this.model, state, poseStack, rendertype, packedLight,
                         OverlayTexture.NO_OVERLAY, -1, null,
-                        state.outlineColor, null);
+                        state.outlineColor);
     }
 
     private float xOffset(float tickCount) {

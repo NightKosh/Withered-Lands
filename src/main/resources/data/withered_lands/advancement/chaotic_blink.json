@@ -1,9 +1,15 @@
 {
   "parent": "withered_lands:kamikaze",
   "display": {
-    "icon": { "id": "minecraft:ender_pearl" },
-    "title": { "translate": "advancement.withered_lands.chaotic_blink" },
-    "description": { "translate": "advancement.withered_lands.chaotic_blink.desc" },
+    "icon": {
+      "id": "minecraft:ender_pearl"
+    },
+    "title": {
+      "translate": "advancement.withered_lands.chaotic_blink"
+    },
+    "description": {
+      "translate": "advancement.withered_lands.chaotic_blink.desc"
+    },
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": true,
@@ -13,15 +19,13 @@
   "criteria": {
     "withered_lands:bat_chorus": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:bat_chorus"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:bat_chorus"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

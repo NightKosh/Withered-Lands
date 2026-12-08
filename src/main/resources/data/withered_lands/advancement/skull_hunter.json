@@ -1,9 +1,15 @@
 {
   "parent": "withered_lands:proof_of_the_hunt",
   "display": {
-    "icon": { "id": "withered_lands:skull_crawler_wither_spawn_egg" },
-    "title": { "translate": "advancement.withered_lands.skull_hunter" },
-    "description": { "translate": "advancement.withered_lands.skull_hunter.desc" },
+    "icon": {
+      "id": "withered_lands:skull_crawler_wither_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.withered_lands.skull_hunter"
+    },
+    "description": {
+      "translate": "advancement.withered_lands.skull_hunter.desc"
+    },
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,
@@ -13,127 +19,109 @@
   "criteria": {
     "withered_lands:skull_crawler_skeleton": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:skull_crawler_skeleton"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:skull_crawler_skeleton"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:skull_crawler_stray": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:skull_crawler_stray"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:skull_crawler_stray"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:skull_crawler_bogged": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:skull_crawler_bogged"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:skull_crawler_bogged"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:skull_crawler_parched": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:skull_crawler_parched"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:skull_crawler_parched"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:skull_crawler_wither": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:skull_crawler_wither"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:skull_crawler_wither"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:skull_crawler_zombie": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:skull_crawler_zombie"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:skull_crawler_zombie"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:skull_crawler_husk": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:skull_crawler_husk"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:skull_crawler_husk"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:skull_crawler_drowned": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:skull_crawler_drowned"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:skull_crawler_drowned"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     },
     "withered_lands:skull_crawler_piglin": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:skull_crawler_piglin"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:skull_crawler_piglin"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

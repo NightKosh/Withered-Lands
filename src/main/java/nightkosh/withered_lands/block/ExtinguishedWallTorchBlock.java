@@ -1,6 +1,5 @@
 package nightkosh.withered_lands.block;
 
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.resources.ResourceKey;
@@ -30,7 +29,6 @@ import java.util.Map;
  */
 public class ExtinguishedWallTorchBlock extends ExtinguishedTorchBlock {
 
-    public static final MapCodec<ExtinguishedWallTorchBlock> CODEC = simpleCodec(ExtinguishedWallTorchBlock::new);
     public static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
     private static final Map<Direction, VoxelShape> SHAPES = Shapes.rotateHorizontal(Block.boxZ(5, 3, 13, 11, 16));
 
@@ -43,15 +41,9 @@ public class ExtinguishedWallTorchBlock extends ExtinguishedTorchBlock {
                 .noCollision()
                 .instabreak()
                 .sound(SoundType.WOOD)
-                .pushReaction(PushReaction.DESTROY)
+                .pushReaction(PushReaction.POPPED)
                 .setId(key));
         this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH));
-    }
-
-    @Nonnull
-    @Override
-    protected MapCodec<? extends BaseTorchBlock> codec() {
-        return CODEC;
     }
 
     @Nonnull

@@ -31,7 +31,7 @@
 				"east": {"uv": [0, 7.5, 0.5, 8], "texture": "#texture_skull"},
 				"south": {"uv": [2.5, 7, 4.5, 7.5], "texture": "#texture_skull"},
 				"west": {"uv": [2.5, 7.5, 3, 8], "texture": "#texture_skull"},
-				"up": {"uv": [0, 0, 4, 1], "texture": "#missing"},
+				"up": {"uv": [0, 0, 4, 1], "texture": "#texture_skull"},
 				"down": {"uv": [0.5, 7.5, 2.5, 8], "texture": "#texture_skull"}
 			}
 		}

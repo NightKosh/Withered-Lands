@@ -68,10 +68,10 @@ public abstract class AJellyfishRenderer<E extends AJellyfish, S extends Jellyfi
         }
 
         float f2 = f * Mth.sin(f1 * state.ageInTicks);
-        poseStack.mulPose(Axis.YP.rotationDegrees(f2));
+        poseStack.rotate(Axis.YP.rotationDegrees(f2));
         if (!state.isInWater) {
             poseStack.translate(0.2F, 0.1F, 0);
-            poseStack.mulPose(Axis.ZP.rotationDegrees(90));
+            poseStack.rotate(Axis.ZP.rotationDegrees(90));
         }
     }
 

@@ -11,8 +11,7 @@
     {
       "type": "withered_lands:drowned_sailor",
       "weight": 10,
-      "minCount": 1,
-      "maxCount": 1
+      "count": 1
     }
   ]
 }

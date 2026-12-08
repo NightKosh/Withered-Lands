@@ -1,6 +1,5 @@
 package nightkosh.withered_lands.block;
 
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.network.chat.MutableComponent;
@@ -30,7 +29,6 @@ import javax.annotation.Nonnull;
 public class MossLayerBlock extends Block {
 
     private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 1, 16);
-    private static final MapCodec<MossLayerBlock> CODEC = simpleCodec(MossLayerBlock::new);
 
     public MossLayerBlock(Properties properties) {
         super(properties);
@@ -44,14 +42,8 @@ public class MossLayerBlock extends Block {
                 .randomTicks()
                 .strength(0.1F)
                 .sound(SoundType.MOSS_CARPET)
-                .pushReaction(PushReaction.DESTROY)
+                .pushReaction(PushReaction.POPPED)
                 .setId(key));
-    }
-
-    @Nonnull
-    @Override
-    public MapCodec<MossLayerBlock> codec() {
-        return CODEC;
     }
 
     @Nonnull

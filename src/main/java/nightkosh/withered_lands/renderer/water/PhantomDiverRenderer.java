@@ -6,12 +6,10 @@ import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.HumanoidMobRenderer;
 import net.minecraft.client.renderer.entity.state.ZombieRenderState;
-import net.minecraft.core.component.DataComponents;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.HumanoidArm;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.SwingAnimationType;
 import nightkosh.withered_lands.core.WLTextures;
 import nightkosh.withered_lands.entity.water.AWaterWalkingMob;
 import nightkosh.withered_lands.renderer.model.PhantomDiverModel;
@@ -55,10 +53,7 @@ public class PhantomDiverRenderer extends HumanoidMobRenderer<AWaterWalkingMob, 
         if (mob.getMainArm() == arm && mob.isAggressive() && itemstack.is(Items.TRIDENT)) {
             return HumanoidModel.ArmPose.THROW_TRIDENT;
         } else {
-            var swinganimation = mob.getItemHeldByArm(arm.getOpposite()).get(DataComponents.SWING_ANIMATION);
-            return swinganimation != null && swinganimation.type() == SwingAnimationType.STAB ?
-                    HumanoidModel.ArmPose.SPEAR :
-                    super.getArmPose(mob, arm);
+            return super.getArmPose(mob, arm);
         }
     }
 

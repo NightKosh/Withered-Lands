@@ -8,7 +8,7 @@
         {
           "type": "minecraft:item",
           "name": "withered_lands:slime_gel",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
@@ -16,7 +16,7 @@
                 "max": 1,
                 "min": 1
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ]
         }

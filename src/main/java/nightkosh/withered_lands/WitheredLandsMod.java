@@ -24,7 +24,7 @@ public class WitheredLandsMod {
     public WitheredLandsMod(IEventBus eventBus, ModContainer container) {
         INSTANCE = this;
 
-        container.registerConfig(ModConfig.Type.COMMON, WLConfigs.SPEC, ModInfo.ID + ".toml");
+        container.registerConfig(ModConfig.Type.LOCAL, WLConfigs.SPEC, ModInfo.ID + ".toml");
 
         WLEntities.register(eventBus);
         WLSounds.register(eventBus);

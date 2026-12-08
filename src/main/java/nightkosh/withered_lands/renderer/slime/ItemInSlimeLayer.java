@@ -29,7 +29,7 @@ public class ItemInSlimeLayer extends RenderLayer<WLSlimeRenderState, SlimeModel
 
         if (!stackRenderState.isEmpty()) {
             poseStack.pushPose();
-            poseStack.mulPose(Axis.ZP.rotationDegrees(180));
+            poseStack.rotate(Axis.ZP.rotationDegrees(180));
 
             if (state.size == 2) {
                 float s = 0.35F;

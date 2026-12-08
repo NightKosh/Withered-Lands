@@ -85,7 +85,7 @@ public abstract class ASlimeRenderer extends MobRenderer<ASlime, WLSlimeRenderSt
                 float s = 0.7F;
                 poseStack.scale(s, s, s);
                 poseStack.translate(0, 0.30F * state.size, 0.0F);
-                poseStack.mulPose(Axis.YP.rotationDegrees(-state.slime.getYRot()));
+                poseStack.rotate(Axis.YP.rotationDegrees(-state.slime.getYRot()));
 
                 collector.order(-1)
                         .submitCustomGeometry(

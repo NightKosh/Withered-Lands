@@ -7,8 +7,7 @@
     {
       "type": "withered_lands:dirge_gale",
       "weight": 7,
-      "minCount": 1,
-      "maxCount": 1
+      "count": 1
     }
   ]
 }

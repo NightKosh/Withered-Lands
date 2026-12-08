@@ -8,6 +8,7 @@ import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.*;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -248,6 +249,7 @@ public class WLItems {
     public static final DeferredHolder<Item, Item> SLIME_GEL = ITEMS_REGISTER.register(
             "slime_gel",
             () -> new Item(new Item.Properties()
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_DRY_PLANTS)
                     .stacksTo(64)
                     .food(new FoodProperties.Builder()
                             .nutrition(1)
@@ -258,6 +260,7 @@ public class WLItems {
     public static final DeferredHolder<Item, Item> SLIME_GEL_CHUNK = ITEMS_REGISTER.register(
             "slime_gel_chunk",
             () -> new BlockItem(WLBlocks.SLIME_GEL_CHUNK.get(), new Item.Properties()
+                    .cookingFuel(ContextIntProviders.COOKING_TIME_COAL)
                     .stacksTo(64)
                     .setId(blockIdToItemId(WLBlocks.SLIME_GEL_CHUNK_RK))));
 

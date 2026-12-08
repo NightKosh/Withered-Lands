@@ -30,8 +30,11 @@
         {
           "type": "withered_lands:slime_molten",
           "weight": 200,
-          "minCount": 7,
-          "maxCount": 10
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 10
+          }
         }
       ]
     }

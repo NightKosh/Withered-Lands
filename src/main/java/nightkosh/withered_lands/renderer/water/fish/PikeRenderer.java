@@ -50,10 +50,10 @@ public class PikeRenderer extends MobRenderer<Pike, SalmonRenderState, SalmonMod
         }
 
         float f2 = f * Mth.sin(f1 * salmonRenderState.ageInTicks);
-        poseStack.mulPose(Axis.YP.rotationDegrees(f2));
+        poseStack.rotate(Axis.YP.rotationDegrees(f2));
         if (!salmonRenderState.isInWater) {
             poseStack.translate(0.2F, 0.1F, 0);
-            poseStack.mulPose(Axis.ZP.rotationDegrees(90));
+            poseStack.rotate(Axis.ZP.rotationDegrees(90));
         }
     }
 

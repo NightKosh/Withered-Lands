@@ -1,9 +1,15 @@
 {
   "parent": "withered_lands:the_wind_changes",
   "display": {
-    "icon": { "id": "withered_lands:dirge_gale_spawn_egg" },
-    "title": { "translate": "advancement.withered_lands.whispers_of_the_dead" },
-    "description": { "translate": "advancement.withered_lands.whispers_of_the_dead.desc" },
+    "icon": {
+      "id": "withered_lands:dirge_gale_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.withered_lands.whispers_of_the_dead"
+    },
+    "description": {
+      "translate": "advancement.withered_lands.whispers_of_the_dead.desc"
+    },
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": true,
@@ -13,15 +19,13 @@
   "criteria": {
     "withered_lands:dirge_gale": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:dirge_gale"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:dirge_gale"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

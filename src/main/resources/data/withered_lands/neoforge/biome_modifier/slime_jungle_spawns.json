@@ -10,8 +10,11 @@
     {
       "type": "withered_lands:slime_jungle",
       "weight": 100,
-      "minCount": 3,
-      "maxCount": 5
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 3,
+        "max_inclusive": 5
+      }
     }
   ]
 }

@@ -5,8 +5,7 @@
     {
       "type": "withered_lands:barghest",
       "weight": 15,
-      "minCount": 1,
-      "maxCount": 1
+      "count": 1
     }
   ]
 }

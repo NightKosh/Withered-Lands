@@ -1,9 +1,15 @@
 {
   "parent": "withered_lands:rusted_away",
   "display": {
-    "icon": { "id": "minecraft:magma_block" },
-    "title": { "translate": "advancement.withered_lands.molten_mess" },
-    "description": { "translate": "advancement.withered_lands.molten_mess.desc" },
+    "icon": {
+      "id": "minecraft:magma_block"
+    },
+    "title": {
+      "translate": "advancement.withered_lands.molten_mess"
+    },
+    "description": {
+      "translate": "advancement.withered_lands.molten_mess.desc"
+    },
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": true,
@@ -13,15 +19,13 @@
   "criteria": {
     "withered_lands:slime_molten": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:slime_molten"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:slime_molten"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

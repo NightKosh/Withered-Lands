@@ -1,9 +1,15 @@
 {
   "parent": "withered_lands:lingering_shadow",
   "display": {
-    "icon": { "id": "withered_lands:hollow_stalker_spawn_egg" },
-    "title": { "translate": "advancement.withered_lands.no_more_shadows" },
-    "description": { "translate": "advancement.withered_lands.no_more_shadows.desc" },
+    "icon": {
+      "id": "withered_lands:hollow_stalker_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.withered_lands.no_more_shadows"
+    },
+    "description": {
+      "translate": "advancement.withered_lands.no_more_shadows.desc"
+    },
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": true,
@@ -13,15 +19,13 @@
   "criteria": {
     "withered_lands:hollow_stalker": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:hollow_stalker"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:hollow_stalker"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

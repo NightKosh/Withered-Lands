@@ -38,8 +38,7 @@
     {
       "type": "withered_lands:thunderstorm",
       "weight": 13,
-      "minCount": 1,
-      "maxCount": 1
+      "count": 1
     }
   ]
 }

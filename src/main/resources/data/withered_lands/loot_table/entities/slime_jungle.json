@@ -8,20 +8,18 @@
         {
           "type": "minecraft:item",
           "name": "withered_lands:slime_gel",
-          "conditions": [
-            {
-              "condition": "minecraft:inverted",
-              "term": {
-                "condition": "minecraft:damage_source_properties",
-                "predicate": {
-                  "source_entity": {
-                    "minecraft:entity_type": "minecraft:frog"
-                  }
+          "condition": {
+            "term": {
+              "predicate": {
+                "source_entity": {
+                  "minecraft:entity_type": "minecraft:frog"
                 }
-              }
-            }
-          ],
-          "functions": [
+              },
+              "type": "minecraft:damage_source_properties"
+            },
+            "type": "minecraft:inverted"
+          },
+          "modifier": [
             {
               "add": false,
               "count": {
@@ -29,7 +27,7 @@
                 "max": 2,
                 "min": 0
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             },
             {
               "count": {
@@ -38,28 +36,26 @@
                 "min": 0
               },
               "enchantment": "minecraft:looting",
-              "function": "minecraft:enchanted_count_increase"
+              "type": "minecraft:enchanted_count_increase"
             }
           ]
         },
         {
           "type": "minecraft:item",
           "name": "withered_lands:slime_gel",
-          "conditions": [
-            {
-              "condition": "minecraft:damage_source_properties",
-              "predicate": {
-                "source_entity": {
-                  "minecraft:entity_type": "minecraft:frog"
-                }
+          "condition": {
+            "predicate": {
+              "source_entity": {
+                "minecraft:entity_type": "minecraft:frog"
               }
-            }
-          ],
-          "functions": [
+            },
+            "type": "minecraft:damage_source_properties"
+          },
+          "modifier": [
             {
               "add": false,
               "count": 1,
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ]
         }

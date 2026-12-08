@@ -5,8 +5,11 @@
     {
       "type": "withered_lands:jellyfish_red",
       "weight": 100,
-      "minCount": 2,
-      "maxCount": 5
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 5
+      }
     }
   ]
 }

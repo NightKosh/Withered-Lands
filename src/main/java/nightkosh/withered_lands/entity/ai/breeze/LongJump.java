@@ -19,7 +19,6 @@ import net.minecraft.world.entity.Pose;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.behavior.Behavior;
 import net.minecraft.world.entity.ai.behavior.LongJumpUtil;
-import net.minecraft.world.entity.ai.behavior.Swim;
 import net.minecraft.world.entity.ai.memory.MemoryModuleType;
 import net.minecraft.world.entity.ai.memory.MemoryStatus;
 import net.minecraft.world.level.ClipContext;
@@ -69,7 +68,7 @@ public class LongJump extends Behavior<ABreeze> {
     public boolean canRun(ServerLevel level, ABreeze breeze) {
         if (!breeze.onGround() && !breeze.isInWater()) {
             return false;
-        } else if (Swim.shouldSwim(breeze)) {
+        } else if (breeze.isInFluidDeeperThan(breeze.getFluidJumpThreshold(), FluidTags.ENTITY_FLOATABLE) || breeze.isInLava()) {
             return false;
         } else if (breeze.getBrain().checkMemory(MemoryModuleType.BREEZE_JUMP_TARGET, MemoryStatus.VALUE_PRESENT)) {
             return true;

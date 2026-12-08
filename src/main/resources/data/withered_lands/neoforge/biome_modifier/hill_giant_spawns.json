@@ -10,8 +10,7 @@
     {
       "type": "withered_lands:hill_giant",
       "weight": 10,
-      "minCount": 1,
-      "maxCount": 1
+      "count": 1
     }
   ]
 }

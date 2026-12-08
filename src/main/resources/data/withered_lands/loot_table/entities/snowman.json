@@ -8,7 +8,7 @@
         {
           "name": "minecraft:snowball",
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
@@ -16,7 +16,7 @@
                 "max": 15,
                 "type": "minecraft:uniform"
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ]
         }

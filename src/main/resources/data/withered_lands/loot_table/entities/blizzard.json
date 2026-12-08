@@ -8,7 +8,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:wind_charge",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
@@ -16,7 +16,7 @@
                 "max": 4,
                 "type": "minecraft:uniform"
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             },
             {
               "count": {
@@ -25,7 +25,7 @@
                 "min": 0
               },
               "enchantment": "minecraft:looting",
-              "function": "minecraft:enchanted_count_increase"
+              "type": "minecraft:enchanted_count_increase"
             }
           ]
         }
@@ -38,7 +38,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:snowball",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
@@ -46,7 +46,7 @@
                 "max": 12,
                 "type": "minecraft:uniform"
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ]
         }

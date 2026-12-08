@@ -33,9 +33,9 @@ public class WLLootInjector {
                     LootPool.lootPool()
                             .name("withered_lands_bat_inject")
                             .add(NestedLootTable.lootTableReference(
-                                            ResourceKey.create(
+                                            event.getRegistries().getOrThrow(ResourceKey.create(
                                                     Registries.LOOT_TABLE,
-                                                    fromNamespaceAndPath(ModInfo.ID, "inject/bat")))
+                                                    fromNamespaceAndPath(ModInfo.ID, "inject/bat"))))
                                     .setWeight(1))
                             .build());
         }

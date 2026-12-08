@@ -40,14 +40,14 @@ public class WLSlimeOuterLayer extends RenderLayer<WLSlimeRenderState, SlimeMode
                         this.model, renderState, poseStack,
                         RenderTypes.outline(renderer.getOuterTextureLocation(renderState)),
                         packedLight, i, -1, null,
-                        renderState.outlineColor, null
+                        renderState.outlineColor
                 );
             } else {
                 nodeCollector.order(1).submitModel(
                         this.model, renderState, poseStack,
                         RenderTypes.entityTranslucent(renderer.getOuterTextureLocation(renderState)),
                         packedLight, i, -1, null,
-                        renderState.outlineColor, null
+                        renderState.outlineColor
                 );
             }
         }

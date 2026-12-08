@@ -34,7 +34,7 @@ public abstract class ABreezeEyesLayer extends RenderLayer<BreezeRenderState, En
         nodeCollector.order(1)
                 .submitModel(this.model, state, poseStack, getRenderType(), packedLight,
                         OverlayTexture.NO_OVERLAY, -1, null,
-                        state.outlineColor, null);
+                        state.outlineColor);
     }
 
     protected abstract RenderType getRenderType();

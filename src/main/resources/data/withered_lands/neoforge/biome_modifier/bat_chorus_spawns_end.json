@@ -5,8 +5,7 @@
     {
       "type": "withered_lands:bat_chorus",
       "weight": 2,
-      "minCount": 1,
-      "maxCount": 1
+      "count": 1
     }
   ]
 }

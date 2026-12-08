@@ -1,9 +1,15 @@
 {
   "parent": "withered_lands:get_out_of_my_swamp",
   "display": {
-    "icon": { "id": "withered_lands:advancement_call_of_the_abyss" },
-    "title": { "translate": "advancement.withered_lands.call_of_the_abyss" },
-    "description": { "translate": "advancement.withered_lands.call_of_the_abyss.desc" },
+    "icon": {
+      "id": "withered_lands:advancement_call_of_the_abyss"
+    },
+    "title": {
+      "translate": "advancement.withered_lands.call_of_the_abyss"
+    },
+    "description": {
+      "translate": "advancement.withered_lands.call_of_the_abyss.desc"
+    },
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": true,
@@ -13,15 +19,13 @@
   "criteria": {
     "withered_lands:phantom_diver": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:phantom_diver"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:phantom_diver"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

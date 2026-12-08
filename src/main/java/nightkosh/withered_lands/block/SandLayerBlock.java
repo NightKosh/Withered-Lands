@@ -1,6 +1,5 @@
 package nightkosh.withered_lands.block;
 
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.network.chat.MutableComponent;
@@ -31,7 +30,6 @@ import javax.annotation.Nonnull;
 public class SandLayerBlock extends Block {
 
     private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 2, 16);
-    private static final MapCodec<SandLayerBlock> CODEC = simpleCodec(SandLayerBlock::new);
 
     public SandLayerBlock(Properties properties) {
         super(properties);
@@ -45,14 +43,8 @@ public class SandLayerBlock extends Block {
                 .randomTicks()
                 .strength(0.1F)
                 .sound(SoundType.SAND)
-                .pushReaction(PushReaction.DESTROY)
+                .pushReaction(PushReaction.POPPED)
                 .setId(key));
-    }
-
-    @Nonnull
-    @Override
-    public MapCodec<SandLayerBlock> codec() {
-        return CODEC;
     }
 
     @Nonnull

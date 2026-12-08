@@ -1,9 +1,15 @@
 {
   "parent": "withered_lands:its_a_trap",
   "display": {
-    "icon": { "id": "withered_lands:mimic_spawn_egg" },
-    "title": { "translate": "advancement.withered_lands.trust_issues" },
-    "description": { "translate": "advancement.withered_lands.trust_issues.desc" },
+    "icon": {
+      "id": "withered_lands:mimic_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.withered_lands.trust_issues"
+    },
+    "description": {
+      "translate": "advancement.withered_lands.trust_issues.desc"
+    },
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,
@@ -13,15 +19,13 @@
   "criteria": {
     "withered_lands:mimic": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:mimic"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:mimic"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

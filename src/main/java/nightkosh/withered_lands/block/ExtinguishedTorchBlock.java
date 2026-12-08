@@ -1,11 +1,10 @@
 package nightkosh.withered_lands.block;
 
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.entity.player.Player;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.level.Level;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.block.BaseTorchBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.entity.BlockEntity;
@@ -25,8 +24,6 @@ import javax.annotation.Nonnull;
  */
 public class ExtinguishedTorchBlock extends BaseTorchBlock {
 
-    public static final MapCodec<ExtinguishedTorchBlock> CODEC = simpleCodec(ExtinguishedTorchBlock::new);
-
     public ExtinguishedTorchBlock(Properties properties) {
         super(properties);
     }
@@ -36,19 +33,13 @@ public class ExtinguishedTorchBlock extends BaseTorchBlock {
                 .noCollision()
                 .instabreak()
                 .sound(SoundType.WOOD)
-                .pushReaction(PushReaction.DESTROY)
+                .pushReaction(PushReaction.POPPED)
                 .setId(key));
-    }
-
-    @Nonnull
-    @Override
-    protected MapCodec<? extends BaseTorchBlock> codec() {
-        return CODEC;
     }
 
     @Override
     public void playerDestroy(
-            @Nonnull Level level, @Nonnull Player player, @Nonnull BlockPos pos, @Nonnull BlockState state,
+            @Nonnull ServerLevel level, @Nonnull ServerPlayer player, @Nonnull BlockPos pos, @Nonnull BlockState state,
             @Nullable BlockEntity blockEntity, @Nonnull ItemStack tool) {
         super.playerDestroy(level, player, pos, state, blockEntity, tool);
 

@@ -1,9 +1,15 @@
 {
   "parent": "withered_lands:eyes_in_the_dark",
   "display": {
-    "icon": { "id": "withered_lands:barghest_spawn_egg" },
-    "title": { "translate": "advancement.withered_lands.whos_a_good_boy" },
-    "description": { "translate": "advancement.withered_lands.whos_a_good_boy.desc" },
+    "icon": {
+      "id": "withered_lands:barghest_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.withered_lands.whos_a_good_boy"
+    },
+    "description": {
+      "translate": "advancement.withered_lands.whos_a_good_boy.desc"
+    },
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,
@@ -13,15 +19,13 @@
   "criteria": {
     "withered_lands:barghest": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "minecraft:entity_type": "withered_lands:barghest"
-            }
-          }
-        ]
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:barghest"
+          },
+          "type": "minecraft:entity_properties"
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

@@ -19,8 +19,11 @@
     {
       "type": "withered_lands:zombie_cat",
       "weight": 30,
-      "minCount": 1,
-      "maxCount": 3
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
     }
   ]
 }

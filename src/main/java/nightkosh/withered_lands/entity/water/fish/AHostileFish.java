@@ -45,7 +45,7 @@ public abstract class AHostileFish extends AbstractSchoolingFish {
 
     @Override
     protected void registerGoals() {
-        this.goalSelector.addGoal(0, new TryFindWaterGoal(this));
+        this.goalSelector.addGoal(0, new TryFindLiquidGoal(this, net.minecraft.tags.FluidTags.WATER));
         this.goalSelector.addGoal(1, new MeleeAttackGoal(this, 1, false));
 
         this.goalSelector.addGoal(3, new RandomSwimmingGoal(this, 1, 10));

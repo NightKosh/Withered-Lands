@@ -10,119 +10,101 @@
             {
               "type": "minecraft:loot_table",
               "value": "minecraft:chests/simple_dungeon",
-              "conditions": [
-                {
-                  "condition": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "nbt": "{\"mimic_type\":\"simple_dungeon\"}"
-                  }
-                }
-              ]
+              "condition": {
+                "entity": "this",
+                "predicate": {
+                  "nbt": "{\"mimic_type\":\"simple_dungeon\"}"
+                },
+                "type": "minecraft:entity_properties"
+              }
             },
             {
               "type": "minecraft:loot_table",
               "value": "minecraft:chests/desert_pyramid",
-              "conditions": [
-                {
-                  "condition": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "nbt": "{\"mimic_type\":\"desert_pyramid\"}"
-                  }
-                }
-              ]
+              "condition": {
+                "entity": "this",
+                "predicate": {
+                  "nbt": "{\"mimic_type\":\"desert_pyramid\"}"
+                },
+                "type": "minecraft:entity_properties"
+              }
             },
             {
               "type": "minecraft:loot_table",
               "value": "minecraft:chests/shipwreck_treasure",
-              "conditions": [
-                {
-                  "condition": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "nbt": "{\"mimic_type\":\"shipwreck_treasure\"}"
-                  }
-                }
-              ]
+              "condition": {
+                "entity": "this",
+                "predicate": {
+                  "nbt": "{\"mimic_type\":\"shipwreck_treasure\"}"
+                },
+                "type": "minecraft:entity_properties"
+              }
             },
             {
               "type": "minecraft:loot_table",
               "value": "minecraft:chests/nether_bridge",
-              "conditions": [
-                {
-                  "condition": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "nbt": "{\"mimic_type\":\"nether_bridge\"}"
-                  }
-                }
-              ]
+              "condition": {
+                "entity": "this",
+                "predicate": {
+                  "nbt": "{\"mimic_type\":\"nether_bridge\"}"
+                },
+                "type": "minecraft:entity_properties"
+              }
             },
             {
               "type": "minecraft:loot_table",
               "value": "minecraft:chests/stronghold_corridor",
-              "conditions": [
-                {
-                  "condition": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "nbt": "{\"mimic_type\":\"stronghold_corridor\"}"
-                  }
-                }
-              ]
+              "condition": {
+                "entity": "this",
+                "predicate": {
+                  "nbt": "{\"mimic_type\":\"stronghold_corridor\"}"
+                },
+                "type": "minecraft:entity_properties"
+              }
             },
             {
               "type": "minecraft:loot_table",
               "value": "minecraft:chests/stronghold_crossing",
-              "conditions": [
-                {
-                  "condition": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "nbt": "{\"mimic_type\":\"stronghold_crossing\"}"
-                  }
-                }
-              ]
+              "condition": {
+                "entity": "this",
+                "predicate": {
+                  "nbt": "{\"mimic_type\":\"stronghold_crossing\"}"
+                },
+                "type": "minecraft:entity_properties"
+              }
             },
             {
               "type": "minecraft:loot_table",
               "value": "minecraft:chests/stronghold_library",
-              "conditions": [
-                {
-                  "condition": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "nbt": "{\"mimic_type\":\"stronghold_library\"}"
-                  }
-                }
-              ]
+              "condition": {
+                "entity": "this",
+                "predicate": {
+                  "nbt": "{\"mimic_type\":\"stronghold_library\"}"
+                },
+                "type": "minecraft:entity_properties"
+              }
             },
             {
               "type": "minecraft:loot_table",
               "value": "minecraft:chests/bastion_bridge",
-              "conditions": [
-                {
-                  "condition": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "nbt": "{\"mimic_type\":\"bastion_bridge\"}"
-                  }
-                }
-              ]
+              "condition": {
+                "entity": "this",
+                "predicate": {
+                  "nbt": "{\"mimic_type\":\"bastion_bridge\"}"
+                },
+                "type": "minecraft:entity_properties"
+              }
             },
             {
               "type": "minecraft:loot_table",
               "value": "minecraft:chests/bastion_treasure",
-              "conditions": [
-                {
-                  "condition": "minecraft:entity_properties",
-                  "entity": "this",
-                  "predicate": {
-                    "nbt": "{\"mimic_type\":\"bastion_treasure\"}"
-                  }
-                }
-              ]
+              "condition": {
+                "entity": "this",
+                "predicate": {
+                  "nbt": "{\"mimic_type\":\"bastion_treasure\"}"
+                },
+                "type": "minecraft:entity_properties"
+              }
             }
           ]
         }
@@ -134,11 +116,11 @@
         {
           "name": "minecraft:book",
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "levels": 30,
-              "function": "minecraft:enchant_with_levels",
-              "options": "#minecraft:on_random_loot"
+              "options": "#minecraft:on_random_loot",
+              "type": "minecraft:enchant_with_levels"
             }
           ]
         }
