@@ -35,6 +35,7 @@ public class WLTabs {
 
                         // skulls
                         output.accept(WLItems.SKULL_HUSK.get());
+                        output.accept(WLItems.SKULL_FROSTBITE.get());
                         output.accept(WLItems.SKULL_DROWNED.get());
                         output.accept(WLItems.SKULL_STRAY.get());
                         output.accept(WLItems.SKULL_BOGGED.get());
@@ -80,6 +81,7 @@ public class WLTabs {
                         output.accept(WLItems.SKULL_CRAWLER_WITHER_EGG.get());
                         output.accept(WLItems.SKULL_CRAWLER_ZOMBIE_EGG.get());
                         output.accept(WLItems.SKULL_CRAWLER_HUSK_EGG.get());
+                        output.accept(WLItems.SKULL_CRAWLER_FROSTBITE_EGG.get());
                         output.accept(WLItems.SKULL_CRAWLER_DROWNED_EGG.get());
                         output.accept(WLItems.SKULL_CRAWLER_PIGLIN_EGG.get());
                         // breeze

@@ -106,6 +106,9 @@ public class WLItems {
     public static final DeferredHolder<Item, Item> SKULL_CRAWLER_HUSK_EGG =
             registerEgg(WLEntities.SKULL_CRAWLER_HUSK, "skull_crawler_husk_spawn_egg");
 
+    public static final DeferredHolder<Item, Item> SKULL_CRAWLER_FROSTBITE_EGG =
+            registerEgg(WLEntities.SKULL_CRAWLER_FROSTBITE, "skull_crawler_frostbite_spawn_egg");
+
     public static final DeferredHolder<Item, Item> SKULL_CRAWLER_DROWNED_EGG =
             registerEgg(WLEntities.SKULL_CRAWLER_DROWNED, "skull_crawler_drowned_spawn_egg");
 
@@ -317,6 +320,15 @@ public class WLItems {
                             .stacksTo(64)
                             .equippable(EquipmentSlot.HEAD)
                             .setId(blockIdToItemId(WLBlocks.SKULL_HUSK_RK))));
+
+    public static final DeferredHolder<Item, Item> SKULL_FROSTBITE = ITEMS_REGISTER.register(
+            "skull_frostbite",
+            () -> new BlockItem(
+                    WLBlocks.SKULL_FROSTBITE.get(),
+                    new Item.Properties()
+                            .stacksTo(64)
+                            .equippable(EquipmentSlot.HEAD)
+                            .setId(blockIdToItemId(WLBlocks.SKULL_FROSTBITE_RK))));
 
     public static final DeferredHolder<Item, Item> SKULL_DROWNED = ITEMS_REGISTER.register(
             "skull_drowned",

@@ -92,6 +92,7 @@ public class WLEventsClient {
             registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_WITHER, SkullCrawlerWitherRenderer::new);
             registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_ZOMBIE, SkullCrawlerZombieRenderer::new);
             registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_HUSK, SkullCrawlerHuskRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_FROSTBITE, SkullCrawlerFrostbiteRenderer::new);
             registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_DROWNED, SkullCrawlerDrownedRenderer::new);
             registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_PIGLIN, SkullCrawlerPiglinRenderer::new);
             // breeze

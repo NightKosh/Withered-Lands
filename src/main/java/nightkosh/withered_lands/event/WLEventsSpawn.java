@@ -8,10 +8,7 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.monster.Creeper;
 import net.minecraft.world.entity.monster.skeleton.*;
-import net.minecraft.world.entity.monster.zombie.Drowned;
-import net.minecraft.world.entity.monster.zombie.Husk;
-import net.minecraft.world.entity.monster.zombie.Zombie;
-import net.minecraft.world.entity.monster.zombie.ZombifiedPiglin;
+import net.minecraft.world.entity.monster.zombie.*;
 import net.minecraft.world.level.block.entity.ChestBlockEntity;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.neoforged.bus.api.EventPriority;
@@ -143,6 +140,9 @@ public class WLEventsSpawn {
                 } else if (entity instanceof Zombie zombie) {
                     if (zombie instanceof Husk) {
                         crawler = WLEntities.SKULL_CRAWLER_HUSK.get()
+                                .create(level, EntitySpawnReason.TRIGGERED);
+                    } else if (entity instanceof Frostbite) {
+                        crawler = WLEntities.SKULL_CRAWLER_FROSTBITE.get()
                                 .create(level, EntitySpawnReason.TRIGGERED);
                     } else if (entity instanceof Drowned) {
                         crawler = WLEntities.SKULL_CRAWLER_DROWNED.get()

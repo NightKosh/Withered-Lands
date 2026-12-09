@@ -35,6 +35,7 @@ public class GravestoneExtendedCompatibility {
     public static final Block PILE_OF_BONES_SKULL_WITHER_CRAWLER = getBlock("pile_of_bones_skull_wither_crawler");
     public static final Block PILE_OF_BONES_SKULL_ZOMBIE_CRAWLER = getBlock("pile_of_bones_skull_zombie_crawler");
     public static final Block PILE_OF_BONES_SKULL_HUSK_CRAWLER = getBlock("pile_of_bones_skull_husk_crawler");
+    public static final Block PILE_OF_BONES_SKULL_FROSTBITE_CRAWLER = getBlock("pile_of_bones_skull_frostbite_crawler");
     public static final Block PILE_OF_BONES_SKULL_DROWNED_CRAWLER = getBlock("pile_of_bones_skull_drowned_crawler");
     public static final Block PILE_OF_BONES_SKULL_PIGLIN_CRAWLER = getBlock("pile_of_bones_skull_piglin_crawler");
 
@@ -54,6 +55,8 @@ public class GravestoneExtendedCompatibility {
     public static final Block BONE_BLOCK_SKULL_ZOMBIE_CRAWLER = getBlock("bone_block_skull_zombie_crawler");
     public static final Block BONE_BLOCK_HUSK_CRAWLER = getBlock("bone_block_husk_crawler");
     public static final Block BONE_BLOCK_SKULL_HUSK_CRAWLER = getBlock("bone_block_skull_husk_crawler");
+    public static final Block BONE_BLOCK_FROSTBITE_CRAWLER = getBlock("bone_block_frostbite_crawler");
+    public static final Block BONE_BLOCK_SKULL_FROSTBITE_CRAWLER = getBlock("bone_block_skull_frostbite_crawler");
     public static final Block BONE_BLOCK_DROWNED_CRAWLER = getBlock("bone_block_drowned_crawler");
     public static final Block BONE_BLOCK_SKULL_DROWNED_CRAWLER = getBlock("bone_block_skull_drowned_crawler");
     public static final Block BONE_BLOCK_PIGLIN_CRAWLER = getBlock("bone_block_piglin_crawler");

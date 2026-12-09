@@ -25,6 +25,7 @@
   "entity.withered_lands.skull_crawler_wither": "Wither Skull Crawler",
   "entity.withered_lands.skull_crawler_zombie": "Zombie Skull Crawler",
   "entity.withered_lands.skull_crawler_husk": "Husk Skull Crawler",
+  "entity.withered_lands.skull_crawler_frostbite": "Frostbite Skull Crawler",
   "entity.withered_lands.skull_crawler_drowned": "Drowned Skull Crawler",
   "entity.withered_lands.skull_crawler_piglin": "Zombified Piglin Skull Crawler",
   "entity.withered_lands.thunderstorm": "Thunderstorm",
@@ -85,6 +86,7 @@
   "item.withered_lands.skull_crawler_wither_spawn_egg": "Wither Skull Crawler Spawn Egg",
   "item.withered_lands.skull_crawler_zombie_spawn_egg": "Zombie Skull Crawler Spawn Egg",
   "item.withered_lands.skull_crawler_husk_spawn_egg": "Husk Skull Crawler Spawn Egg",
+  "item.withered_lands.skull_crawler_frostbite_spawn_egg": "Frostbite Skull Crawler Spawn Egg",
   "item.withered_lands.skull_crawler_drowned_spawn_egg": "Drowned Skull Crawler Spawn Egg",
   "item.withered_lands.skull_crawler_piglin_spawn_egg": "Zombified Piglin Skull Crawler Spawn Egg",
   "item.withered_lands.thunderstorm_spawn_egg": "Thunderstorm Spawn Egg",
@@ -138,6 +140,7 @@
   "item.withered_lands.slime_crown": "Crown of the Slime King",
 
   "item.withered_lands.skull_husk": "Husk Skull",
+  "item.withered_lands.skull_frostbite": "Frostbite Skull",
   "item.withered_lands.skull_drowned": "Drowned Skull",
   "item.withered_lands.skull_stray": "Stray Skull",
   "item.withered_lands.skull_bogged": "Bogged Skull",

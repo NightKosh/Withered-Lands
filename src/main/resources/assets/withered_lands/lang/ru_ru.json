@@ -25,6 +25,7 @@
   "entity.withered_lands.skull_crawler_wither": "Ползучий череп иссушителя",
   "entity.withered_lands.skull_crawler_zombie": "Ползучий череп зомби",
   "entity.withered_lands.skull_crawler_husk": "Ползучий череп кадавра",
+  "entity.withered_lands.skull_crawler_frostbite": "Ползучий череп мерзляка",
   "entity.withered_lands.skull_crawler_drowned": "Ползучий череп утопленника",
   "entity.withered_lands.skull_crawler_piglin": "Ползучий череп свинозомби",
   "entity.withered_lands.thunderstorm": "Грозовой шторм",
@@ -85,6 +86,7 @@
   "item.withered_lands.skull_crawler_wither_spawn_egg": "Яйцо призыва ползучего черепа иссушителя",
   "item.withered_lands.skull_crawler_zombie_spawn_egg": "Яйцо призыва ползучего черепа зомби",
   "item.withered_lands.skull_crawler_husk_spawn_egg": "Яйцо призыва ползучего черепа кадавра",
+  "item.withered_lands.skull_crawler_frostbite_spawn_egg": "Яйцо призыва ползучего черепа мерзляка",
   "item.withered_lands.skull_crawler_drowned_spawn_egg": "Яйцо призыва ползучего черепа утопленника",
   "item.withered_lands.skull_crawler_piglin_spawn_egg": "Яйцо призыва ползучего черепа свинозомби",
   "item.withered_lands.thunderstorm_spawn_egg": "Яйцо призыва грозового шторма",
@@ -138,6 +140,7 @@
   "item.withered_lands.slime_crown": "Корона короля слизней",
 
   "item.withered_lands.skull_husk": "Череп кадавра",
+  "item.withered_lands.skull_frostbite": "Череп мерзляка",
   "item.withered_lands.skull_drowned": "Череп утопленника",
   "item.withered_lands.skull_stray": "Череп зимогора",
   "item.withered_lands.skull_bogged": "Череп болотника",

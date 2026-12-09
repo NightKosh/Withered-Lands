@@ -42,6 +42,11 @@ public class WLBlocks {
     public static final DeferredHolder<Block, Block> SKULL_HUSK = registerBlock(
             "skull_husk", () -> new Skull(SKULL_HUSK_RK));
 
+    public static final ResourceKey SKULL_FROSTBITE_RK = ResourceKey.create(
+            Registries.BLOCK, fromNamespaceAndPath(ModInfo.ID, "skull_frostbite"));
+    public static final DeferredHolder<Block, Block> SKULL_FROSTBITE = registerBlock(
+            "skull_frostbite", () -> new Skull(SKULL_FROSTBITE_RK));
+
     public static final ResourceKey SKULL_DROWNED_RK = ResourceKey.create(
             Registries.BLOCK, fromNamespaceAndPath(ModInfo.ID, "skull_drowned"));
     public static final DeferredHolder<Block, Block> SKULL_DROWNED = registerBlock(

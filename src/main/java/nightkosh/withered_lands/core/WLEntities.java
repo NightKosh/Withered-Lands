@@ -324,6 +324,16 @@ public class WLEntities {
                                     Registries.ENTITY_TYPE,
                                     fromNamespaceAndPath(ModInfo.ID, "skull_crawler_husk"))));
 
+    public static final DeferredHolder<EntityType<?>, EntityType<SkullCrawlerFrostbite>> SKULL_CRAWLER_FROSTBITE =
+            ENTITY_TYPES_REGISTER.register("skull_crawler_frostbite",
+                    () -> EntityType.Builder.of(SkullCrawlerFrostbite::new, MobCategory.MONSTER)
+                            .sized(0.8F, 0.8F)
+                            .eyeHeight(0.5F)
+                            .notInPeaceful()
+                            .build(ResourceKey.create(
+                                    Registries.ENTITY_TYPE,
+                                    fromNamespaceAndPath(ModInfo.ID, "skull_crawler_frostbite"))));
+
     public static final DeferredHolder<EntityType<?>, EntityType<SkullCrawlerDrowned>> SKULL_CRAWLER_DROWNED =
             ENTITY_TYPES_REGISTER.register("skull_crawler_drowned",
                     () -> EntityType.Builder.of(SkullCrawlerDrowned::new, MobCategory.MONSTER)

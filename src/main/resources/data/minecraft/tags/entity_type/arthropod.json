@@ -1,14 +1,7 @@
 {
   "replace": false,
   "values": [
-    "withered_lands:skull_crawler_skeleton",
-    "withered_lands:skull_crawler_stray",
-    "withered_lands:skull_crawler_bogged",
-    "withered_lands:skull_crawler_parched",
-    "withered_lands:skull_crawler_wither",
-    "withered_lands:skull_crawler_zombie",
-    "withered_lands:skull_crawler_husk",
-    "withered_lands:skull_crawler_drowned",
-    "withered_lands:skull_crawler_piglin"
+    "#withered_lands:skull_crawlers",
+    "withered_lands:cave_spider"
   ]
 }

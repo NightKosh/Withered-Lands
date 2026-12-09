@@ -101,6 +101,18 @@
       },
       "trigger": "minecraft:player_killed_entity"
     },
+    "withered_lands:skull_crawler_frostbite": {
+      "conditions": {
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:skull_crawler_frostbite"
+          },
+          "type": "minecraft:entity_properties"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
     "withered_lands:skull_crawler_drowned": {
       "conditions": {
         "entity": {
@@ -135,6 +147,7 @@
       "withered_lands:skull_crawler_wither",
       "withered_lands:skull_crawler_zombie",
       "withered_lands:skull_crawler_husk",
+      "withered_lands:skull_crawler_frostbite",
       "withered_lands:skull_crawler_drowned",
       "withered_lands:skull_crawler_piglin"
     ]

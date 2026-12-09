@@ -83,6 +83,7 @@ public class WLEventsEntityRegistration {
         event.put(WLEntities.SKULL_CRAWLER_WITHER.get(), SkullCrawlerWither.createAttributeSupplier());
         event.put(WLEntities.SKULL_CRAWLER_ZOMBIE.get(), SkullCrawlerZombie.createAttributeSupplier());
         event.put(WLEntities.SKULL_CRAWLER_HUSK.get(), SkullCrawlerHusk.createAttributeSupplier());
+        event.put(WLEntities.SKULL_CRAWLER_FROSTBITE.get(), SkullCrawlerFrostbite.createAttributeSupplier());
         event.put(WLEntities.SKULL_CRAWLER_DROWNED.get(), SkullCrawlerDrowned.createAttributeSupplier());
         event.put(WLEntities.SKULL_CRAWLER_PIGLIN.get(), SkullCrawlerPiglin.createAttributeSupplier());
         // breeze
@@ -286,6 +287,12 @@ public class WLEventsEntityRegistration {
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
         event.register(WLEntities.SKULL_CRAWLER_HUSK.get(),
+                SpawnPlacementTypes.ON_GROUND,
+                Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                ASkullCrawler::checkSpawnRules,
+                RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(WLEntities.SKULL_CRAWLER_FROSTBITE.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 ASkullCrawler::checkSpawnRules,
