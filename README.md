@@ -151,11 +151,15 @@ For more information, look at "minecraft NeoForge" README.txt file (it's not inc
     ```
         /summon withered_lands:skull_crawler_husk ~ ~ ~ {NoAI:1b}
     ```
-8. Drowned skull crawler
+8. Frostbite skull crawler
+    ```
+        /summon withered_lands:skull_crawler_frostbite ~ ~ ~ {NoAI:1b}
+    ```
+9. Drowned skull crawler
     ```
         /summon withered_lands:skull_crawler_drowned ~ ~ ~ {NoAI:1b}
     ```
-9. Zombified Piglin skull crawler
+10. Zombified Piglin skull crawler
     ```
         /summon withered_lands:skull_crawler_piglin ~ ~ ~ {NoAI:1b}
     ```
