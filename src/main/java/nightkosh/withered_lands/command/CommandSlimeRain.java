@@ -1,10 +1,11 @@
 package nightkosh.withered_lands.command;
 
-import com.mojang.brigadier.arguments.BoolArgumentType;
+import net.minecraft.commands.arguments.BooleanArgument;
 import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 import com.mojang.brigadier.context.CommandContext;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
+import net.minecraft.server.permissions.PermissionCheck;
 import net.minecraft.server.permissions.Permissions;
 import nightkosh.withered_lands.world_event.WorldEventManager;
 
@@ -26,11 +27,11 @@ public class CommandSlimeRain {
 
     public static LiteralArgumentBuilder<CommandSourceStack> getCommand() {
         return Commands.literal(NAME)
-                .requires(src -> src.permissions().hasPermission(Permissions.COMMANDS_ADMIN))
+                .requires(Commands.hasPermission(new PermissionCheck.Require(Permissions.COMMANDS_ADMIN)))
                 .executes(ctx -> CommandSlimeRain.execute(ctx, true))
-                .then(Commands.argument("state", BoolArgumentType.bool())
+                .then(Commands.argument("state", BooleanArgument.bool())
                         .executes(ctx ->
-                                execute(ctx, BoolArgumentType.getBool(ctx, "state"))));
+                                execute(ctx, BooleanArgument.getBool(ctx, "state"))));
     }
 
 }

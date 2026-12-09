@@ -1,6 +1,7 @@
 package nightkosh.withered_lands.entity.wolf;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Holder;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
@@ -83,19 +84,29 @@ public class ZombieDog extends AUndeadDog {
 
     @Override
     protected SoundEvent getAmbientSound() {
-        return SoundEvents.WOLF_SOUNDS.get(WolfSoundVariants.SoundSet.ANGRY).adultSounds().ambientSound().value();
+        return SoundEvents.WOLF_SOUNDS.get(WolfSoundVariants.SoundSet.ANGRY)
+                .adultSounds()
+                .ambientSound()
+                .map(Holder::value)
+                .orElse(null);
     }
 
-    @Nonnull
     @Override
     protected SoundEvent getHurtSound(@Nonnull DamageSource damageSource) {
-        return SoundEvents.WOLF_SOUNDS.get(WolfSoundVariants.SoundSet.ANGRY).adultSounds().hurtSound().value();
+        return SoundEvents.WOLF_SOUNDS.get(WolfSoundVariants.SoundSet.ANGRY)
+                .adultSounds()
+                .hurtSound()
+                .map(Holder::value)
+                .orElse(null);
     }
 
-    @Nonnull
     @Override
     protected SoundEvent getDeathSound() {
-        return SoundEvents.WOLF_SOUNDS.get(WolfSoundVariants.SoundSet.ANGRY).adultSounds().deathSound().value();
+        return SoundEvents.WOLF_SOUNDS.get(WolfSoundVariants.SoundSet.ANGRY)
+                .adultSounds()
+                .deathSound()
+                .map(Holder::value)
+                .orElse(null);
     }
 
     @Override

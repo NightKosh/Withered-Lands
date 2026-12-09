@@ -85,7 +85,7 @@ public class SlimeRainEvent {
             this.setPhaseTicks();
             this.progressBar.setVisible(true);
             this.progressBar.setName(SLIME_RAIN_NAME);
-            this.progressBar.setProgress(Mth.clamp(this.ticks / (float) EVENT_TICKS, 0, 1));
+            this.progressBar.setProgress(Math.clamp(this.ticks / (float) EVENT_TICKS, 0, 1));
         } else {
             this.progressBar.setVisible(false);
         }
@@ -140,7 +140,7 @@ public class SlimeRainEvent {
             end(level);
             markDirty.run();
         } else if (this.ticks % TimeHelper.SECONDS_1 == 0) {
-            this.progressBar.setProgress(Mth.clamp(this.ticks / (float) EVENT_TICKS, 0, 1));
+            this.progressBar.setProgress(Math.clamp(this.ticks / (float) EVENT_TICKS, 0, 1));
             this.updatePlayers(level);
             for (var player : this.progressBar.getPlayers()) {
                 var pos = new BlockPos(
@@ -210,7 +210,7 @@ public class SlimeRainEvent {
                 if (daysAfterMinimalTime >= 0) {
                     var chance = level.getRandom().nextInt(100);
                     // 4% + 4% per day, max 90%
-                    var maxChance = Mth.clamp((daysAfterMinimalTime + 1) * WLConfigs.SLIME_RAIN_CHANCE.get(), 0, 90);
+                    var maxChance = Math.clamp((daysAfterMinimalTime + 1) * WLConfigs.SLIME_RAIN_CHANCE.get(), 0, 90);
                     if (WLConfigs.DEBUG_MODE.get()) {
                         LOGGER.info("Slime Rain chance {}, required range 0 - {}", chance, maxChance);
                     }

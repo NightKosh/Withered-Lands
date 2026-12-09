@@ -6,8 +6,8 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.block.BaseTorchBlock;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.PushReaction;
@@ -32,7 +32,7 @@ public class ExtinguishedTorchBlock extends BaseTorchBlock {
         this(BlockBehaviour.Properties.of()
                 .noCollision()
                 .instabreak()
-                .sound(SoundType.WOOD)
+                .sound(BlockSoundSets.WOOD)
                 .pushReaction(PushReaction.POPPED)
                 .setId(key));
     }

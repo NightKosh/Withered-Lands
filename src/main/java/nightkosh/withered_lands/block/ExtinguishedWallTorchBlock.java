@@ -9,6 +9,7 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.ScheduledTickAccess;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
@@ -40,7 +41,7 @@ public class ExtinguishedWallTorchBlock extends ExtinguishedTorchBlock {
         this(Properties.of()
                 .noCollision()
                 .instabreak()
-                .sound(SoundType.WOOD)
+                .sound(BlockSoundSets.WOOD)
                 .pushReaction(PushReaction.POPPED)
                 .setId(key));
         this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH));

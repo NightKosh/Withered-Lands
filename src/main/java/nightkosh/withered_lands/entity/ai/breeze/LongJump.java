@@ -68,7 +68,7 @@ public class LongJump extends Behavior<ABreeze> {
     public boolean canRun(ServerLevel level, ABreeze breeze) {
         if (!breeze.onGround() && !breeze.isInWater()) {
             return false;
-        } else if (breeze.isInFluidDeeperThan(breeze.getFluidJumpThreshold(), FluidTags.ENTITY_FLOATABLE) || breeze.isInLava()) {
+        } else if (breeze.isFluidDeepEnoughToSwim(FluidTags.ENTITY_FLOATABLE) || breeze.isInLava()) {
             return false;
         } else if (breeze.getBrain().checkMemory(MemoryModuleType.BREEZE_JUMP_TARGET, MemoryStatus.VALUE_PRESENT)) {
             return true;

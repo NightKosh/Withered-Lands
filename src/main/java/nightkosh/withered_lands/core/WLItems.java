@@ -434,11 +434,13 @@ public class WLItems {
             () -> new Item(new Item.Properties()
                     .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, "advancement_call_of_the_abyss")))));
 
-    private static DeferredHolder<Item, Item> registerEgg(DeferredHolder entityHolder, String id) {
+    private static DeferredHolder<Item, Item> registerEgg(
+            DeferredHolder<EntityType<?>, ? extends EntityType<? extends LivingEntity>> entityHolder,
+            String id) {
         return ITEMS_REGISTER.register(
                 id, () -> new SpawnEggItem(new Item.Properties()
                         .setId(ResourceKey.create(Registries.ITEM, fromNamespaceAndPath(ModInfo.ID, id)))
-                        .spawnEgg(((DeferredHolder<EntityType<?>, EntityType<? extends LivingEntity>>) entityHolder).get())));
+                        .spawns(entityHolder.get())));
     }
 
     public static void register(IEventBus eventBus) {

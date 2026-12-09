@@ -1,11 +1,18 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type" : "minecraft:crafting_shaped",
   "group" : "torch",
   "category": "misc",
-  "ingredients": [
-    "minecraft:copper_torch"
+  "pattern": [
+    "ttt",
+    "tdt",
+    "ttt"
   ],
+  "key": {
+    "t": "minecraft:copper_torch",
+    "d": "withered_lands:ethereal_dust"
+  },
   "result" : {
-    "id": "withered_lands:extinguished_copper_torch"
+    "id": "withered_lands:extinguished_copper_torch",
+    "count" : 8
   }
 }

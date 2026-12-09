@@ -59,7 +59,7 @@ public class GiantFrog extends ADayMonster {
         super(entityType, level);
         this.lookControl = new FrogLC(this);
         this.setPathfindingMalus(PathType.WATER, 4);
-        this.setPathfindingMalus(PathType.TRAPDOOR, -1);
+        this.setPathfindingMalus(PathType.DROP_DOWN, -1);
         this.moveControl = new SmoothSwimmingMoveControl(this, 85, 10, 0.02F, 0.1F, true);
     }
 

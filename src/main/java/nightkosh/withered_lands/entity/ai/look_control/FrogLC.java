@@ -1,6 +1,6 @@
 package nightkosh.withered_lands.entity.ai.look_control;
 
-import net.minecraft.world.entity.ai.control.LookControl;
+import net.minecraft.world.entity.ai.control.StandardLookControl;
 import nightkosh.withered_lands.entity.swamp.GiantFrog;
 
 /**
@@ -9,7 +9,7 @@ import nightkosh.withered_lands.entity.swamp.GiantFrog;
  * @author NightKosh
  * @license Lesser GNU Public License v3 (http://www.gnu.org/licenses/lgpl.html)
  */
-public class FrogLC extends LookControl {
+public class FrogLC extends StandardLookControl {
 
     public FrogLC(GiantFrog frog) {
         super(frog);

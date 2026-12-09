@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "withered_lands:slime_molten"
+    "withered_lands:slime_molten",
+    "withered_lands:bat_blazing"
   ]
 }

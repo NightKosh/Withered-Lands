@@ -1,10 +1,15 @@
 package nightkosh.withered_lands.event;
 
+import net.minecraft.client.core.registries.ClientRegistries;
 import net.minecraft.client.renderer.entity.*;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+import net.neoforged.neoforge.registries.RegisterEvent;
 import nightkosh.withered_lands.core.ModInfo;
 import nightkosh.withered_lands.core.WLConfigs;
 import nightkosh.withered_lands.core.WLEntities;
@@ -58,99 +63,104 @@ import static nightkosh.withered_lands.WitheredLandsMod.LOGGER;
 public class WLEventsClient {
 
     @SubscribeEvent
-    public static void onRegisterRenderers(EntityRenderersEvent.RegisterRenderers event) {
-        if (WLConfigs.DEBUG_MODE.get()) {
-            LOGGER.info("EntityRenderersEvent.RegisterRenderers event triggered");
-        }
-        // slimes
-        event.registerEntityRenderer(WLEntities.SLIME_VERDANT.get(), SlimeVerdantRenderer::new);
-        event.registerEntityRenderer(WLEntities.SLIME_SANDY.get(), SlimeSandyRenderer::new);
-        event.registerEntityRenderer(WLEntities.SLIME_FROZEN.get(), SlimeFrozenRenderer::new);
-        event.registerEntityRenderer(WLEntities.SLIME_MUD.get(), SlimeMudRenderer::new);
-        event.registerEntityRenderer(WLEntities.SLIME_JUNGLE.get(), SlimeJungleRenderer::new);
-        event.registerEntityRenderer(WLEntities.SLIME_CAVE.get(), SlimeCaveRenderer::new);
-        event.registerEntityRenderer(WLEntities.SLIME_ABYSSAL.get(), SlimeAbyssalRenderer::new);
-        event.registerEntityRenderer(WLEntities.SLIME_TOXIC_SLUDGE.get(), SlimeToxicSludgeRenderer::new);
-        event.registerEntityRenderer(WLEntities.SLIME_MOLTEN.get(), SlimeMoltenRenderer::new);
-        // bats
-        event.registerEntityRenderer(WLEntities.BAT_CAVE.get(), BatCaveRenderer::new);
-        event.registerEntityRenderer(WLEntities.BAT_VAMPIRE.get(), BatVampireRenderer::new);
-        event.registerEntityRenderer(WLEntities.BAT_ICE.get(), BatIceRenderer::new);
-        event.registerEntityRenderer(WLEntities.BAT_FLYING_FOX.get(), BatFlyingFoxRenderer::new);
-        event.registerEntityRenderer(WLEntities.BAT_BLAZING.get(), BatBlazingRenderer::new);
-        event.registerEntityRenderer(WLEntities.BAT_WITHERED.get(), BatWitheredRenderer::new);
-        event.registerEntityRenderer(WLEntities.BAT_VOLATILE.get(), BatVolatileRenderer::new);
-        event.registerEntityRenderer(WLEntities.BAT_CHORUS.get(), BatChorusRenderer::new);
-        // crawlers
-        event.registerEntityRenderer(WLEntities.SKULL_CRAWLER_SKELETON.get(), SkullCrawlerSkeletonRenderer::new);
-        event.registerEntityRenderer(WLEntities.SKULL_CRAWLER_STRAY.get(), SkullCrawlerStrayRenderer::new);
-        event.registerEntityRenderer(WLEntities.SKULL_CRAWLER_BOGGED.get(), SkullCrawlerBoggedRenderer::new);
-        event.registerEntityRenderer(WLEntities.SKULL_CRAWLER_PARCHED.get(), SkullCrawlerParchedRenderer::new);
-        event.registerEntityRenderer(WLEntities.SKULL_CRAWLER_WITHER.get(), SkullCrawlerWitherRenderer::new);
-        event.registerEntityRenderer(WLEntities.SKULL_CRAWLER_ZOMBIE.get(), SkullCrawlerZombieRenderer::new);
-        event.registerEntityRenderer(WLEntities.SKULL_CRAWLER_HUSK.get(), SkullCrawlerHuskRenderer::new);
-        event.registerEntityRenderer(WLEntities.SKULL_CRAWLER_DROWNED.get(), SkullCrawlerDrownedRenderer::new);
-        event.registerEntityRenderer(WLEntities.SKULL_CRAWLER_PIGLIN.get(), SkullCrawlerPiglinRenderer::new);
-        // breeze
-        event.registerEntityRenderer(WLEntities.THUNDERSTORM.get(), ThunderstormRenderer::new);
-        event.registerEntityRenderer(WLEntities.BLIZZARD.get(), BlizzardRenderer::new);
-        event.registerEntityRenderer(WLEntities.SAND_DEVIL.get(), SandDevilRenderer::new);
-        event.registerEntityRenderer(WLEntities.DIRGE_GALE.get(), DirgeGaleRenderer::new);
-        // ghosts
-        event.registerEntityRenderer(WLEntities.HOLLOW_STALKER.get(), HollowStalkerRenderer::new);
-        event.registerEntityRenderer(WLEntities.LOST_SOUL.get(), LostSoulRenderer::new);
-        // spiders
-        event.registerEntityRenderer(WLEntities.CAVE_SPIDER.get(), CaveSpiderRenderer::new);
-        // creepers
-        event.registerEntityRenderer(WLEntities.DESERT_CREEPER.get(), DesertCreeperRenderer::new);
-        event.registerEntityRenderer(WLEntities.SNOWY_CREEPER.get(), SnowyCreeperRenderer::new);
-        event.registerEntityRenderer(WLEntities.CAVE_CREEPER.get(), CaveCreeperRenderer::new);
-        event.registerEntityRenderer(WLEntities.DEEPSLATE_CREEPER.get(), DeepslateCreeperRenderer::new);
-        // wolves
-        event.registerEntityRenderer(WLEntities.SKELETON_DOG.get(), SkeletonDogRenderer::new);
-        event.registerEntityRenderer(WLEntities.ZOMBIE_DOG.get(), ZombieDogRenderer::new);
-        event.registerEntityRenderer(WLEntities.BARGHEST.get(), BarghestRenderer::new);
-        // cats
-        event.registerEntityRenderer(WLEntities.SKELETON_CAT.get(), SkeletonCatRenderer::new);
-        event.registerEntityRenderer(WLEntities.ZOMBIE_CAT.get(), ZombieCatRenderer::new);
-        // horses
-        event.registerEntityRenderer(WLEntities.SKELETON_HORSE.get(), SkeletonHorseRenderer::new);
-        event.registerEntityRenderer(WLEntities.ZOMBIE_HORSE.get(), ZombieHorseRenderer::new);
-        // underwater mobs
-        event.registerEntityRenderer(WLEntities.DROWNED_SAILOR.get(), DrownedSailorRenderer::new);
-        event.registerEntityRenderer(WLEntities.PHANTOM_DIVER.get(), PhantomDiverRenderer::new);
-        event.registerEntityRenderer(WLEntities.SWAMP_THING.get(), SwampThingRenderer::new);
-        event.registerEntityRenderer(WLEntities.GIANT_FROG.get(), GiantFrogRenderer::new);
-        // fishes
-        event.registerEntityRenderer(WLEntities.MINNOW.get(), MinnowRenderer::new);
-        event.registerEntityRenderer(WLEntities.PIRANHA.get(), PiranhaRenderer::new);
-        event.registerEntityRenderer(WLEntities.PIKE.get(), PikeRenderer::new);
-        event.registerEntityRenderer(WLEntities.JELLYFISH_WHITE.get(), WhiteJellyfishRenderer::new);
-        event.registerEntityRenderer(WLEntities.JELLYFISH_BLUE.get(), BlueJellyfishRenderer::new);
-        event.registerEntityRenderer(WLEntities.JELLYFISH_GREEN.get(), GreenJellyfishRenderer::new);
-        event.registerEntityRenderer(WLEntities.JELLYFISH_YELLOW.get(), YellowJellyfishRenderer::new);
-        event.registerEntityRenderer(WLEntities.JELLYFISH_RED.get(), RedJellyfishRenderer::new);
-        event.registerEntityRenderer(WLEntities.JELLYFISH_PINK.get(), PinkJellyfishRenderer::new);
-        event.registerEntityRenderer(WLEntities.JELLYFISH_PURPLE.get(), PurpleJellyfishRenderer::new);
-        // desert
-        event.registerEntityRenderer(WLEntities.MUMMY.get(), MummyRenderer::new);
-        // snow
-        event.registerEntityRenderer(WLEntities.SNOWMAN.get(), SnowmanRenderer::new);
-        // giant
-        event.registerEntityRenderer(WLEntities.HILL_GIANT.get(), HillGiantRenderer::new);
-        event.registerEntityRenderer(WLEntities.FROZEN_GIANT.get(), FrozenGiantRenderer::new);
-        // other
-        event.registerEntityRenderer(WLEntities.POSSESSED_ARMOR.get(), PossessedArmorRenderer::new);
-        event.registerEntityRenderer(WLEntities.MIMIC.get(), MimicRenderer::new);
-        event.registerEntityRenderer(WLEntities.SKELETON.get(), WLSkeletonRenderer::new);
-        event.registerEntityRenderer(WLEntities.ILLUSIONER.get(), IllusionerRenderer::new);
-        event.registerEntityRenderer(WLEntities.KILLER_BUNNY.get(), RabbitRenderer::new);
+    public static void onRegisterRenderers(RegisterEvent event) {
+        event.register(ClientRegistries.ENTITY_RENDERER, helper -> {
+            // slimes
+            registerEntityRenderer(helper, WLEntities.SLIME_VERDANT, SlimeVerdantRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SLIME_SANDY, SlimeSandyRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SLIME_FROZEN, SlimeFrozenRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SLIME_MUD, SlimeMudRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SLIME_JUNGLE, SlimeJungleRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SLIME_CAVE, SlimeCaveRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SLIME_ABYSSAL, SlimeAbyssalRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SLIME_TOXIC_SLUDGE, SlimeToxicSludgeRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SLIME_MOLTEN, SlimeMoltenRenderer::new);
+            // bats
+            registerEntityRenderer(helper, WLEntities.BAT_CAVE, BatCaveRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BAT_VAMPIRE, BatVampireRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BAT_ICE, BatIceRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BAT_FLYING_FOX, BatFlyingFoxRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BAT_BLAZING, BatBlazingRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BAT_WITHERED, BatWitheredRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BAT_VOLATILE, BatVolatileRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BAT_CHORUS, BatChorusRenderer::new);
+            // crawlers
+            registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_SKELETON, SkullCrawlerSkeletonRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_STRAY, SkullCrawlerStrayRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_BOGGED, SkullCrawlerBoggedRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_PARCHED, SkullCrawlerParchedRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_WITHER, SkullCrawlerWitherRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_ZOMBIE, SkullCrawlerZombieRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_HUSK, SkullCrawlerHuskRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_DROWNED, SkullCrawlerDrownedRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_PIGLIN, SkullCrawlerPiglinRenderer::new);
+            // breeze
+            registerEntityRenderer(helper, WLEntities.THUNDERSTORM, ThunderstormRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BLIZZARD, BlizzardRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SAND_DEVIL, SandDevilRenderer::new);
+            registerEntityRenderer(helper, WLEntities.DIRGE_GALE, DirgeGaleRenderer::new);
+            // ghosts
+            registerEntityRenderer(helper, WLEntities.HOLLOW_STALKER, HollowStalkerRenderer::new);
+            registerEntityRenderer(helper, WLEntities.LOST_SOUL, LostSoulRenderer::new);
+            // spiders
+            registerEntityRenderer(helper, WLEntities.CAVE_SPIDER, CaveSpiderRenderer::new);
+            // creepers
+            registerEntityRenderer(helper, WLEntities.DESERT_CREEPER, DesertCreeperRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SNOWY_CREEPER, SnowyCreeperRenderer::new);
+            registerEntityRenderer(helper, WLEntities.CAVE_CREEPER, CaveCreeperRenderer::new);
+            registerEntityRenderer(helper, WLEntities.DEEPSLATE_CREEPER, DeepslateCreeperRenderer::new);
+            // wolves
+            registerEntityRenderer(helper, WLEntities.SKELETON_DOG, SkeletonDogRenderer::new);
+            registerEntityRenderer(helper, WLEntities.ZOMBIE_DOG, ZombieDogRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BARGHEST, BarghestRenderer::new);
+            // cats
+            registerEntityRenderer(helper, WLEntities.SKELETON_CAT, SkeletonCatRenderer::new);
+            registerEntityRenderer(helper, WLEntities.ZOMBIE_CAT, ZombieCatRenderer::new);
+            // horses
+            registerEntityRenderer(helper, WLEntities.SKELETON_HORSE, SkeletonHorseRenderer::new);
+            registerEntityRenderer(helper, WLEntities.ZOMBIE_HORSE, ZombieHorseRenderer::new);
+            // underwater mobs
+            registerEntityRenderer(helper, WLEntities.DROWNED_SAILOR, DrownedSailorRenderer::new);
+            registerEntityRenderer(helper, WLEntities.PHANTOM_DIVER, PhantomDiverRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SWAMP_THING, SwampThingRenderer::new);
+            registerEntityRenderer(helper, WLEntities.GIANT_FROG, GiantFrogRenderer::new);
+            // fishes
+            registerEntityRenderer(helper, WLEntities.MINNOW, MinnowRenderer::new);
+            registerEntityRenderer(helper, WLEntities.PIRANHA, PiranhaRenderer::new);
+            registerEntityRenderer(helper, WLEntities.PIKE, PikeRenderer::new);
+            registerEntityRenderer(helper, WLEntities.JELLYFISH_WHITE, WhiteJellyfishRenderer::new);
+            registerEntityRenderer(helper, WLEntities.JELLYFISH_BLUE, BlueJellyfishRenderer::new);
+            registerEntityRenderer(helper, WLEntities.JELLYFISH_GREEN, GreenJellyfishRenderer::new);
+            registerEntityRenderer(helper, WLEntities.JELLYFISH_YELLOW, YellowJellyfishRenderer::new);
+            registerEntityRenderer(helper, WLEntities.JELLYFISH_RED, RedJellyfishRenderer::new);
+            registerEntityRenderer(helper, WLEntities.JELLYFISH_PINK, PinkJellyfishRenderer::new);
+            registerEntityRenderer(helper, WLEntities.JELLYFISH_PURPLE, PurpleJellyfishRenderer::new);
+            // desert
+            registerEntityRenderer(helper, WLEntities.MUMMY, MummyRenderer::new);
+            // snow
+            registerEntityRenderer(helper, WLEntities.SNOWMAN, SnowmanRenderer::new);
+            // giant
+            registerEntityRenderer(helper, WLEntities.HILL_GIANT, HillGiantRenderer::new);
+            registerEntityRenderer(helper, WLEntities.FROZEN_GIANT, FrozenGiantRenderer::new);
+            // other
+            registerEntityRenderer(helper, WLEntities.POSSESSED_ARMOR, PossessedArmorRenderer::new);
+            registerEntityRenderer(helper, WLEntities.MIMIC, MimicRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SKELETON, WLSkeletonRenderer::new);
+            registerEntityRenderer(helper, WLEntities.ILLUSIONER, IllusionerRenderer::new);
+            registerEntityRenderer(helper, WLEntities.KILLER_BUNNY, RabbitRenderer::new);
 
-        // projectiles
-        event.registerEntityRenderer(WLEntities.FROZEN_SNOWBALL.get(), ThrownItemRenderer::new);
-        event.registerEntityRenderer(WLEntities.BLIZZARD_WIND_CHARGE.get(), ThrownItemRenderer::new);
-        event.registerEntityRenderer(WLEntities.SAND_DEVIL_WIND_CHARGE.get(), ThrownItemRenderer::new);
-        event.registerEntityRenderer(WLEntities.DIRGE_GALE_WIND_CHARGE.get(), ThrownItemRenderer::new);
+            // projectiles
+            registerEntityRenderer(helper, WLEntities.FROZEN_SNOWBALL, ThrownItemRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BLIZZARD_WIND_CHARGE, ThrownItemRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SAND_DEVIL_WIND_CHARGE, ThrownItemRenderer::new);
+            registerEntityRenderer(helper, WLEntities.DIRGE_GALE_WIND_CHARGE, ThrownItemRenderer::new);
+        });
+    }
+
+    private static <T extends Entity> void registerEntityRenderer(
+            RegisterEvent.RegisterHelper<EntityRendererProvider<?>> helper,
+            DeferredHolder<EntityType<?>, ? extends EntityType<? extends T>> entityType, EntityRendererProvider<T> renderer) {
+        helper.register(entityType.getId(), renderer);
     }
 
     @SubscribeEvent

@@ -4,7 +4,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.neoforged.bus.api.IEventBus;
@@ -31,7 +31,7 @@ public class WLBlocks {
             Registries.BLOCK, fromNamespaceAndPath(ModInfo.ID, "slime_gel_chunk"));
     public static final DeferredHolder<Block, Block> SLIME_GEL_CHUNK = registerBlock(
             "slime_gel_chunk", () -> new Block(BlockBehaviour.Properties.of()
-                    .sound(SoundType.SLIME_BLOCK)
+                    .sound(BlockSoundSets.SLIME_BLOCK)
                     .mapColor(MapColor.GRASS)
                     .friction(0.8F)
                     .noOcclusion()

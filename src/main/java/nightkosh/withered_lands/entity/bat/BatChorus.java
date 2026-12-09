@@ -51,7 +51,7 @@ public class BatChorus extends AHostileBat {
             for (int i = 0; i < 16; i++) {
 
                 double x = entity.getX() + (entity.getRandom().nextDouble() - 0.5) * DIAMETER;
-                double y = Mth.clamp(
+                double y = Math.clamp(
                         entity.getY() + (entity.getRandom().nextDouble() - 0.5) * DIAMETER,
                         level.getMinY(),
                         level.getMinY() + ((ServerLevel) level).getLogicalHeight() - 1);

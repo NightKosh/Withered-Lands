@@ -46,9 +46,7 @@ public class FrozenSnowball extends ThrowableItemProjectile {
 
     private ParticleOptions getParticle() {
         var itemstack = this.getItem();
-        return itemstack.isEmpty() ?
-                ParticleTypes.ITEM_SNOWBALL :
-                new ItemParticleOption(ParticleTypes.ITEM, itemstack.getItem());
+        return new ItemParticleOption(ParticleTypes.ITEM, itemstack.getItem());
     }
 
     @Override

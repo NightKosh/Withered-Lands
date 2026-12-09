@@ -1,9 +1,11 @@
 package nightkosh.withered_lands.entity;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.EntityDataSerializers;
 import net.minecraft.network.syncher.SynchedEntityData;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
@@ -199,13 +201,15 @@ public class Mimic extends AMonster implements IJumpingCube {
     @Nonnull
     @Override
     protected SoundEvent getHurtSound(@Nonnull DamageSource damageSource) {
-        return SoundEvents.WOOD_HIT;
+        return BuiltInRegistries.SOUND_EVENT.getValue(
+                Identifier.withDefaultNamespace("block.wood.hit"));
     }
 
     @Nonnull
     @Override
     protected SoundEvent getDeathSound() {
-        return SoundEvents.WOOD_BREAK;
+        return BuiltInRegistries.SOUND_EVENT.getValue(
+                Identifier.withDefaultNamespace("block.wood.break"));
     }
 
     @Nullable
@@ -216,7 +220,8 @@ public class Mimic extends AMonster implements IJumpingCube {
 
     @Override
     public SoundEvent getJumpEndSound() {
-        return SoundEvents.WOOD_PLACE;
+        return BuiltInRegistries.SOUND_EVENT.getValue(
+                Identifier.withDefaultNamespace("block.wood.place"));
     }
 
     @Nullable

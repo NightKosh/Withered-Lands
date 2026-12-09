@@ -1,6 +1,7 @@
 package nightkosh.withered_lands.entity.cat;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Holder;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
@@ -85,19 +86,29 @@ public class ZombieCat extends AUndeadCat {
 
     @Override
     protected SoundEvent getAmbientSound() {
-        return SoundEvents.CAT_SOUNDS.get(CatSoundVariants.SoundSet.CLASSIC).adultSounds().ambientSound().value();
+        return SoundEvents.CAT_SOUNDS.get(CatSoundVariants.SoundSet.CLASSIC)
+                .adultSounds()
+                .ambientSound()
+                .map(Holder::value)
+                .orElse(null);
     }
 
-    @Nonnull
     @Override
     protected SoundEvent getHurtSound(@Nonnull DamageSource damageSource) {
-        return SoundEvents.CAT_SOUNDS.get(CatSoundVariants.SoundSet.CLASSIC).adultSounds().hurtSound().value();
+        return SoundEvents.CAT_SOUNDS.get(CatSoundVariants.SoundSet.CLASSIC)
+                .adultSounds()
+                .hurtSound()
+                .map(Holder::value)
+                .orElse(null);
     }
 
-    @Nonnull
     @Override
     protected SoundEvent getDeathSound() {
-        return SoundEvents.CAT_SOUNDS.get(CatSoundVariants.SoundSet.CLASSIC).adultSounds().deathSound().value();
+        return SoundEvents.CAT_SOUNDS.get(CatSoundVariants.SoundSet.CLASSIC)
+                .adultSounds()
+                .deathSound()
+                .map(Holder::value)
+                .orElse(null);
     }
 
     @Override

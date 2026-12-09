@@ -10,11 +10,9 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.ai.ActivityData;
-import net.minecraft.world.entity.ai.Brain;
 import net.minecraft.world.entity.ai.behavior.*;
 import net.minecraft.world.entity.ai.behavior.declarative.BehaviorBuilder;
 import net.minecraft.world.entity.ai.memory.MemoryModuleType;
@@ -179,8 +177,10 @@ public class GiantFrogAi {
             if (!blockstate.is(BlockTags.FROG_PREFER_JUMP_TO) && !blockstate1.is(BlockTags.FROG_PREFER_JUMP_TO)) {
                 var pathfindingcontext = new PathfindingContext(mob.level(), mob);
                 var pathtype = WalkNodeEvaluator.getPathTypeStatic(pathfindingcontext, pos.mutable());
-                var pathtype1 = WalkNodeEvaluator.getPathTypeStatic(pathfindingcontext, blockpos.mutable());
-                return pathtype == PathType.TRAPDOOR || (blockstate.isAir() && pathtype1 == PathType.TRAPDOOR) || LongJumpToRandomPos.defaultAcceptableLandingSpot(mob, pos);
+                var pathTypeBelow = WalkNodeEvaluator.getPathTypeStatic(pathfindingcontext, blockpos.mutable());
+                return pathtype == PathType.DROP_DOWN ||
+                        (blockstate.isAir() && pathTypeBelow == PathType.DROP_DOWN) ||
+                        LongJumpToRandomPos.defaultAcceptableLandingSpot(mob, pos);
             } else {
                 return true;
             }

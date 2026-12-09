@@ -11,7 +11,7 @@ import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.ScheduledTickAccess;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.MapColor;
@@ -42,7 +42,7 @@ public class SandLayerBlock extends Block {
                 .forceSolidOff()
                 .randomTicks()
                 .strength(0.1F)
-                .sound(SoundType.SAND)
+                .sound(BlockSoundSets.SAND)
                 .pushReaction(PushReaction.POPPED)
                 .setId(key));
     }

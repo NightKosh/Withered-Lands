@@ -162,7 +162,7 @@ public abstract class AHostileBat extends AMonster {
     }
 
     @Override
-    protected void checkFallDamage(double y, boolean onGround, @Nonnull BlockState state, @Nonnull BlockPos pos) {
+    protected void checkFallDamage(boolean onGround, @Nonnull BlockState state, @Nonnull BlockPos pos) {
     }
 
     @Override

@@ -5,6 +5,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.*;
@@ -37,7 +38,7 @@ public class Skull extends Block {
         this(Properties.of()
                 .instrument(NoteBlockInstrument.SKELETON)
                 .setId(id)
-                .sound(SoundType.BONE_BLOCK)
+                .sound(BlockSoundSets.BONE_BLOCK)
                 .noCollision()
                 .pushReaction(PushReaction.POPPED)
                 .strength(0.1F, 0));
