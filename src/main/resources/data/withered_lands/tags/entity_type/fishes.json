@@ -1,9 +1,9 @@
 {
   "replace": false,
   "values": [
-    "withered_lands:minnow",
-    "withered_lands:snowy_walleye",
-    "withered_lands:piranha",
-    "withered_lands:pike"
+    "withered_lands:fish_minnow",
+    "withered_lands:fish_snowy_walleye",
+    "withered_lands:fish_piranha",
+    "withered_lands:fish_pike"
   ]
 }

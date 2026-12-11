@@ -187,17 +187,17 @@ public class WLItems {
             registerEgg(WLEntities.GIANT_FROG, "giant_frog_spawn_egg");
 
     // fishes
-    public static final DeferredHolder<Item, Item> MINNOW_EGG =
-            registerEgg(WLEntities.MINNOW, "minnow_spawn_egg");
+    public static final DeferredHolder<Item, Item> FISH_MINNOW_EGG =
+            registerEgg(WLEntities.FISH_MINNOW, "fish_minnow_spawn_egg");
 
-    public static final DeferredHolder<Item, Item> SNOWY_WALLEYE_EGG =
-            registerEgg(WLEntities.SNOWY_WALLEYE, "snowy_walleye_spawn_egg");
+    public static final DeferredHolder<Item, Item> FISH_SNOWY_WALLEYE_EGG =
+            registerEgg(WLEntities.FISH_SNOWY_WALLEYE, "fish_snowy_walleye_spawn_egg");
 
-    public static final DeferredHolder<Item, Item> PIRANHA_EGG =
-            registerEgg(WLEntities.PIRANHA, "piranha_spawn_egg");
+    public static final DeferredHolder<Item, Item> FISH_PIRANHA_EGG =
+            registerEgg(WLEntities.FISH_PIRANHA, "fish_piranha_spawn_egg");
 
-    public static final DeferredHolder<Item, Item> PIKE_EGG =
-            registerEgg(WLEntities.PIKE, "pike_spawn_egg");
+    public static final DeferredHolder<Item, Item> FISH_PIKE_EGG =
+            registerEgg(WLEntities.FISH_PIKE, "fish_pike_spawn_egg");
 
     public static final DeferredHolder<Item, Item> JELLYFISH_WHITE_EGG =
             registerEgg(WLEntities.JELLYFISH_WHITE, "jellyfish_white_spawn_egg");

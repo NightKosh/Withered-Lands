@@ -6,7 +6,6 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.Blocks;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -642,45 +641,45 @@ public class WLEntities {
                                     fromNamespaceAndPath(ModInfo.ID, "frozen_giant"))));
 
     // fishes
-    public static final DeferredHolder<EntityType<?>, EntityType<Minnow>> MINNOW =
-            ENTITY_TYPES_REGISTER.register("minnow",
+    public static final DeferredHolder<EntityType<?>, EntityType<Minnow>> FISH_MINNOW =
+            ENTITY_TYPES_REGISTER.register("fish_minnow",
                     () -> EntityType.Builder.of(Minnow::new, MobCategory.MONSTER)
                             .sized(0.5F, 0.3F)
                             .eyeHeight(0.195F)
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "minnow"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "fish_minnow"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<SnowyWalleye>> SNOWY_WALLEYE =
-            ENTITY_TYPES_REGISTER.register("snowy_walleye",
+    public static final DeferredHolder<EntityType<?>, EntityType<SnowyWalleye>> FISH_SNOWY_WALLEYE =
+            ENTITY_TYPES_REGISTER.register("fish_snowy_walleye",
                     () -> EntityType.Builder.of(SnowyWalleye::new, MobCategory.MONSTER)
                             .sized(0.5F, 0.3F)
                             .eyeHeight(0.195F)
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "snowy_walleye"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "fish_snowy_walleye"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<Piranha>> PIRANHA =
-            ENTITY_TYPES_REGISTER.register("piranha",
+    public static final DeferredHolder<EntityType<?>, EntityType<Piranha>> FISH_PIRANHA =
+            ENTITY_TYPES_REGISTER.register("fish_piranha",
                     () -> EntityType.Builder.of(Piranha::new, MobCategory.MONSTER)
                             .sized(0.5F, 0.4F)
                             .eyeHeight(0.26F)
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "piranha"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "fish_piranha"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<Pike>> PIKE =
-            ENTITY_TYPES_REGISTER.register("pike",
+    public static final DeferredHolder<EntityType<?>, EntityType<Pike>> FISH_PIKE =
+            ENTITY_TYPES_REGISTER.register("fish_pike",
                     () -> EntityType.Builder.of(Pike::new, MobCategory.MONSTER)
                             .sized(0.7F, 0.4F)
                             .eyeHeight(0.26F)
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "pike"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "fish_pike"))));
 
     public static final DeferredHolder<EntityType<?>, EntityType<WhiteJellyfish>> JELLYFISH_WHITE =
             ENTITY_TYPES_REGISTER.register("jellyfish_white",

@@ -127,10 +127,10 @@ public class WLEventsClient {
             registerEntityRenderer(helper, WLEntities.SWAMP_THING, SwampThingRenderer::new);
             registerEntityRenderer(helper, WLEntities.GIANT_FROG, GiantFrogRenderer::new);
             // fishes
-            registerEntityRenderer(helper, WLEntities.MINNOW, MinnowRenderer::new);
-            registerEntityRenderer(helper, WLEntities.SNOWY_WALLEYE, SnowyWalleyeRenderer::new);
-            registerEntityRenderer(helper, WLEntities.PIRANHA, PiranhaRenderer::new);
-            registerEntityRenderer(helper, WLEntities.PIKE, PikeRenderer::new);
+            registerEntityRenderer(helper, WLEntities.FISH_MINNOW, MinnowRenderer::new);
+            registerEntityRenderer(helper, WLEntities.FISH_SNOWY_WALLEYE, SnowyWalleyeRenderer::new);
+            registerEntityRenderer(helper, WLEntities.FISH_PIRANHA, PiranhaRenderer::new);
+            registerEntityRenderer(helper, WLEntities.FISH_PIKE, PikeRenderer::new);
             registerEntityRenderer(helper, WLEntities.JELLYFISH_WHITE, WhiteJellyfishRenderer::new);
             registerEntityRenderer(helper, WLEntities.JELLYFISH_BLUE, BlueJellyfishRenderer::new);
             registerEntityRenderer(helper, WLEntities.JELLYFISH_GREEN, GreenJellyfishRenderer::new);

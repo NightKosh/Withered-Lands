@@ -14,7 +14,7 @@
   ],
   "spawners": [
     {
-      "type": "withered_lands:piranha",
+      "type": "withered_lands:fish_piranha",
       "weight": 60,
       "count": {
         "type": "minecraft:uniform",

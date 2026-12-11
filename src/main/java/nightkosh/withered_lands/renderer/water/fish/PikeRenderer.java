@@ -29,7 +29,7 @@ public class PikeRenderer extends MobRenderer<Pike, SalmonRenderState, SalmonMod
     @Nonnull
     @Override
     public Identifier getTextureLocation(SalmonRenderState state) {
-        return WLTextures.PIKE;
+        return WLTextures.FISH_PIKE;
     }
 
     @Override

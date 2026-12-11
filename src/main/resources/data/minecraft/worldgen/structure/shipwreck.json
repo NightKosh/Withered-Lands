@@ -26,7 +26,7 @@
           }
         },
         {
-          "type": "withered_lands:piranha",
+          "type": "withered_lands:fish_piranha",
           "weight": 70,
           "count": {
             "type": "minecraft:uniform",
@@ -35,7 +35,7 @@
           }
         },
         {
-          "type": "withered_lands:minnow",
+          "type": "withered_lands:fish_minnow",
           "weight": 100,
           "count": {
             "type": "minecraft:uniform",

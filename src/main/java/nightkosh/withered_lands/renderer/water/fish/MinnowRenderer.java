@@ -29,7 +29,7 @@ public class MinnowRenderer extends MobRenderer<Minnow, LivingEntityRenderState,
     @Nonnull
     @Override
     public Identifier getTextureLocation(LivingEntityRenderState state) {
-        return WLTextures.MINNOW;
+        return WLTextures.FISH_MINNOW;
     }
 
     @Override

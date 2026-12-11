@@ -273,19 +273,19 @@ For more information, look at "minecraft NeoForge" README.txt file (it's not inc
 #### Fishes spawn:
 1. Minnow
     ```
-        /summon withered_lands:minnow ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:fish_minnow ~ ~ ~ {NoAI:1b}
     ``` 
 2. Piranha
     ```
-        /summon withered_lands:piranha ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:fish_piranha ~ ~ ~ {NoAI:1b}
     ``` 
 3. Snowy walleye
     ```
-        /summon withered_lands:snowy_walleye ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:fish_snowy_walleye ~ ~ ~ {NoAI:1b}
     ``` 
 4. Pike
     ```
-        /summon withered_lands:pike ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:fish_pike ~ ~ ~ {NoAI:1b}
     ``` 
 
 #### Jellyfishes spawn:

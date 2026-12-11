@@ -116,10 +116,10 @@ public class WLEventsEntityRegistration {
         event.put(WLEntities.DROWNED_SAILOR.get(), DrownedSailor.createAttributeSupplier());
         event.put(WLEntities.PHANTOM_DIVER.get(), PhantomDiver.createAttributeSupplier());
         // fishes
-        event.put(WLEntities.MINNOW.get(), Minnow.createAttributeSupplier());
-        event.put(WLEntities.SNOWY_WALLEYE.get(), SnowyWalleye.createAttributeSupplier());
-        event.put(WLEntities.PIRANHA.get(), Piranha.createAttributeSupplier());
-        event.put(WLEntities.PIKE.get(), Pike.createAttributeSupplier());
+        event.put(WLEntities.FISH_MINNOW.get(), Minnow.createAttributeSupplier());
+        event.put(WLEntities.FISH_SNOWY_WALLEYE.get(), SnowyWalleye.createAttributeSupplier());
+        event.put(WLEntities.FISH_PIRANHA.get(), Piranha.createAttributeSupplier());
+        event.put(WLEntities.FISH_PIKE.get(), Pike.createAttributeSupplier());
         event.put(WLEntities.JELLYFISH_WHITE.get(), WhiteJellyfish.createAttributeSupplier());
         event.put(WLEntities.JELLYFISH_BLUE.get(), BlueJellyfish.createAttributeSupplier());
         event.put(WLEntities.JELLYFISH_GREEN.get(), GreenJellyfish.createAttributeSupplier());
@@ -441,25 +441,25 @@ public class WLEventsEntityRegistration {
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
         // fishes
-        event.register(WLEntities.MINNOW.get(),
+        event.register(WLEntities.FISH_MINNOW.get(),
                 SpawnPlacementTypes.IN_WATER,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 Minnow::checkSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(WLEntities.SNOWY_WALLEYE.get(),
+        event.register(WLEntities.FISH_SNOWY_WALLEYE.get(),
                 SpawnPlacementTypes.IN_WATER,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 SnowyWalleye::checkSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(WLEntities.PIRANHA.get(),
+        event.register(WLEntities.FISH_PIRANHA.get(),
                 SpawnPlacementTypes.IN_WATER,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 Piranha::checkSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(WLEntities.PIKE.get(),
+        event.register(WLEntities.FISH_PIKE.get(),
                 SpawnPlacementTypes.IN_WATER,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 Pike::checkSpawnRules,

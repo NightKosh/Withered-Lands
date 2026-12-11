@@ -29,7 +29,7 @@ public class SnowyWalleyeRenderer extends MobRenderer<SnowyWalleye, LivingEntity
     @Nonnull
     @Override
     public Identifier getTextureLocation(LivingEntityRenderState state) {
-        return WLTextures.SNOWY_WALLEYE;
+        return WLTextures.FISH_SNOWY_WALLEYE;
     }
 
     @Override

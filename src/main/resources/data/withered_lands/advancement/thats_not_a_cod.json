@@ -17,48 +17,48 @@
   },
   "sends_telemetry_event": true,
   "criteria": {
-    "withered_lands:minnow": {
+    "withered_lands:fish_minnow": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:minnow"
+            "minecraft:entity_type": "withered_lands:fish_minnow"
           },
           "type": "minecraft:entity_properties"
         }
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:snowy_walleye": {
+    "withered_lands:fish_snowy_walleye": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:snowy_walleye"
+            "minecraft:entity_type": "withered_lands:fish_snowy_walleye"
           },
           "type": "minecraft:entity_properties"
         }
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:piranha": {
+    "withered_lands:fish_piranha": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:piranha"
+            "minecraft:entity_type": "withered_lands:fish_piranha"
           },
           "type": "minecraft:entity_properties"
         }
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:pike": {
+    "withered_lands:fish_pike": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:pike"
+            "minecraft:entity_type": "withered_lands:fish_pike"
           },
           "type": "minecraft:entity_properties"
         }
@@ -68,10 +68,10 @@
   },
   "requirements": [
     [
-      "withered_lands:minnow",
-      "withered_lands:snowy_walleye",
-      "withered_lands:piranha",
-      "withered_lands:pike"
+      "withered_lands:fish_minnow",
+      "withered_lands:fish_snowy_walleye",
+      "withered_lands:fish_piranha",
+      "withered_lands:fish_pike"
     ]
   ]
 }

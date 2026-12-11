@@ -29,7 +29,7 @@ public class PiranhaRenderer extends MobRenderer<Piranha, TropicalFishRenderStat
     @Nonnull
     @Override
     public Identifier getTextureLocation(TropicalFishRenderState state) {
-        return WLTextures.PIRANHA;
+        return WLTextures.FISH_PIRANHA;
     }
 
     @Override

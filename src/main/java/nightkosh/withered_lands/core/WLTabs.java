@@ -127,10 +127,10 @@ public class WLTabs {
                         output.accept(WLItems.ILLUSIONER_EGG.get());
                         output.accept(WLItems.KILLER_BUNNY_EGG.get());
                         // fishes
-                        output.accept(WLItems.MINNOW_EGG.get());
-                        output.accept(WLItems.SNOWY_WALLEYE_EGG.get());
-                        output.accept(WLItems.PIRANHA_EGG.get());
-                        output.accept(WLItems.PIKE_EGG.get());
+                        output.accept(WLItems.FISH_MINNOW_EGG.get());
+                        output.accept(WLItems.FISH_SNOWY_WALLEYE_EGG.get());
+                        output.accept(WLItems.FISH_PIRANHA_EGG.get());
+                        output.accept(WLItems.FISH_PIKE_EGG.get());
                         output.accept(WLItems.JELLYFISH_WHITE_EGG.get());
                         output.accept(WLItems.JELLYFISH_BLUE_EGG.get());
                         output.accept(WLItems.JELLYFISH_GREEN_EGG.get());

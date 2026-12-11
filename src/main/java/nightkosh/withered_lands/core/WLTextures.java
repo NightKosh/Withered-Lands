@@ -101,10 +101,10 @@ public final class WLTextures {
     public static final Identifier SWAMP_THING_OVERLAY = fromNamespaceAndPath(ModInfo.ID, "textures/entity/swamp/swamp_thing/overlay.png");
     public static final Identifier GIANT_FROG = withDefaultNamespace("textures/entity/frog/frog_cold.png");
     // fishes
-    public static final Identifier MINNOW = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/fish/minnow.png");
-    public static final Identifier SNOWY_WALLEYE = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/fish/snowy_walleye.png");
-    public static final Identifier PIRANHA = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/fish/piranha.png");
-    public static final Identifier PIKE = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/fish/pike.png");
+    public static final Identifier FISH_MINNOW = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/fish/minnow.png");
+    public static final Identifier FISH_SNOWY_WALLEYE = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/fish/snowy_walleye.png");
+    public static final Identifier FISH_PIRANHA = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/fish/piranha.png");
+    public static final Identifier FISH_PIKE = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/fish/pike.png");
     public static final Identifier JELLYFISH_WHITE = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/jellyfish/white.png");
     public static final Identifier JELLYFISH_BLUE = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/jellyfish/blue.png");
     public static final Identifier JELLYFISH_GREEN = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/jellyfish/green.png");

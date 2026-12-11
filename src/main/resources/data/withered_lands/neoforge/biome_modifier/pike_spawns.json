@@ -39,7 +39,7 @@
   ],
   "spawners": [
     {
-      "type": "withered_lands:pike",
+      "type": "withered_lands:fish_pike",
       "weight": 40,
       "count": {
         "type": "minecraft:uniform",
