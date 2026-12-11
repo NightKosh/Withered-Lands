@@ -102,6 +102,7 @@ public final class WLTextures {
     public static final Identifier GIANT_FROG = withDefaultNamespace("textures/entity/frog/frog_cold.png");
     // fishes
     public static final Identifier MINNOW = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/fish/minnow.png");
+    public static final Identifier SNOWY_WALLEYE = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/fish/snowy_walleye.png");
     public static final Identifier PIRANHA = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/fish/piranha.png");
     public static final Identifier PIKE = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/fish/pike.png");
     public static final Identifier JELLYFISH_WHITE = fromNamespaceAndPath(ModInfo.ID, "textures/entity/water/jellyfish/white.png");

@@ -13,6 +13,7 @@ import nightkosh.withered_lands.entity.ghost.LostSoul;
 import nightkosh.withered_lands.entity.slime.*;
 import nightkosh.withered_lands.entity.water.fish.Minnow;
 import nightkosh.withered_lands.entity.water.fish.Pike;
+import nightkosh.withered_lands.entity.water.fish.SnowyWalleye;
 import nightkosh.withered_lands.entity.water.fish.Piranha;
 import nightkosh.withered_lands.entity.wolf.SkeletonDog;
 import nightkosh.withered_lands.entity.wolf.ZombieDog;
@@ -87,6 +88,7 @@ public class InfernalMobsCompatibility {
                 classesAllowedMap.put(KillerBunny.class.getSimpleName(), false);
 
                 classesAllowedMap.put(Minnow.class.getSimpleName(), false);
+                classesAllowedMap.put(SnowyWalleye.class.getSimpleName(), false);
                 classesAllowedMap.put(Piranha.class.getSimpleName(), false);
                 classesAllowedMap.put(Pike.class.getSimpleName(), false);
 

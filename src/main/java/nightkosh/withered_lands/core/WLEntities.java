@@ -43,6 +43,7 @@ import nightkosh.withered_lands.entity.water.PhantomDiver;
 import nightkosh.withered_lands.entity.swamp.SwampThing;
 import nightkosh.withered_lands.entity.water.fish.Minnow;
 import nightkosh.withered_lands.entity.water.fish.Pike;
+import nightkosh.withered_lands.entity.water.fish.SnowyWalleye;
 import nightkosh.withered_lands.entity.water.jellyfish.*;
 import nightkosh.withered_lands.entity.water.fish.Piranha;
 import nightkosh.withered_lands.entity.wolf.Barghest;
@@ -650,6 +651,16 @@ public class WLEntities {
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
                                     fromNamespaceAndPath(ModInfo.ID, "minnow"))));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<SnowyWalleye>> SNOWY_WALLEYE =
+            ENTITY_TYPES_REGISTER.register("snowy_walleye",
+                    () -> EntityType.Builder.of(SnowyWalleye::new, MobCategory.MONSTER)
+                            .sized(0.5F, 0.3F)
+                            .eyeHeight(0.195F)
+                            .notInPeaceful()
+                            .build(ResourceKey.create(
+                                    Registries.ENTITY_TYPE,
+                                    fromNamespaceAndPath(ModInfo.ID, "snowy_walleye"))));
 
     public static final DeferredHolder<EntityType<?>, EntityType<Piranha>> PIRANHA =
             ENTITY_TYPES_REGISTER.register("piranha",

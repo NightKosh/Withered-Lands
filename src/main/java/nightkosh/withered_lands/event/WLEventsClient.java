@@ -45,6 +45,7 @@ import nightkosh.withered_lands.renderer.water.PhantomDiverRenderer;
 import nightkosh.withered_lands.renderer.swamp.SwampThingRenderer;
 import nightkosh.withered_lands.renderer.water.fish.MinnowRenderer;
 import nightkosh.withered_lands.renderer.water.fish.PikeRenderer;
+import nightkosh.withered_lands.renderer.water.fish.SnowyWalleyeRenderer;
 import nightkosh.withered_lands.renderer.water.fish.PiranhaRenderer;
 import nightkosh.withered_lands.renderer.water.jellyfish.*;
 import nightkosh.withered_lands.renderer.wolf.BarghestRenderer;
@@ -127,6 +128,7 @@ public class WLEventsClient {
             registerEntityRenderer(helper, WLEntities.GIANT_FROG, GiantFrogRenderer::new);
             // fishes
             registerEntityRenderer(helper, WLEntities.MINNOW, MinnowRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SNOWY_WALLEYE, SnowyWalleyeRenderer::new);
             registerEntityRenderer(helper, WLEntities.PIRANHA, PiranhaRenderer::new);
             registerEntityRenderer(helper, WLEntities.PIKE, PikeRenderer::new);
             registerEntityRenderer(helper, WLEntities.JELLYFISH_WHITE, WhiteJellyfishRenderer::new);

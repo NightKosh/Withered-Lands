@@ -15,7 +15,7 @@
           "count": 1
         },
         {
-          "type": "withered_lands:pike",
+          "type": "withered_lands:snowy_walleye",
           "weight": 70,
           "count": {
             "type": "minecraft:uniform",

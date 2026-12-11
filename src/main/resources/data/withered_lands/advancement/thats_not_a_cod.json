@@ -29,6 +29,18 @@
       },
       "trigger": "minecraft:player_killed_entity"
     },
+    "withered_lands:snowy_walleye": {
+      "conditions": {
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:snowy_walleye"
+          },
+          "type": "minecraft:entity_properties"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
     "withered_lands:piranha": {
       "conditions": {
         "entity": {
@@ -57,6 +69,7 @@
   "requirements": [
     [
       "withered_lands:minnow",
+      "withered_lands:snowy_walleye",
       "withered_lands:piranha",
       "withered_lands:pike"
     ]

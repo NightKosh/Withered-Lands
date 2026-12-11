@@ -279,7 +279,11 @@ For more information, look at "minecraft NeoForge" README.txt file (it's not inc
     ```
         /summon withered_lands:piranha ~ ~ ~ {NoAI:1b}
     ``` 
-3. Pike
+3. Snowy walleye
+    ```
+        /summon withered_lands:snowy_walleye ~ ~ ~ {NoAI:1b}
+    ``` 
+4. Pike
     ```
         /summon withered_lands:pike ~ ~ ~ {NoAI:1b}
     ``` 

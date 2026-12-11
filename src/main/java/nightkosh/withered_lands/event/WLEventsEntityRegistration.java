@@ -39,6 +39,7 @@ import nightkosh.withered_lands.entity.water.PhantomDiver;
 import nightkosh.withered_lands.entity.swamp.SwampThing;
 import nightkosh.withered_lands.entity.water.fish.Minnow;
 import nightkosh.withered_lands.entity.water.fish.Pike;
+import nightkosh.withered_lands.entity.water.fish.SnowyWalleye;
 import nightkosh.withered_lands.entity.water.fish.Piranha;
 import nightkosh.withered_lands.entity.water.jellyfish.*;
 import nightkosh.withered_lands.entity.wolf.Barghest;
@@ -116,6 +117,7 @@ public class WLEventsEntityRegistration {
         event.put(WLEntities.PHANTOM_DIVER.get(), PhantomDiver.createAttributeSupplier());
         // fishes
         event.put(WLEntities.MINNOW.get(), Minnow.createAttributeSupplier());
+        event.put(WLEntities.SNOWY_WALLEYE.get(), SnowyWalleye.createAttributeSupplier());
         event.put(WLEntities.PIRANHA.get(), Piranha.createAttributeSupplier());
         event.put(WLEntities.PIKE.get(), Pike.createAttributeSupplier());
         event.put(WLEntities.JELLYFISH_WHITE.get(), WhiteJellyfish.createAttributeSupplier());
@@ -443,6 +445,12 @@ public class WLEventsEntityRegistration {
                 SpawnPlacementTypes.IN_WATER,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 Minnow::checkSpawnRules,
+                RegisterSpawnPlacementsEvent.Operation.OR);
+
+        event.register(WLEntities.SNOWY_WALLEYE.get(),
+                SpawnPlacementTypes.IN_WATER,
+                Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                SnowyWalleye::checkSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
         event.register(WLEntities.PIRANHA.get(),

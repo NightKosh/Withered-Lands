@@ -190,6 +190,9 @@ public class WLItems {
     public static final DeferredHolder<Item, Item> MINNOW_EGG =
             registerEgg(WLEntities.MINNOW, "minnow_spawn_egg");
 
+    public static final DeferredHolder<Item, Item> SNOWY_WALLEYE_EGG =
+            registerEgg(WLEntities.SNOWY_WALLEYE, "snowy_walleye_spawn_egg");
+
     public static final DeferredHolder<Item, Item> PIRANHA_EGG =
             registerEgg(WLEntities.PIRANHA, "piranha_spawn_egg");
 
