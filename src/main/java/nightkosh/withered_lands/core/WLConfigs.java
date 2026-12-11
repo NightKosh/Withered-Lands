@@ -112,6 +112,7 @@ public class WLConfigs {
     // fish
     public static ModConfigSpec.ConfigValue<Boolean> MINNOW_SPAWN;
     public static ModConfigSpec.ConfigValue<Boolean> SNOWY_WALLEYE_SPAWN;
+    public static ModConfigSpec.ConfigValue<Boolean> SNOWY_WALLEYE_FREEZING_DEBUFF;
     public static ModConfigSpec.ConfigValue<Boolean> PIRANHA_SPAWN;
     public static ModConfigSpec.ConfigValue<Boolean> PIRANHA_BLEEDING_DEBUFF;
     public static ModConfigSpec.ConfigValue<Boolean> PIKE_SPAWN;
@@ -266,10 +267,11 @@ public class WLConfigs {
 
         // fish
         MINNOW_SPAWN = BUILDER.define("Minnows Spawn", true);
+        SNOWY_WALLEYE_SPAWN = BUILDER.define("Snowy Walleyes Spawn", true);
+        SNOWY_WALLEYE_FREEZING_DEBUFF = BUILDER.define("Enable Snowy Walleyes Freezing Debuff", true);
         PIRANHA_SPAWN = BUILDER.define("Piranhas Spawn", true);
         PIRANHA_BLEEDING_DEBUFF = BUILDER.define("Enable Piranhas Bleeding Debuff", true);
         PIKE_SPAWN = BUILDER.define("Pikes Spawn", true);
-        SNOWY_WALLEYE_SPAWN = BUILDER.define("Snowy Walleyes Spawn", true);
         JELLYFISH_HUNGER_DEBUFF = BUILDER.define("Enable Jellyfishes Hunger Debuff", true);
         WHITE_JELLYFISH_SPAWN = BUILDER.define("White Jellyfishes Spawn", true);
         WHITE_JELLYFISH_SLOWNESS_DEBUFF = BUILDER.define("Enable White Jellyfishes Slowness Debuff", true);

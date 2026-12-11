@@ -5,14 +5,18 @@ import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.ServerLevelAccessor;
 import nightkosh.withered_lands.core.WLConfigs;
+import nightkosh.withered_lands.helper.TimeHelper;
 
 import javax.annotation.Nonnull;
 
@@ -26,6 +30,13 @@ public class SnowyWalleye extends AHostileFish {
 
     public SnowyWalleye(EntityType<? extends AHostileFish> entityType, Level level) {
         super(entityType, level);
+    }
+
+    @Override
+    protected void applyEffect(LivingEntity entity) {
+        if (WLConfigs.SNOWY_WALLEYE_FREEZING_DEBUFF.get()) {
+            entity.addEffect(new MobEffectInstance(MobEffects.FREEZING, TimeHelper.SECONDS_3), this);
+        }
     }
 
     @Override
