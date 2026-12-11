@@ -10,6 +10,7 @@
               "withered_lands:skull_stray",
               "withered_lands:skull_bogged",
               "withered_lands:skull_husk",
+              "withered_lands:skull_frostbite",
               "withered_lands:skull_piglin",
               "withered_lands:skull_drowned"
             ]
@@ -23,6 +24,7 @@
       "withered_lands:skulls/from_bogged",
       "withered_lands:skulls/from_drowned",
       "withered_lands:skulls/from_husk",
+      "withered_lands:skulls/from_frostbite",
       "withered_lands:skulls/from_parched",
       "withered_lands:skulls/from_piglin",
       "withered_lands:skulls/from_stray"
