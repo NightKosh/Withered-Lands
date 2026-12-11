@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "withered_lands:advanced_fishing_piranha",
+      "required": false
+    }
+  ]
+}

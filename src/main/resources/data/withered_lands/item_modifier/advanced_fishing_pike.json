@@ -1,0 +1,10 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "advanced_fishing"
+    }
+  ],
+  "type": "minecraft:set_item",
+  "item": "advanced_fishing:pike"
+}

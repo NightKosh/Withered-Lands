@@ -10,6 +10,10 @@
           "type": "minecraft:item",
           "modifier": [
             {
+              "type": "minecraft:sequence",
+              "functions": "#withered_lands:advanced_fishing_pike"
+            },
+            {
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
