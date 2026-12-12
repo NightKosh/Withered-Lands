@@ -7,7 +7,7 @@
   ],
   "spawners": [
     {
-      "type": "withered_lands:frozen_giant",
+      "type": "withered_lands:giant_frozen",
       "weight": 10,
       "count": 1
     }

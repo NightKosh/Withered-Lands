@@ -8,7 +8,7 @@
   ],
   "spawners": [
     {
-      "type": "withered_lands:hill_giant",
+      "type": "withered_lands:giant_hill",
       "weight": 10,
       "count": 1
     }

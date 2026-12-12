@@ -118,8 +118,8 @@ public class WLTabs {
                         // snow
                         output.accept(WLItems.SNOWMAN_EGG.get());
                         // giants
-                        output.accept(WLItems.HILL_GIANT_EGG.get());
-                        output.accept(WLItems.FROZEN_GIANT_EGG.get());
+                        output.accept(WLItems.GIANT_HILL_EGG.get());
+                        output.accept(WLItems.GIANT_FROZEN_EGG.get());
                         // other
                         output.accept(WLItems.POSSESSED_ARMOR_EGG.get());
                         output.accept(WLItems.MIMIC_EGG.get());

@@ -22,7 +22,7 @@
     "withered_lands:mummy",
     "withered_lands:possessed_armor",
     "withered_lands:skeleton",
-    "withered_lands:hill_giant",
-    "withered_lands:frozen_giant"
+    "withered_lands:giant_hill",
+    "withered_lands:giant_frozen"
   ]
 }

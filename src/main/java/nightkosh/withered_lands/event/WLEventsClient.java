@@ -143,8 +143,8 @@ public class WLEventsClient {
             // snow
             registerEntityRenderer(helper, WLEntities.SNOWMAN, SnowmanRenderer::new);
             // giant
-            registerEntityRenderer(helper, WLEntities.HILL_GIANT, HillGiantRenderer::new);
-            registerEntityRenderer(helper, WLEntities.FROZEN_GIANT, FrozenGiantRenderer::new);
+            registerEntityRenderer(helper, WLEntities.GIANT_HILL, HillGiantRenderer::new);
+            registerEntityRenderer(helper, WLEntities.GIANT_FROZEN, FrozenGiantRenderer::new);
             // other
             registerEntityRenderer(helper, WLEntities.POSSESSED_ARMOR, PossessedArmorRenderer::new);
             registerEntityRenderer(helper, WLEntities.MIMIC, MimicRenderer::new);

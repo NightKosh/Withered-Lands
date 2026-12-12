@@ -9,7 +9,7 @@
     "withered_lands:zombie_dog",
     "withered_lands:zombie_cat",
     "withered_lands:horse_zombie",
-    "withered_lands:hill_giant",
-    "withered_lands:frozen_giant"
+    "withered_lands:giant_hill",
+    "withered_lands:giant_frozen"
   ]
 }

@@ -135,8 +135,8 @@ public class WLEventsEntityRegistration {
         // snow
         event.put(WLEntities.SNOWMAN.get(), Snowman.createAttributeSupplier());
         // giants
-        event.put(WLEntities.HILL_GIANT.get(), HillGiant.createAttributeSupplier());
-        event.put(WLEntities.FROZEN_GIANT.get(), FrozenGiant.createAttributeSupplier());
+        event.put(WLEntities.GIANT_HILL.get(), HillGiant.createAttributeSupplier());
+        event.put(WLEntities.GIANT_FROZEN.get(), FrozenGiant.createAttributeSupplier());
         // other
         event.put(WLEntities.POSSESSED_ARMOR.get(), PossessedArmor.createAttributeSupplier());
         event.put(WLEntities.MIMIC.get(), Mimic.createAttributeSupplier());
@@ -535,13 +535,13 @@ public class WLEventsEntityRegistration {
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
         // giants
-        event.register(WLEntities.HILL_GIANT.get(),
+        event.register(WLEntities.GIANT_HILL.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.WORLD_SURFACE,
                 HillGiant::checkSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(WLEntities.FROZEN_GIANT.get(),
+        event.register(WLEntities.GIANT_FROZEN.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.WORLD_SURFACE,
                 FrozenGiant::checkSpawnRules,

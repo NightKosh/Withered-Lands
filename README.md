@@ -219,11 +219,11 @@ For more information, look at "minecraft NeoForge" README.txt file (it's not inc
 ### Giants spawn:
 1. Hill giant
     ```
-        /summon withered_lands:hill_giant ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:giant_hill ~ ~ ~ {NoAI:1b}
     ```
 2. Frozen giant
     ```
-        /summon withered_lands:frozen_giant ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:giant_frozen ~ ~ ~ {NoAI:1b}
     ```
 
 ### Wolves spawn:

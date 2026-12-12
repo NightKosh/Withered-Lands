@@ -26,8 +26,8 @@
     "withered_lands:slime_abyssal",
     "withered_lands:slime_toxic_sludge",
     "withered_lands:slime_molten",
-    "withered_lands:hill_giant",
-    "withered_lands:frozen_giant",
+    "withered_lands:giant_hill",
+    "withered_lands:giant_frozen",
     "withered_lands:giant_frog"
   ]
 }

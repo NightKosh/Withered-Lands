@@ -617,8 +617,8 @@ public class WLEntities {
                                     fromNamespaceAndPath(ModInfo.ID, "snowman"))));
 
     // giants
-    public static final DeferredHolder<EntityType<?>, EntityType<HillGiant>> HILL_GIANT =
-            ENTITY_TYPES_REGISTER.register("hill_giant",
+    public static final DeferredHolder<EntityType<?>, EntityType<HillGiant>> GIANT_HILL =
+            ENTITY_TYPES_REGISTER.register("giant_hill",
                     () -> EntityType.Builder.of(HillGiant::new, MobCategory.MONSTER)
                             .sized(3.6F, 12)
                             .ridingOffset(-3.75F)
@@ -626,10 +626,10 @@ public class WLEntities {
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "hill_giant"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "giant_hill"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<FrozenGiant>> FROZEN_GIANT =
-            ENTITY_TYPES_REGISTER.register("frozen_giant",
+    public static final DeferredHolder<EntityType<?>, EntityType<FrozenGiant>> GIANT_FROZEN =
+            ENTITY_TYPES_REGISTER.register("giant_frozen",
                     () -> EntityType.Builder.of(FrozenGiant::new, MobCategory.MONSTER)
                             .immuneTo(BlockTags.SNOW_GOLEM_IMMUNE_TO)
                             .sized(3.6F, 12)
@@ -638,7 +638,7 @@ public class WLEntities {
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "frozen_giant"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "giant_frozen"))));
 
     // fishes
     public static final DeferredHolder<EntityType<?>, EntityType<Minnow>> FISH_MINNOW =

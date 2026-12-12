@@ -229,11 +229,11 @@ public class WLItems {
             registerEgg(WLEntities.SNOWMAN, "snowman_spawn_egg");
 
     // giants
-    public static final DeferredHolder<Item, Item> HILL_GIANT_EGG =
-            registerEgg(WLEntities.HILL_GIANT, "hill_giant_spawn_egg");
+    public static final DeferredHolder<Item, Item> GIANT_HILL_EGG =
+            registerEgg(WLEntities.GIANT_HILL, "giant_hill_spawn_egg");
 
-    public static final DeferredHolder<Item, Item> FROZEN_GIANT_EGG =
-            registerEgg(WLEntities.FROZEN_GIANT, "frozen_giant_spawn_egg");
+    public static final DeferredHolder<Item, Item> GIANT_FROZEN_EGG =
+            registerEgg(WLEntities.GIANT_FROZEN, "giant_frozen_spawn_egg");
 
     // other
     public static final DeferredHolder<Item, Item> POSSESSED_ARMOR_EGG =
