@@ -23,7 +23,7 @@ public class SnowyCreeperRenderer extends CreeperRenderer {
     @Nonnull
     @Override
     public Identifier getTextureLocation(@Nonnull CreeperRenderState renderState) {
-        return WLTextures.SNOWY_CREEPER;
+        return WLTextures.CREEPER_SNOWY;
     }
 
 }

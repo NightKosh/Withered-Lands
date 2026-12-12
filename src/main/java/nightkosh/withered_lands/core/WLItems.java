@@ -136,17 +136,17 @@ public class WLItems {
             registerEgg(WLEntities.LOST_SOUL, "lost_soul_spawn_egg");
 
     // creepers
-    public static final DeferredHolder<Item, Item> DESERT_CREEPER_EGG =
-            registerEgg(WLEntities.DESERT_CREEPER, "desert_creeper_spawn_egg");
+    public static final DeferredHolder<Item, Item> CREEPER_DESERT_EGG =
+            registerEgg(WLEntities.CREEPER_DESERT, "creeper_desert_spawn_egg");
 
-    public static final DeferredHolder<Item, Item> SNOWY_CREEPER_EGG =
-            registerEgg(WLEntities.SNOWY_CREEPER, "snowy_creeper_spawn_egg");
+    public static final DeferredHolder<Item, Item> CREEPER_SNOWY_EGG =
+            registerEgg(WLEntities.CREEPER_SNOWY, "creeper_snowy_spawn_egg");
 
-    public static final DeferredHolder<Item, Item> CAVE_CREEPER_EGG =
-            registerEgg(WLEntities.CAVE_CREEPER, "cave_creeper_spawn_egg");
+    public static final DeferredHolder<Item, Item> CREEPER_CAVE_EGG =
+            registerEgg(WLEntities.CREEPER_CAVE, "creeper_cave_spawn_egg");
 
-    public static final DeferredHolder<Item, Item> DEEPSLATE_CREEPER_EGG =
-            registerEgg(WLEntities.DEEPSLATE_CREEPER, "deepslate_creeper_spawn_egg");
+    public static final DeferredHolder<Item, Item> CREEPER_DEEPSLATE_EGG =
+            registerEgg(WLEntities.CREEPER_DEEPSLATE, "creeper_deepslate_spawn_egg");
 
     // wolves
     public static final DeferredHolder<Item, Item> SKELETON_DOG_EGG =

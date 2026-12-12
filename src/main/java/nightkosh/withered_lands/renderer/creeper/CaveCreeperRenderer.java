@@ -23,7 +23,7 @@ public class CaveCreeperRenderer extends CreeperRenderer {
     @Nonnull
     @Override
     public Identifier getTextureLocation(@Nonnull CreeperRenderState renderState) {
-        return WLTextures.CAVE_CREEPER;
+        return WLTextures.CREEPER_CAVE;
     }
 
 }

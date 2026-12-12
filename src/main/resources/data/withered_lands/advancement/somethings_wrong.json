@@ -65,48 +65,48 @@
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:desert_creeper": {
+    "withered_lands:creeper_desert": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:desert_creeper"
+            "minecraft:entity_type": "withered_lands:creeper_desert"
           },
           "type": "minecraft:entity_properties"
         }
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:snowy_creeper": {
+    "withered_lands:creeper_snowy": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:snowy_creeper"
+            "minecraft:entity_type": "withered_lands:creeper_snowy"
           },
           "type": "minecraft:entity_properties"
         }
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:cave_creeper": {
+    "withered_lands:creeper_cave": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:cave_creeper"
+            "minecraft:entity_type": "withered_lands:creeper_cave"
           },
           "type": "minecraft:entity_properties"
         }
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:deepslate_creeper": {
+    "withered_lands:creeper_deepslate": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:deepslate_creeper"
+            "minecraft:entity_type": "withered_lands:creeper_deepslate"
           },
           "type": "minecraft:entity_properties"
         }
@@ -240,10 +240,10 @@
       "withered_lands:snowman",
       "withered_lands:giant_frog",
       "withered_lands:cave_spider",
-      "withered_lands:desert_creeper",
-      "withered_lands:snowy_creeper",
-      "withered_lands:cave_creeper",
-      "withered_lands:deepslate_creeper",
+      "withered_lands:creeper_desert",
+      "withered_lands:creeper_snowy",
+      "withered_lands:creeper_cave",
+      "withered_lands:creeper_deepslate",
       "withered_lands:illusioner",
       "withered_lands:killer_bunny",
       "withered_lands:thunderstorm",

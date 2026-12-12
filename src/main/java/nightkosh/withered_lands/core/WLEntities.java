@@ -436,45 +436,45 @@ public class WLEntities {
                                     fromNamespaceAndPath(ModInfo.ID, "cave_spider"))));
 
     // creepers
-    public static final DeferredHolder<EntityType<?>, EntityType<DesertCreeper>> DESERT_CREEPER =
-            ENTITY_TYPES_REGISTER.register("desert_creeper",
+    public static final DeferredHolder<EntityType<?>, EntityType<DesertCreeper>> CREEPER_DESERT =
+            ENTITY_TYPES_REGISTER.register("creeper_desert",
                     () -> EntityType.Builder.of(DesertCreeper::new, MobCategory.MONSTER)
                             .sized(0.6F, 1.7F)
                             .clientTrackingRange(8)
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "desert_creeper"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "creeper_desert"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<SnowyCreeper>> SNOWY_CREEPER =
-            ENTITY_TYPES_REGISTER.register("snowy_creeper",
+    public static final DeferredHolder<EntityType<?>, EntityType<SnowyCreeper>> CREEPER_SNOWY =
+            ENTITY_TYPES_REGISTER.register("creeper_snowy",
                     () -> EntityType.Builder.of(SnowyCreeper::new, MobCategory.MONSTER)
                             .sized(0.6F, 1.7F)
                             .clientTrackingRange(8)
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "snowy_creeper"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "creeper_snowy"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<CaveCreeper>> CAVE_CREEPER =
-            ENTITY_TYPES_REGISTER.register("cave_creeper",
+    public static final DeferredHolder<EntityType<?>, EntityType<CaveCreeper>> CREEPER_CAVE =
+            ENTITY_TYPES_REGISTER.register("creeper_cave",
                     () -> EntityType.Builder.of(CaveCreeper::new, MobCategory.MONSTER)
                             .sized(0.6F, 1.7F)
                             .clientTrackingRange(8)
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "cave_creeper"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "creeper_cave"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<DeepslateCreeper>> DEEPSLATE_CREEPER =
-            ENTITY_TYPES_REGISTER.register("deepslate_creeper",
+    public static final DeferredHolder<EntityType<?>, EntityType<DeepslateCreeper>> CREEPER_DEEPSLATE =
+            ENTITY_TYPES_REGISTER.register("creeper_deepslate",
                     () -> EntityType.Builder.of(DeepslateCreeper::new, MobCategory.MONSTER)
                             .sized(0.6F, 1.7F)
                             .clientTrackingRange(8)
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "deepslate_creeper"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "creeper_deepslate"))));
 
     // wolves
     public static final DeferredHolder<EntityType<?>, EntityType<SkeletonDog>> SKELETON_DOG =

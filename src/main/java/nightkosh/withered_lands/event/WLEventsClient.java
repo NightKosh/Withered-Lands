@@ -107,10 +107,10 @@ public class WLEventsClient {
             // spiders
             registerEntityRenderer(helper, WLEntities.CAVE_SPIDER, CaveSpiderRenderer::new);
             // creepers
-            registerEntityRenderer(helper, WLEntities.DESERT_CREEPER, DesertCreeperRenderer::new);
-            registerEntityRenderer(helper, WLEntities.SNOWY_CREEPER, SnowyCreeperRenderer::new);
-            registerEntityRenderer(helper, WLEntities.CAVE_CREEPER, CaveCreeperRenderer::new);
-            registerEntityRenderer(helper, WLEntities.DEEPSLATE_CREEPER, DeepslateCreeperRenderer::new);
+            registerEntityRenderer(helper, WLEntities.CREEPER_DESERT, DesertCreeperRenderer::new);
+            registerEntityRenderer(helper, WLEntities.CREEPER_SNOWY, SnowyCreeperRenderer::new);
+            registerEntityRenderer(helper, WLEntities.CREEPER_CAVE, CaveCreeperRenderer::new);
+            registerEntityRenderer(helper, WLEntities.CREEPER_DEEPSLATE, DeepslateCreeperRenderer::new);
             // wolves
             registerEntityRenderer(helper, WLEntities.SKELETON_DOG, SkeletonDogRenderer::new);
             registerEntityRenderer(helper, WLEntities.ZOMBIE_DOG, ZombieDogRenderer::new);

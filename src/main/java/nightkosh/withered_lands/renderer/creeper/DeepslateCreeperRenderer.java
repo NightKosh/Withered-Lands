@@ -23,7 +23,7 @@ public class DeepslateCreeperRenderer extends CreeperRenderer {
     @Nonnull
     @Override
     public Identifier getTextureLocation(@Nonnull CreeperRenderState renderState) {
-        return WLTextures.DEEPSLATE_CREEPER;
+        return WLTextures.CREEPER_DEEPSLATE;
     }
 
 }

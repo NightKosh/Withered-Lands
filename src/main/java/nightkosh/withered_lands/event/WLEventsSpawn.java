@@ -75,24 +75,24 @@ public class WLEventsSpawn {
                     if (WLConfigs.DEBUG_MODE.get()) {
                         LOGGER.info("Going to replace creeper with deepslate one");
                     }
-                    newCreeper = WLEntities.DEEPSLATE_CREEPER.get().create(level, EntitySpawnReason.TRIGGERED);
+                    newCreeper = WLEntities.CREEPER_DEEPSLATE.get().create(level, EntitySpawnReason.TRIGGERED);
                 } else if (pos.getY() <= 55 && !canSeeSky) {
                     if (WLConfigs.DEBUG_MODE.get()) {
                         LOGGER.info("Going to replace creeper with cave one");
                     }
-                    newCreeper = WLEntities.CAVE_CREEPER.get().create(level, EntitySpawnReason.TRIGGERED);
+                    newCreeper = WLEntities.CREEPER_CAVE.get().create(level, EntitySpawnReason.TRIGGERED);
                 } else {
                     var biome = level.getBiome(pos);
                     if (biome.is(Tags.Biomes.IS_SNOWY) || biome.is(Tags.Biomes.IS_ICY)) {
                         if (WLConfigs.DEBUG_MODE.get()) {
                             LOGGER.info("Going to replace creeper with snowy one");
                         }
-                        newCreeper = WLEntities.SNOWY_CREEPER.get().create(level, EntitySpawnReason.TRIGGERED);
+                        newCreeper = WLEntities.CREEPER_SNOWY.get().create(level, EntitySpawnReason.TRIGGERED);
                     } else if (biome.is(Tags.Biomes.IS_DESERT) || biome.is(Tags.Biomes.IS_BADLANDS)) {
                         if (WLConfigs.DEBUG_MODE.get()) {
                             LOGGER.info("Going to replace creeper with desert one");
                         }
-                        newCreeper = WLEntities.DESERT_CREEPER.get().create(level, EntitySpawnReason.TRIGGERED);
+                        newCreeper = WLEntities.CREEPER_DESERT.get().create(level, EntitySpawnReason.TRIGGERED);
                     }
                 }
                 if (newCreeper != null) {

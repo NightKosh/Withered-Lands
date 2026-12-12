@@ -201,19 +201,19 @@ For more information, look at "minecraft NeoForge" README.txt file (it's not inc
 ### Creepers spawn:
 1. Desert creeper
     ```
-        /summon withered_lands:desert_creeper ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:creeper_desert ~ ~ ~ {NoAI:1b}
     ```
 2. Snowy creeper
     ```
-        /summon withered_lands:snowy_creeper ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:creeper_snowy ~ ~ ~ {NoAI:1b}
     ```
 3. Cave creeper
     ```
-        /summon withered_lands:cave_creeper ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:creeper_cave ~ ~ ~ {NoAI:1b}
     ```
 4. Deepslate creeper
     ```
-        /summon withered_lands:deepslate_creeper ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:creeper_deepslate ~ ~ ~ {NoAI:1b}
     ```
 
 ### Giants spawn:

@@ -98,10 +98,10 @@ public class WLEventsEntityRegistration {
         // spiders
         event.put(WLEntities.CAVE_SPIDER.get(), WLCaveSpider.createCaveSpider().build());
         // creepers
-        event.put(WLEntities.DESERT_CREEPER.get(), Creeper.createAttributes().build());
-        event.put(WLEntities.SNOWY_CREEPER.get(), Creeper.createAttributes().build());
-        event.put(WLEntities.CAVE_CREEPER.get(), Creeper.createAttributes().build());
-        event.put(WLEntities.DEEPSLATE_CREEPER.get(), Creeper.createAttributes().build());
+        event.put(WLEntities.CREEPER_DESERT.get(), Creeper.createAttributes().build());
+        event.put(WLEntities.CREEPER_SNOWY.get(), Creeper.createAttributes().build());
+        event.put(WLEntities.CREEPER_CAVE.get(), Creeper.createAttributes().build());
+        event.put(WLEntities.CREEPER_DEEPSLATE.get(), Creeper.createAttributes().build());
         // wolves
         event.put(WLEntities.SKELETON_DOG.get(), SkeletonDog.createAttributeSupplier());
         event.put(WLEntities.ZOMBIE_DOG.get(), ZombieDog.createAttributeSupplier());
@@ -358,25 +358,25 @@ public class WLEventsEntityRegistration {
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
         // creepers
-        event.register(WLEntities.DESERT_CREEPER.get(),
+        event.register(WLEntities.CREEPER_DESERT.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 DesertCreeper::checkSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(WLEntities.SNOWY_CREEPER.get(),
+        event.register(WLEntities.CREEPER_SNOWY.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 SnowyCreeper::checkSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(WLEntities.CAVE_CREEPER.get(),
+        event.register(WLEntities.CREEPER_CAVE.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 CaveCreeper::checkSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(WLEntities.DEEPSLATE_CREEPER.get(),
+        event.register(WLEntities.CREEPER_DEEPSLATE.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 DeepslateCreeper::checkSpawnRules,

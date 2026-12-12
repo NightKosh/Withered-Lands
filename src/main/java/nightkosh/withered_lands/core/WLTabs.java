@@ -93,10 +93,10 @@ public class WLTabs {
                         output.accept(WLItems.HOLLOW_STALKER_EGG.get());
                         output.accept(WLItems.LOST_SOUL_EGG.get());
                         // creepers
-                        output.accept(WLItems.DESERT_CREEPER_EGG.get());
-                        output.accept(WLItems.SNOWY_CREEPER_EGG.get());
-                        output.accept(WLItems.CAVE_CREEPER_EGG.get());
-                        output.accept(WLItems.DEEPSLATE_CREEPER_EGG.get());
+                        output.accept(WLItems.CREEPER_DESERT_EGG.get());
+                        output.accept(WLItems.CREEPER_SNOWY_EGG.get());
+                        output.accept(WLItems.CREEPER_CAVE_EGG.get());
+                        output.accept(WLItems.CREEPER_DEEPSLATE_EGG.get());
                         // wolves
                         output.accept(WLItems.SKELETON_DOG_EGG.get());
                         output.accept(WLItems.ZOMBIE_DOG_EGG.get());

@@ -23,7 +23,7 @@ public class DesertCreeperRenderer extends CreeperRenderer {
     @Nonnull
     @Override
     public Identifier getTextureLocation(@Nonnull CreeperRenderState renderState) {
-        return WLTextures.DESERT_CREEPER;
+        return WLTextures.CREEPER_DESERT;
     }
 
 }
