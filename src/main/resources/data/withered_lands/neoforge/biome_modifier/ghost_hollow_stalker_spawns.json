@@ -3,7 +3,7 @@
   "biomes": "#c:is_overworld",
   "spawners": [
     {
-      "type": "withered_lands:hollow_stalker",
+      "type": "withered_lands:ghost_hollow_stalker",
       "weight": 20,
       "count": 1
     }

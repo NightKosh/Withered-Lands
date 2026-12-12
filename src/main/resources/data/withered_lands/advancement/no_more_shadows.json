@@ -2,7 +2,7 @@
   "parent": "withered_lands:lingering_shadow",
   "display": {
     "icon": {
-      "id": "withered_lands:hollow_stalker_spawn_egg"
+      "id": "withered_lands:ghost_hollow_stalker_spawn_egg"
     },
     "title": {
       "translate": "advancement.withered_lands.no_more_shadows"
@@ -17,12 +17,12 @@
   },
   "sends_telemetry_event": true,
   "criteria": {
-    "withered_lands:hollow_stalker": {
+    "withered_lands:ghost_hollow_stalker": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:hollow_stalker"
+            "minecraft:entity_type": "withered_lands:ghost_hollow_stalker"
           },
           "type": "minecraft:entity_properties"
         }
@@ -32,7 +32,7 @@
   },
   "requirements": [
     [
-      "withered_lands:hollow_stalker"
+      "withered_lands:ghost_hollow_stalker"
     ]
   ]
 }

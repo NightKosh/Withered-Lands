@@ -22,7 +22,7 @@ import static net.minecraft.resources.Identifier.fromNamespaceAndPath;
 public class LostSoulModel extends EntityModel<LivingEntityRenderState> {
 
     public static final ModelLayerLocation LAYER = new ModelLayerLocation(
-            fromNamespaceAndPath(ModInfo.ID, "lost_soul"),
+            fromNamespaceAndPath(ModInfo.ID, "ghost_lost_soul"),
             "main");
 
     private final ModelPart body;

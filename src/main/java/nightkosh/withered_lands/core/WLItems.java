@@ -129,11 +129,11 @@ public class WLItems {
             registerEgg(WLEntities.DIRGE_GALE, "dirge_gale_spawn_egg");
 
     // ghosts
-    public static final DeferredHolder<Item, Item> HOLLOW_STALKER_EGG =
-            registerEgg(WLEntities.HOLLOW_STALKER, "hollow_stalker_spawn_egg");
+    public static final DeferredHolder<Item, Item> GHOST_HOLLOW_STALKER_EGG =
+            registerEgg(WLEntities.GHOST_HOLLOW_STALKER, "ghost_hollow_stalker_spawn_egg");
 
-    public static final DeferredHolder<Item, Item> LOST_SOUL_EGG =
-            registerEgg(WLEntities.LOST_SOUL, "lost_soul_spawn_egg");
+    public static final DeferredHolder<Item, Item> GHOST_LOST_SOUL_EGG =
+            registerEgg(WLEntities.GHOST_LOST_SOUL, "ghost_lost_soul_spawn_egg");
 
     // creepers
     public static final DeferredHolder<Item, Item> CREEPER_DESERT_EGG =

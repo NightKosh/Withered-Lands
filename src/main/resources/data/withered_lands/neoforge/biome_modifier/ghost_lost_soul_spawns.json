@@ -3,7 +3,7 @@
   "biomes": "#c:is_nether",
   "spawners": [
     {
-      "type": "withered_lands:lost_soul",
+      "type": "withered_lands:ghost_lost_soul",
       "weight": 30,
       "count": {
         "type": "minecraft:uniform",

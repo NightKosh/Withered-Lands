@@ -45,7 +45,7 @@ public class LostSoulRenderer extends MobRenderer<LostSoul, LivingEntityRenderSt
     @Nonnull
     @Override
     public Identifier getTextureLocation(LivingEntityRenderState state) {
-        return WLTextures.LOST_SOUL;
+        return WLTextures.GHOST_LOST_SOUL;
     }
 
 }

@@ -22,7 +22,7 @@ import static net.minecraft.resources.Identifier.fromNamespaceAndPath;
 public class HollowStalkerModel extends EntityModel<LivingEntityRenderState> {
 
     public static final ModelLayerLocation LAYER = new ModelLayerLocation(
-            fromNamespaceAndPath(ModInfo.ID, "hollow_stalker"),
+            fromNamespaceAndPath(ModInfo.ID, "ghost_hollow_stalker"),
             "main");
 
     private final ModelPart head;

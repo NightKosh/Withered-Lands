@@ -197,12 +197,24 @@
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:hollow_stalker": {
+    "withered_lands:ghost_hollow_stalker": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:hollow_stalker"
+            "minecraft:entity_type": "withered_lands:ghost_hollow_stalker"
+          },
+          "type": "minecraft:entity_properties"
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    },
+    "withered_lands:ghost_lost_soul": {
+      "conditions": {
+        "entity": {
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "withered_lands:ghost_lost_soul"
           },
           "type": "minecraft:entity_properties"
         }
@@ -251,7 +263,8 @@
       "withered_lands:skull_crawler_drowned",
       "withered_lands:skull_crawler_piglin",
       "withered_lands:possessed_armor",
-      "withered_lands:hollow_stalker",
+      "withered_lands:ghost_hollow_stalker",
+      "withered_lands:ghost_lost_soul",
       "withered_lands:barghest",
       "withered_lands:mimic"
     ]

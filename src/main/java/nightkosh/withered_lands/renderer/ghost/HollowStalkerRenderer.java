@@ -45,7 +45,7 @@ public class HollowStalkerRenderer extends MobRenderer<HollowStalker, LivingEnti
     @Nonnull
     @Override
     public Identifier getTextureLocation(LivingEntityRenderState state) {
-        return WLTextures.HOLLOW_STALKER;
+        return WLTextures.GHOST_HOLLOW_STALKER;
     }
 
 }

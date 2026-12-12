@@ -90,8 +90,8 @@ public class WLTabs {
                         output.accept(WLItems.SAND_DEVIL_EGG.get());
                         output.accept(WLItems.DIRGE_GALE_EGG.get());
                         // ghosts
-                        output.accept(WLItems.HOLLOW_STALKER_EGG.get());
-                        output.accept(WLItems.LOST_SOUL_EGG.get());
+                        output.accept(WLItems.GHOST_HOLLOW_STALKER_EGG.get());
+                        output.accept(WLItems.GHOST_LOST_SOUL_EGG.get());
                         // creepers
                         output.accept(WLItems.CREEPER_DESERT_EGG.get());
                         output.accept(WLItems.CREEPER_SNOWY_EGG.get());

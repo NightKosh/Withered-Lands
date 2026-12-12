@@ -401,8 +401,8 @@ public class WLEntities {
                                     fromNamespaceAndPath(ModInfo.ID, "dirge_gale"))));
 
     // ghosts
-    public static final DeferredHolder<EntityType<?>, EntityType<HollowStalker>> HOLLOW_STALKER =
-            ENTITY_TYPES_REGISTER.register("hollow_stalker",
+    public static final DeferredHolder<EntityType<?>, EntityType<HollowStalker>> GHOST_HOLLOW_STALKER =
+            ENTITY_TYPES_REGISTER.register("ghost_hollow_stalker",
                     () -> EntityType.Builder.of(HollowStalker::new, MobCategory.MONSTER)
                             .sized(0.6F, 1.95F)
                             .eyeHeight(1.80F)
@@ -410,10 +410,10 @@ public class WLEntities {
                             .fireImmune()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "hollow_stalker"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "ghost_hollow_stalker"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<LostSoul>> LOST_SOUL =
-            ENTITY_TYPES_REGISTER.register("lost_soul",
+    public static final DeferredHolder<EntityType<?>, EntityType<LostSoul>> GHOST_LOST_SOUL =
+            ENTITY_TYPES_REGISTER.register("ghost_lost_soul",
                     () -> EntityType.Builder.of(LostSoul::new, MobCategory.MONSTER)
                             .sized(0.8F, 0.8F)
                             .eyeHeight(0.50F)
@@ -421,7 +421,7 @@ public class WLEntities {
                             .fireImmune()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "lost_soul"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "ghost_lost_soul"))));
 
     // spiders
     public static final DeferredHolder<EntityType<?>, EntityType<WLCaveSpider>> SPIDER_CAVE =
