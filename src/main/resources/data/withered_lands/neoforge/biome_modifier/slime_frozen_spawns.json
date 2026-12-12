@@ -14,7 +14,8 @@
     "minecraft:frozen_peaks",
     "minecraft:jagged_peaks",
     "minecraft:deep_frozen_ocean",
-    "minecraft:frozen_ocean"
+    "minecraft:frozen_ocean",
+    "minecraft:ice_caves"
   ],
   "spawners": [
     {
