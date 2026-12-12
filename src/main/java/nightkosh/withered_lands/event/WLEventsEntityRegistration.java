@@ -96,7 +96,7 @@ public class WLEventsEntityRegistration {
         event.put(WLEntities.HOLLOW_STALKER.get(), HollowStalker.createAttributeSupplier());
         event.put(WLEntities.LOST_SOUL.get(), LostSoul.createAttributeSupplier());
         // spiders
-        event.put(WLEntities.CAVE_SPIDER.get(), WLCaveSpider.createCaveSpider().build());
+        event.put(WLEntities.SPIDER_CAVE.get(), WLCaveSpider.createCaveSpider().build());
         // creepers
         event.put(WLEntities.CREEPER_DESERT.get(), Creeper.createAttributes().build());
         event.put(WLEntities.CREEPER_SNOWY.get(), Creeper.createAttributes().build());
@@ -351,7 +351,7 @@ public class WLEventsEntityRegistration {
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
         // spiders
-        event.register(WLEntities.CAVE_SPIDER.get(),
+        event.register(WLEntities.SPIDER_CAVE.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 WLCaveSpider::checkSpawnRules,

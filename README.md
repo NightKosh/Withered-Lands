@@ -195,7 +195,7 @@ For more information, look at "minecraft NeoForge" README.txt file (it's not inc
 ### Spiders spawn:
 1. Cave spider
     ```
-        /summon withered_lands:cave_spider ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:spider_cave ~ ~ ~ {NoAI:1b}
     ```
 
 ### Creepers spawn:

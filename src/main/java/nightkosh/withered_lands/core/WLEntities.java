@@ -424,8 +424,8 @@ public class WLEntities {
                                     fromNamespaceAndPath(ModInfo.ID, "lost_soul"))));
 
     // spiders
-    public static final DeferredHolder<EntityType<?>, EntityType<WLCaveSpider>> CAVE_SPIDER =
-            ENTITY_TYPES_REGISTER.register("cave_spider",
+    public static final DeferredHolder<EntityType<?>, EntityType<WLCaveSpider>> SPIDER_CAVE =
+            ENTITY_TYPES_REGISTER.register("spider_cave",
                     () -> EntityType.Builder.of(WLCaveSpider::new, MobCategory.MONSTER)
                             .sized(0.7F, 0.5F)
                             .eyeHeight(0.45F)
@@ -433,7 +433,7 @@ public class WLEntities {
                             .clientTrackingRange(8)
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "cave_spider"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "spider_cave"))));
 
     // creepers
     public static final DeferredHolder<EntityType<?>, EntityType<DesertCreeper>> CREEPER_DESERT =

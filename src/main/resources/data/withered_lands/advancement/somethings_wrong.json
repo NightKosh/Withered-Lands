@@ -53,12 +53,12 @@
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:cave_spider": {
+    "withered_lands:spider_cave": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:cave_spider"
+            "minecraft:entity_type": "withered_lands:spider_cave"
           },
           "type": "minecraft:entity_properties"
         }
@@ -239,7 +239,7 @@
       "withered_lands:skeleton",
       "withered_lands:snowman",
       "withered_lands:giant_frog",
-      "withered_lands:cave_spider",
+      "withered_lands:spider_cave",
       "withered_lands:creeper_desert",
       "withered_lands:creeper_snowy",
       "withered_lands:creeper_cave",

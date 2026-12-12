@@ -105,7 +105,7 @@ public class WLEventsClient {
             registerEntityRenderer(helper, WLEntities.HOLLOW_STALKER, HollowStalkerRenderer::new);
             registerEntityRenderer(helper, WLEntities.LOST_SOUL, LostSoulRenderer::new);
             // spiders
-            registerEntityRenderer(helper, WLEntities.CAVE_SPIDER, CaveSpiderRenderer::new);
+            registerEntityRenderer(helper, WLEntities.SPIDER_CAVE, CaveSpiderRenderer::new);
             // creepers
             registerEntityRenderer(helper, WLEntities.CREEPER_DESERT, DesertCreeperRenderer::new);
             registerEntityRenderer(helper, WLEntities.CREEPER_SNOWY, SnowyCreeperRenderer::new);

@@ -3,7 +3,7 @@
   "biomes": "#c:is_overworld",
   "spawners": [
     {
-      "type": "withered_lands:cave_spider",
+      "type": "withered_lands:spider_cave",
       "weight": 20,
       "count": {
         "type": "minecraft:uniform",
