@@ -166,11 +166,11 @@ public class WLItems {
             registerEgg(WLEntities.ZOMBIE_CAT, "zombie_cat_spawn_egg");
 
     // horses
-    public static final DeferredHolder<Item, Item> SKELETON_HORSE_EGG =
-            registerEgg(WLEntities.SKELETON_HORSE, "skeleton_horse_spawn_egg");
+    public static final DeferredHolder<Item, Item> HORSE_SKELETON_EGG =
+            registerEgg(WLEntities.HORSE_SKELETON, "horse_skeleton_spawn_egg");
 
-    public static final DeferredHolder<Item, Item> ZOMBIE_HORSE_EGG =
-            registerEgg(WLEntities.ZOMBIE_HORSE, "zombie_horse_spawn_egg");
+    public static final DeferredHolder<Item, Item> HORSE_ZOMBIE_EGG =
+            registerEgg(WLEntities.HORSE_ZOMBIE, "horse_zombie_spawn_egg");
 
     // underwater mobs
     public static final DeferredHolder<Item, Item> DROWNED_SAILOR_EGG =

@@ -110,8 +110,8 @@ public class WLEventsEntityRegistration {
         event.put(WLEntities.SKELETON_CAT.get(), SkeletonCat.createAttributeSupplier());
         event.put(WLEntities.ZOMBIE_CAT.get(), ZombieCat.createAttributeSupplier());
         // horses
-        event.put(WLEntities.SKELETON_HORSE.get(), SkeletonHorse.createAttributeSupplier());
-        event.put(WLEntities.ZOMBIE_HORSE.get(), ZombieHorse.createAttributeSupplier());
+        event.put(WLEntities.HORSE_SKELETON.get(), SkeletonHorse.createAttributeSupplier());
+        event.put(WLEntities.HORSE_ZOMBIE.get(), ZombieHorse.createAttributeSupplier());
         // underwater mobs
         event.put(WLEntities.DROWNED_SAILOR.get(), DrownedSailor.createAttributeSupplier());
         event.put(WLEntities.PHANTOM_DIVER.get(), PhantomDiver.createAttributeSupplier());
@@ -415,13 +415,13 @@ public class WLEventsEntityRegistration {
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
         // horses
-        event.register(WLEntities.SKELETON_HORSE.get(),
+        event.register(WLEntities.HORSE_SKELETON.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 SkeletonHorse::checkSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(WLEntities.ZOMBIE_HORSE.get(),
+        event.register(WLEntities.HORSE_ZOMBIE.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 ZombieHorse::checkSpawnRules,

@@ -68,13 +68,13 @@ public class ZombieHorse extends AUndeadHorse {
     public boolean killedEntity(@Nonnull ServerLevel level, @Nonnull LivingEntity entity, @Nonnull DamageSource damageSource) {
         boolean flag = super.killedEntity(level, entity, damageSource);
         if ((level.getDifficulty() == Difficulty.NORMAL || level.getDifficulty() == Difficulty.HARD) &&
-                entity instanceof AbstractHorse horse && EventHooks.canLivingConvert(entity, WLEntities.ZOMBIE_HORSE.get(), (timer) -> {
+                entity instanceof AbstractHorse horse && EventHooks.canLivingConvert(entity, WLEntities.HORSE_ZOMBIE.get(), (timer) -> {
         })) {
             if (level.getDifficulty() != Difficulty.HARD && this.random.nextBoolean()) {
                 return flag;
             }
 
-            if (this.convertToZombie(level, horse, WLEntities.ZOMBIE_HORSE.get())) {
+            if (this.convertToZombie(level, horse, WLEntities.HORSE_ZOMBIE.get())) {
                 flag = false;
             }
         }

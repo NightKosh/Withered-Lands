@@ -9,7 +9,7 @@
   ],
   "spawners": [
     {
-      "type": "withered_lands:zombie_horse",
+      "type": "withered_lands:horse_zombie",
       "weight": 15,
       "count": {
         "type": "minecraft:uniform",

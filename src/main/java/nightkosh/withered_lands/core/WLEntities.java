@@ -530,8 +530,8 @@ public class WLEntities {
                                     fromNamespaceAndPath(ModInfo.ID, "zombie_cat"))));
 
     // horses
-    public static final DeferredHolder<EntityType<?>, EntityType<SkeletonHorse>> SKELETON_HORSE =
-            ENTITY_TYPES_REGISTER.register("skeleton_horse",
+    public static final DeferredHolder<EntityType<?>, EntityType<SkeletonHorse>> HORSE_SKELETON =
+            ENTITY_TYPES_REGISTER.register("horse_skeleton",
                     () -> EntityType.Builder.of(SkeletonHorse::new, MobCategory.MONSTER)
                             .passengerAttachments(1.31875F)
                             .sized(1.3964844F, 1.6F)
@@ -539,10 +539,10 @@ public class WLEntities {
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "skeleton_horse"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "horse_skeleton"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<ZombieHorse>> ZOMBIE_HORSE =
-            ENTITY_TYPES_REGISTER.register("zombie_horse",
+    public static final DeferredHolder<EntityType<?>, EntityType<ZombieHorse>> HORSE_ZOMBIE =
+            ENTITY_TYPES_REGISTER.register("horse_zombie",
                     () -> EntityType.Builder.of(ZombieHorse::new, MobCategory.MONSTER)
                             .passengerAttachments(1.31875F)
                             .sized(1.3964844F, 1.6F)
@@ -550,7 +550,7 @@ public class WLEntities {
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "zombie_horse"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "horse_zombie"))));
 
     // underwater mobs
     public static final DeferredHolder<EntityType<?>, EntityType<DrownedSailor>> DROWNED_SAILOR =

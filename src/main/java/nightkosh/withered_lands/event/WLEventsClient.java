@@ -119,8 +119,8 @@ public class WLEventsClient {
             registerEntityRenderer(helper, WLEntities.SKELETON_CAT, SkeletonCatRenderer::new);
             registerEntityRenderer(helper, WLEntities.ZOMBIE_CAT, ZombieCatRenderer::new);
             // horses
-            registerEntityRenderer(helper, WLEntities.SKELETON_HORSE, SkeletonHorseRenderer::new);
-            registerEntityRenderer(helper, WLEntities.ZOMBIE_HORSE, ZombieHorseRenderer::new);
+            registerEntityRenderer(helper, WLEntities.HORSE_SKELETON, SkeletonHorseRenderer::new);
+            registerEntityRenderer(helper, WLEntities.HORSE_ZOMBIE, ZombieHorseRenderer::new);
             // underwater mobs
             registerEntityRenderer(helper, WLEntities.DROWNED_SAILOR, DrownedSailorRenderer::new);
             registerEntityRenderer(helper, WLEntities.PHANTOM_DIVER, PhantomDiverRenderer::new);

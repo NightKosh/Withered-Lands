@@ -253,11 +253,11 @@ For more information, look at "minecraft NeoForge" README.txt file (it's not inc
 ### Horses spawn:
 1. Skeleton horse
     ```
-        /summon withered_lands:skeleton_horse ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:horse_skeleton ~ ~ ~ {NoAI:1b}
     ``` 
 2. Zombie horse
     ```
-        /summon withered_lands:zombie_horse ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:horse_zombie ~ ~ ~ {NoAI:1b}
     ``` 
 
 ### Water mobs spawn:

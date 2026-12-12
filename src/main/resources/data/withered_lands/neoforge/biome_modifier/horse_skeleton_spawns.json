@@ -12,7 +12,7 @@
   ],
   "spawners": [
     {
-      "type": "withered_lands:skeleton_horse",
+      "type": "withered_lands:horse_skeleton",
       "weight": 15,
       "count": {
         "type": "minecraft:uniform",
