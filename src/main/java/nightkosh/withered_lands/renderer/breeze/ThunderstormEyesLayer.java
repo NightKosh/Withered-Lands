@@ -16,7 +16,7 @@ import nightkosh.withered_lands.core.WLTextures;
  */
 public class ThunderstormEyesLayer extends ABreezeEyesLayer {
 
-    private static final RenderType THUNDERSTORM_EYES = RenderTypes.breezeEyes(WLTextures.THUNDERSTORM_EYES);
+    private static final RenderType THUNDERSTORM_EYES = RenderTypes.breezeEyes(WLTextures.BREEZE_THUNDERSTORM_EYES);
 
     public ThunderstormEyesLayer(RenderLayerParent<BreezeRenderState, EntityModel<BreezeRenderState>> renderer, EntityModelSet modelSet) {
         super(renderer, modelSet);

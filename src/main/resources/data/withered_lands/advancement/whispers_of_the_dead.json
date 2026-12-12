@@ -2,7 +2,7 @@
   "parent": "withered_lands:the_wind_changes",
   "display": {
     "icon": {
-      "id": "withered_lands:dirge_gale_spawn_egg"
+      "id": "withered_lands:breeze_dirge_gale_spawn_egg"
     },
     "title": {
       "translate": "advancement.withered_lands.whispers_of_the_dead"
@@ -17,12 +17,12 @@
   },
   "sends_telemetry_event": true,
   "criteria": {
-    "withered_lands:dirge_gale": {
+    "withered_lands:breeze_dirge_gale": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:dirge_gale"
+            "minecraft:entity_type": "withered_lands:breeze_dirge_gale"
           },
           "type": "minecraft:entity_properties"
         }
@@ -32,7 +32,7 @@
   },
   "requirements": [
     [
-      "withered_lands:dirge_gale"
+      "withered_lands:breeze_dirge_gale"
     ]
   ]
 }

@@ -2,8 +2,8 @@
   "replace": false,
   "values": [
     "withered_lands:frozen_snowball",
-    "withered_lands:blizzard_wind_charge",
-    "withered_lands:sand_devil_wind_charge",
-    "withered_lands:dirge_gale_wind_charge"
+    "withered_lands:wind_charge_blizzard",
+    "withered_lands:wind_charge_sand_devil",
+    "withered_lands:wind_charge_dirge_gale"
   ]
 }

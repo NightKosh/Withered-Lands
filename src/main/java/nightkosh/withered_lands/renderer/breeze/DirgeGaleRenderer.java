@@ -34,7 +34,7 @@ public class DirgeGaleRenderer extends ABreezeRenderer {
     @Nonnull
     @Override
     public Identifier getTextureLocation(BreezeRenderState state) {
-        return WLTextures.DIRGE_GALE;
+        return WLTextures.BREEZE_DIRGE_GALE;
     }
 
 }

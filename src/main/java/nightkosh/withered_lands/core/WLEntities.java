@@ -356,8 +356,8 @@ public class WLEntities {
                                     fromNamespaceAndPath(ModInfo.ID, "skull_crawler_piglin"))));
 
     // breeze
-    public static final DeferredHolder<EntityType<?>, EntityType<Thunderstorm>> THUNDERSTORM =
-            ENTITY_TYPES_REGISTER.register("thunderstorm",
+    public static final DeferredHolder<EntityType<?>, EntityType<Thunderstorm>> BREEZE_THUNDERSTORM =
+            ENTITY_TYPES_REGISTER.register("breeze_thunderstorm",
                     () -> EntityType.Builder.of(Thunderstorm::new, MobCategory.MONSTER)
                             .sized(0.6F, 1.77F)
                             .eyeHeight(1.3452F)
@@ -365,10 +365,10 @@ public class WLEntities {
                             .fireImmune()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "thunderstorm"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "breeze_thunderstorm"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<Blizzard>> BLIZZARD =
-            ENTITY_TYPES_REGISTER.register("blizzard",
+    public static final DeferredHolder<EntityType<?>, EntityType<Blizzard>> BREEZE_BLIZZARD =
+            ENTITY_TYPES_REGISTER.register("breeze_blizzard",
                     () -> EntityType.Builder.of(Blizzard::new, MobCategory.MONSTER)
                             .immuneTo(BlockTags.SNOW_GOLEM_IMMUNE_TO)
                             .sized(0.6F, 1.77F)
@@ -376,20 +376,20 @@ public class WLEntities {
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "blizzard"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "breeze_blizzard"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<SandDevil>> SAND_DEVIL =
-            ENTITY_TYPES_REGISTER.register("sand_devil",
+    public static final DeferredHolder<EntityType<?>, EntityType<SandDevil>> BREEZE_SAND_DEVIL =
+            ENTITY_TYPES_REGISTER.register("breeze_sand_devil",
                     () -> EntityType.Builder.of(SandDevil::new, MobCategory.MONSTER)
                             .sized(0.6F, 1.77F)
                             .eyeHeight(1.3452F)
                             .notInPeaceful()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "sand_devil"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "breeze_sand_devil"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<DirgeGale>> DIRGE_GALE =
-            ENTITY_TYPES_REGISTER.register("dirge_gale",
+    public static final DeferredHolder<EntityType<?>, EntityType<DirgeGale>> BREEZE_DIRGE_GALE =
+            ENTITY_TYPES_REGISTER.register("breeze_dirge_gale",
                     () -> EntityType.Builder.of(DirgeGale::new, MobCategory.MONSTER)
                             .immuneTo(BlockTags.WITHER_SKELETON_IMMUNE_TO)
                             .sized(0.6F, 1.77F)
@@ -398,7 +398,7 @@ public class WLEntities {
                             .fireImmune()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "dirge_gale"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "breeze_dirge_gale"))));
 
     // ghosts
     public static final DeferredHolder<EntityType<?>, EntityType<HollowStalker>> GHOST_HOLLOW_STALKER =
@@ -822,8 +822,8 @@ public class WLEntities {
                                     Registries.ENTITY_TYPE,
                                     fromNamespaceAndPath(ModInfo.ID, "frozen_snowball"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<BlizzardWindCharge>> BLIZZARD_WIND_CHARGE =
-            ENTITY_TYPES_REGISTER.register("blizzard_wind_charge",
+    public static final DeferredHolder<EntityType<?>, EntityType<BlizzardWindCharge>> WIND_CHARGE_BLIZZARD =
+            ENTITY_TYPES_REGISTER.register("wind_charge_blizzard",
                     () -> EntityType.Builder.of(
                             (EntityType<BlizzardWindCharge> entityType, Level level) ->
                                     new BlizzardWindCharge(entityType, level),
@@ -835,10 +835,10 @@ public class WLEntities {
                             .noLootTable()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "blizzard_wind_charge"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "wind_charge_blizzard"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<SandDevilWindCharge>> SAND_DEVIL_WIND_CHARGE =
-            ENTITY_TYPES_REGISTER.register("sand_devil_wind_charge",
+    public static final DeferredHolder<EntityType<?>, EntityType<SandDevilWindCharge>> WIND_CHARGE_SAND_DEVIL =
+            ENTITY_TYPES_REGISTER.register("wind_charge_sand_devil",
                     () -> EntityType.Builder.of(
                             (EntityType<SandDevilWindCharge> entityType, Level level) ->
                                     new SandDevilWindCharge(entityType, level),
@@ -850,10 +850,10 @@ public class WLEntities {
                             .noLootTable()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "sand_devil_wind_charge"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "wind_charge_sand_devil"))));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<DirgeGaleWindCharge>> DIRGE_GALE_WIND_CHARGE =
-            ENTITY_TYPES_REGISTER.register("dirge_gale_wind_charge",
+    public static final DeferredHolder<EntityType<?>, EntityType<DirgeGaleWindCharge>> WIND_CHARGE_DIRGE_GALE =
+            ENTITY_TYPES_REGISTER.register("wind_charge_dirge_gale",
                     () -> EntityType.Builder.of(
                             (EntityType<DirgeGaleWindCharge> entityType, Level level) ->
                                     new DirgeGaleWindCharge(entityType, level),
@@ -866,7 +866,7 @@ public class WLEntities {
                             .fireImmune()
                             .build(ResourceKey.create(
                                     Registries.ENTITY_TYPE,
-                                    fromNamespaceAndPath(ModInfo.ID, "dirge_gale_wind_charge"))));
+                                    fromNamespaceAndPath(ModInfo.ID, "wind_charge_dirge_gale"))));
 
     public static void register(IEventBus eventBus) {
         ENTITY_TYPES_REGISTER.register(eventBus);

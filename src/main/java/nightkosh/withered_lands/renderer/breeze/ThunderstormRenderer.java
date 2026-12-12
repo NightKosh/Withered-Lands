@@ -33,7 +33,7 @@ public class ThunderstormRenderer extends ABreezeRenderer {
     @Nonnull
     @Override
     public Identifier getTextureLocation(BreezeRenderState state) {
-        return WLTextures.THUNDERSTORM;
+        return WLTextures.BREEZE_THUNDERSTORM;
     }
 
 }

@@ -24,7 +24,7 @@ public class BlizzardWindLayer extends ABreezeWindLayer {
     @Override
     @Nonnull
     protected Identifier getTextureLocation() {
-        return WLTextures.BLIZZARD_WIND;
+        return WLTextures.BREEZE_BLIZZARD_WIND;
     }
 
 }

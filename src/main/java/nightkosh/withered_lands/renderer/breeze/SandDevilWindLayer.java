@@ -24,7 +24,7 @@ public class SandDevilWindLayer extends ABreezeWindLayer {
     @Override
     @Nonnull
     protected Identifier getTextureLocation() {
-        return WLTextures.SAND_DEVIL_WIND;
+        return WLTextures.BREEZE_SAND_DEVIL_WIND;
     }
 
 }

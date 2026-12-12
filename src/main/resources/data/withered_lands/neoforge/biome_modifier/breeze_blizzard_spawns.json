@@ -18,7 +18,7 @@
   ],
   "spawners": [
     {
-      "type": "withered_lands:blizzard",
+      "type": "withered_lands:breeze_blizzard",
       "weight": 13,
       "count": 1
     }

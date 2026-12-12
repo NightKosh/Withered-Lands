@@ -167,19 +167,19 @@ For more information, look at "minecraft NeoForge" README.txt file (it's not inc
 ### Breezes spawn:
 1. Thunderstorm
     ```
-        /summon withered_lands:thunderstorm ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:breeze_thunderstorm ~ ~ ~ {NoAI:1b}
     ```
 2. Blizzard
     ```
-        /summon withered_lands:blizzard ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:breeze_blizzard ~ ~ ~ {NoAI:1b}
     ```
 3. Sand Devil
     ```
-        /summon withered_lands:sand_devil ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:breeze_sand_devil ~ ~ ~ {NoAI:1b}
     ```
 4. Dirge Gale
     ```
-        /summon withered_lands:dirge_gale ~ ~ ~ {NoAI:1b}
+        /summon withered_lands:breeze_dirge_gale ~ ~ ~ {NoAI:1b}
     ```
 
 ### Ghosts spawn:

@@ -97,10 +97,10 @@ public class WLEventsClient {
             registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_DROWNED, SkullCrawlerDrownedRenderer::new);
             registerEntityRenderer(helper, WLEntities.SKULL_CRAWLER_PIGLIN, SkullCrawlerPiglinRenderer::new);
             // breeze
-            registerEntityRenderer(helper, WLEntities.THUNDERSTORM, ThunderstormRenderer::new);
-            registerEntityRenderer(helper, WLEntities.BLIZZARD, BlizzardRenderer::new);
-            registerEntityRenderer(helper, WLEntities.SAND_DEVIL, SandDevilRenderer::new);
-            registerEntityRenderer(helper, WLEntities.DIRGE_GALE, DirgeGaleRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BREEZE_THUNDERSTORM, ThunderstormRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BREEZE_BLIZZARD, BlizzardRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BREEZE_SAND_DEVIL, SandDevilRenderer::new);
+            registerEntityRenderer(helper, WLEntities.BREEZE_DIRGE_GALE, DirgeGaleRenderer::new);
             // ghosts
             registerEntityRenderer(helper, WLEntities.GHOST_HOLLOW_STALKER, HollowStalkerRenderer::new);
             registerEntityRenderer(helper, WLEntities.GHOST_LOST_SOUL, LostSoulRenderer::new);
@@ -154,9 +154,9 @@ public class WLEventsClient {
 
             // projectiles
             registerEntityRenderer(helper, WLEntities.FROZEN_SNOWBALL, ThrownItemRenderer::new);
-            registerEntityRenderer(helper, WLEntities.BLIZZARD_WIND_CHARGE, ThrownItemRenderer::new);
-            registerEntityRenderer(helper, WLEntities.SAND_DEVIL_WIND_CHARGE, ThrownItemRenderer::new);
-            registerEntityRenderer(helper, WLEntities.DIRGE_GALE_WIND_CHARGE, ThrownItemRenderer::new);
+            registerEntityRenderer(helper, WLEntities.WIND_CHARGE_BLIZZARD, ThrownItemRenderer::new);
+            registerEntityRenderer(helper, WLEntities.WIND_CHARGE_SAND_DEVIL, ThrownItemRenderer::new);
+            registerEntityRenderer(helper, WLEntities.WIND_CHARGE_DIRGE_GALE, ThrownItemRenderer::new);
         });
     }
 

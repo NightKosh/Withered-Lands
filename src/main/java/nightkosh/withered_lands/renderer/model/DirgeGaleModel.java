@@ -19,7 +19,7 @@ import static net.minecraft.resources.Identifier.fromNamespaceAndPath;
 public class DirgeGaleModel extends EntityModel<BreezeRenderState> {
 
     public static final ModelLayerLocation LAYER = new ModelLayerLocation(
-            fromNamespaceAndPath(ModInfo.ID, "dirge_gale"), "main");
+            fromNamespaceAndPath(ModInfo.ID, "breeze_dirge_gale"), "main");
 
     public DirgeGaleModel(ModelPart modelPart) {
         super(modelPart);

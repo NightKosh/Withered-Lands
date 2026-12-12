@@ -61,17 +61,17 @@ public final class WLTextures {
     public static final Identifier DROWNED_SKULL_CRAWLER = fromNamespaceAndPath(ModInfo.ID, "textures/entity/crawler/drowned.png");
     public static final Identifier PIGLIN_SKULL_CRAWLER = fromNamespaceAndPath(ModInfo.ID, "textures/entity/crawler/piglin.png");
     // breeze
-    public static final Identifier THUNDERSTORM = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/thunderstorm/body.png");
-    public static final Identifier THUNDERSTORM_WIND = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/thunderstorm/wind.png");
-    public static final Identifier THUNDERSTORM_EYES = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/thunderstorm/eyes.png");
-    public static final Identifier BLIZZARD = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/blizzard/body.png");
-    public static final Identifier BLIZZARD_WIND = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/blizzard/wind.png");
-    public static final Identifier BLIZZARD_EYES = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/blizzard/eyes.png");
-    public static final Identifier SAND_DEVIL = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/sand_devil/body.png");
-    public static final Identifier SAND_DEVIL_WIND = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/sand_devil/wind.png");
-    public static final Identifier SAND_DEVIL_EYES = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/sand_devil/eyes.png");
-    public static final Identifier DIRGE_GALE = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/dirge_gale/body.png");
-    public static final Identifier DIRGE_GALE_WIND = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/dirge_gale/wind.png");
+    public static final Identifier BREEZE_THUNDERSTORM = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/thunderstorm/body.png");
+    public static final Identifier BREEZE_THUNDERSTORM_WIND = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/thunderstorm/wind.png");
+    public static final Identifier BREEZE_THUNDERSTORM_EYES = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/thunderstorm/eyes.png");
+    public static final Identifier BREEZE_BLIZZARD = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/blizzard/body.png");
+    public static final Identifier BREEZE_BLIZZARD_WIND = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/blizzard/wind.png");
+    public static final Identifier BREEZE_BLIZZARD_EYES = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/blizzard/eyes.png");
+    public static final Identifier BREEZE_SAND_DEVIL = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/sand_devil/body.png");
+    public static final Identifier BREEZE_SAND_DEVIL_WIND = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/sand_devil/wind.png");
+    public static final Identifier BREEZE_SAND_DEVIL_EYES = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/sand_devil/eyes.png");
+    public static final Identifier BREEZE_DIRGE_GALE = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/dirge_gale/body.png");
+    public static final Identifier BREEZE_DIRGE_GALE_WIND = fromNamespaceAndPath(ModInfo.ID, "textures/entity/breeze/dirge_gale/wind.png");
     // ghosts
     public static final Identifier GHOST_HOLLOW_STALKER = fromNamespaceAndPath(ModInfo.ID, "textures/entity/ghost/hollow_stalker.png");
     public static final Identifier GHOST_LOST_SOUL = fromNamespaceAndPath(ModInfo.ID, "textures/entity/ghost/lost_soul.png");

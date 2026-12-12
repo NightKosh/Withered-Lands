@@ -24,7 +24,7 @@ public class DirgeGaleWindLayer extends ABreezeWindLayer {
     @Override
     @Nonnull
     protected Identifier getTextureLocation() {
-        return WLTextures.DIRGE_GALE_WIND;
+        return WLTextures.BREEZE_DIRGE_GALE_WIND;
     }
 
 }

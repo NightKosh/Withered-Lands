@@ -16,7 +16,7 @@ import nightkosh.withered_lands.core.WLTextures;
  */
 public class SandDevilEyesLayer extends ABreezeEyesLayer {
 
-    private static final RenderType SAND_DEVIL_EYES = RenderTypes.breezeEyes(WLTextures.SAND_DEVIL_EYES);
+    private static final RenderType SAND_DEVIL_EYES = RenderTypes.breezeEyes(WLTextures.BREEZE_SAND_DEVIL_EYES);
 
     public SandDevilEyesLayer(RenderLayerParent<BreezeRenderState, EntityModel<BreezeRenderState>> renderer, EntityModelSet modelSet) {
         super(renderer, modelSet);

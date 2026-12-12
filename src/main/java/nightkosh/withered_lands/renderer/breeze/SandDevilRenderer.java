@@ -33,7 +33,7 @@ public class SandDevilRenderer extends ABreezeRenderer {
     @Nonnull
     @Override
     public Identifier getTextureLocation(BreezeRenderState state) {
-        return WLTextures.SAND_DEVIL;
+        return WLTextures.BREEZE_SAND_DEVIL;
     }
 
 }

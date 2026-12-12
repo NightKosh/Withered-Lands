@@ -85,10 +85,10 @@ public class WLTabs {
                         output.accept(WLItems.SKULL_CRAWLER_DROWNED_EGG.get());
                         output.accept(WLItems.SKULL_CRAWLER_PIGLIN_EGG.get());
                         // breeze
-                        output.accept(WLItems.THUNDERSTORM_EGG.get());
-                        output.accept(WLItems.BLIZZARD_EGG.get());
-                        output.accept(WLItems.SAND_DEVIL_EGG.get());
-                        output.accept(WLItems.DIRGE_GALE_EGG.get());
+                        output.accept(WLItems.BREEZE_THUNDERSTORM_EGG.get());
+                        output.accept(WLItems.BREEZE_BLIZZARD_EGG.get());
+                        output.accept(WLItems.BREEZE_SAND_DEVIL_EGG.get());
+                        output.accept(WLItems.BREEZE_DIRGE_GALE_EGG.get());
                         // ghosts
                         output.accept(WLItems.GHOST_HOLLOW_STALKER_EGG.get());
                         output.accept(WLItems.GHOST_LOST_SOUL_EGG.get());

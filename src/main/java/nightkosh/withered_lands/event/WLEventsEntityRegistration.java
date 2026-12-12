@@ -88,10 +88,10 @@ public class WLEventsEntityRegistration {
         event.put(WLEntities.SKULL_CRAWLER_DROWNED.get(), SkullCrawlerDrowned.createAttributeSupplier());
         event.put(WLEntities.SKULL_CRAWLER_PIGLIN.get(), SkullCrawlerPiglin.createAttributeSupplier());
         // breeze
-        event.put(WLEntities.THUNDERSTORM.get(), Thunderstorm.createAttributeSupplier());
-        event.put(WLEntities.BLIZZARD.get(), Blizzard.createAttributeSupplier());
-        event.put(WLEntities.SAND_DEVIL.get(), SandDevil.createAttributeSupplier());
-        event.put(WLEntities.DIRGE_GALE.get(), DirgeGale.createAttributeSupplier());
+        event.put(WLEntities.BREEZE_THUNDERSTORM.get(), Thunderstorm.createAttributeSupplier());
+        event.put(WLEntities.BREEZE_BLIZZARD.get(), Blizzard.createAttributeSupplier());
+        event.put(WLEntities.BREEZE_SAND_DEVIL.get(), SandDevil.createAttributeSupplier());
+        event.put(WLEntities.BREEZE_DIRGE_GALE.get(), DirgeGale.createAttributeSupplier());
         // ghosts
         event.put(WLEntities.GHOST_HOLLOW_STALKER.get(), HollowStalker.createAttributeSupplier());
         event.put(WLEntities.GHOST_LOST_SOUL.get(), LostSoul.createAttributeSupplier());
@@ -313,25 +313,25 @@ public class WLEventsEntityRegistration {
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
         // breeze
-        event.register(WLEntities.THUNDERSTORM.get(),
+        event.register(WLEntities.BREEZE_THUNDERSTORM.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 Thunderstorm::checkSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(WLEntities.BLIZZARD.get(),
+        event.register(WLEntities.BREEZE_BLIZZARD.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 Blizzard::checkSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(WLEntities.SAND_DEVIL.get(),
+        event.register(WLEntities.BREEZE_SAND_DEVIL.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 SandDevil::checkSpawnRules,
                 RegisterSpawnPlacementsEvent.Operation.OR);
 
-        event.register(WLEntities.DIRGE_GALE.get(),
+        event.register(WLEntities.BREEZE_DIRGE_GALE.get(),
                 SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
                 DirgeGale::checkSpawnRules,

@@ -116,17 +116,17 @@ public class WLItems {
             registerEgg(WLEntities.SKULL_CRAWLER_PIGLIN, "skull_crawler_piglin_spawn_egg");
 
     // breeze
-    public static final DeferredHolder<Item, Item> THUNDERSTORM_EGG =
-            registerEgg(WLEntities.THUNDERSTORM, "thunderstorm_spawn_egg");
+    public static final DeferredHolder<Item, Item> BREEZE_THUNDERSTORM_EGG =
+            registerEgg(WLEntities.BREEZE_THUNDERSTORM, "breeze_thunderstorm_spawn_egg");
 
-    public static final DeferredHolder<Item, Item> BLIZZARD_EGG =
-            registerEgg(WLEntities.BLIZZARD, "blizzard_spawn_egg");
+    public static final DeferredHolder<Item, Item> BREEZE_BLIZZARD_EGG =
+            registerEgg(WLEntities.BREEZE_BLIZZARD, "breeze_blizzard_spawn_egg");
 
-    public static final DeferredHolder<Item, Item> SAND_DEVIL_EGG =
-            registerEgg(WLEntities.SAND_DEVIL, "sand_devil_spawn_egg");
+    public static final DeferredHolder<Item, Item> BREEZE_SAND_DEVIL_EGG =
+            registerEgg(WLEntities.BREEZE_SAND_DEVIL, "breeze_sand_devil_spawn_egg");
 
-    public static final DeferredHolder<Item, Item> DIRGE_GALE_EGG =
-            registerEgg(WLEntities.DIRGE_GALE, "dirge_gale_spawn_egg");
+    public static final DeferredHolder<Item, Item> BREEZE_DIRGE_GALE_EGG =
+            registerEgg(WLEntities.BREEZE_DIRGE_GALE, "breeze_dirge_gale_spawn_egg");
 
     // ghosts
     public static final DeferredHolder<Item, Item> GHOST_HOLLOW_STALKER_EGG =

@@ -33,7 +33,7 @@ public class BlizzardRenderer extends ABreezeRenderer {
     @Nonnull
     @Override
     public Identifier getTextureLocation(BreezeRenderState state) {
-        return WLTextures.BLIZZARD;
+        return WLTextures.BREEZE_BLIZZARD;
     }
 
 }

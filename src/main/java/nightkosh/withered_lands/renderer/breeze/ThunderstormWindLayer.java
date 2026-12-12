@@ -2,7 +2,6 @@ package nightkosh.withered_lands.renderer.breeze;
 
 import net.minecraft.client.model.EntityModel;
 import net.minecraft.client.model.geom.EntityModelSet;
-import net.minecraft.client.model.monster.breeze.BreezeModel;
 import net.minecraft.client.renderer.entity.RenderLayerParent;
 import net.minecraft.client.renderer.entity.state.BreezeRenderState;
 import net.minecraft.resources.Identifier;
@@ -25,7 +24,7 @@ public class ThunderstormWindLayer extends ABreezeWindLayer {
     @Override
     @Nonnull
     protected Identifier getTextureLocation() {
-        return WLTextures.THUNDERSTORM_WIND;
+        return WLTextures.BREEZE_THUNDERSTORM_WIND;
     }
 
 }

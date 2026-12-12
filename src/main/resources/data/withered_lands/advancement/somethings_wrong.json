@@ -137,48 +137,48 @@
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:thunderstorm": {
+    "withered_lands:breeze_thunderstorm": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:thunderstorm"
+            "minecraft:entity_type": "withered_lands:breeze_thunderstorm"
           },
           "type": "minecraft:entity_properties"
         }
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:blizzard": {
+    "withered_lands:breeze_blizzard": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:blizzard"
+            "minecraft:entity_type": "withered_lands:breeze_blizzard"
           },
           "type": "minecraft:entity_properties"
         }
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:sand_devil": {
+    "withered_lands:breeze_sand_devil": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:sand_devil"
+            "minecraft:entity_type": "withered_lands:breeze_sand_devil"
           },
           "type": "minecraft:entity_properties"
         }
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "withered_lands:dirge_gale": {
+    "withered_lands:breeze_dirge_gale": {
       "conditions": {
         "entity": {
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "withered_lands:dirge_gale"
+            "minecraft:entity_type": "withered_lands:breeze_dirge_gale"
           },
           "type": "minecraft:entity_properties"
         }
@@ -246,10 +246,10 @@
       "withered_lands:creeper_deepslate",
       "withered_lands:illusioner",
       "withered_lands:killer_bunny",
-      "withered_lands:thunderstorm",
-      "withered_lands:blizzard",
-      "withered_lands:sand_devil",
-      "withered_lands:dirge_gale",
+      "withered_lands:breeze_thunderstorm",
+      "withered_lands:breeze_blizzard",
+      "withered_lands:breeze_sand_devil",
+      "withered_lands:breeze_dirge_gale",
       "withered_lands:fish_minnow",
       "withered_lands:fish_snowy_walleye",
       "withered_lands:fish_piranha",

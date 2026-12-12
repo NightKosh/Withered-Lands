@@ -36,7 +36,7 @@
   ],
   "spawners": [
     {
-      "type": "withered_lands:thunderstorm",
+      "type": "withered_lands:breeze_thunderstorm",
       "weight": 13,
       "count": 1
     }
