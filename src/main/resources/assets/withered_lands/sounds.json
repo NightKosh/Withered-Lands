@@ -1,7 +1,7 @@
 {
   "barghest.growl" : {
     "category": "hostile",
-    "subtitle": "barghest.growl",
+    "subtitle": "sound.barghest.growl",
     "sounds" : [{
       "name" : "withered_lands:wolf/barghest/growl",
       "stream" : true
@@ -9,7 +9,7 @@
   },
   "entity.drowned.growl" : {
     "category": "hostile",
-    "subtitle": "entity.drowned.growl",
+    "subtitle": "sound.entity.drowned.growl",
     "sounds" : [{
       "name" : "withered_lands:water/drowned/growl",
       "stream" : true
@@ -17,7 +17,7 @@
   },
   "entity.drowned.bubbles" : {
     "category": "hostile",
-    "subtitle": "entity.drowned.bubbles",
+    "subtitle": "sound.entity.drowned.bubbles",
     "sounds" : [{
       "name" : "withered_lands:water/drowned/bubbles",
       "stream" : true
@@ -25,7 +25,7 @@
   },
   "entity.swamp_thing.growl" : {
     "category": "hostile",
-    "subtitle": "entity.swamp_thing.growl",
+    "subtitle": "sound.entity.swamp_thing.growl",
     "sounds" : [{
       "name" : "withered_lands:swamp/swamp_thing/growl",
       "stream" : true
@@ -33,7 +33,7 @@
   },
   "entity.mummy.ambient" : {
     "category": "hostile",
-    "subtitle": "entity.mummy.ambient",
+    "subtitle": "sound.entity.mummy.ambient",
     "sounds" : [{
       "name" : "withered_lands:desert/mummy/ambient",
       "stream" : true
@@ -41,7 +41,7 @@
   },
   "entity.mummy.step" : {
     "category": "hostile",
-    "subtitle": "entity.mummy.step",
+    "subtitle": "sound.entity.mummy.step",
     "sounds" : [{
       "name" : "withered_lands:desert/mummy/step",
       "stream" : true
@@ -49,7 +49,7 @@
   },
   "entity.possessed_armor.step" : {
     "category": "hostile",
-    "subtitle": "entity.possessed_armor.step",
+    "subtitle": "sound.entity.possessed_armor.step",
     "sounds" : [
       {
         "name" : "withered_lands:other/possessed_armor/step1",
@@ -63,7 +63,7 @@
   },
   "entity.possessed_armor.hurt" : {
     "category": "hostile",
-    "subtitle": "entity.possessed_armor.hurt",
+    "subtitle": "sound.entity.possessed_armor.hurt",
     "sounds" : [{
       "name" : "withered_lands:other/possessed_armor/hurt",
       "stream" : true
@@ -71,7 +71,7 @@
   },
   "entity.hollow_stalker.ambient" : {
     "category": "hostile",
-    "subtitle": "entity.hollow_stalker.ambient",
+    "subtitle": "sound.entity.hollow_stalker.ambient",
     "sounds" : [
       {
         "name" : "withered_lands:ghost/hollow_stalker/ambient_1",
@@ -97,7 +97,7 @@
   },
   "entity.hollow_stalker.are_you_there" : {
     "category": "hostile",
-    "subtitle": "entity.hollow_stalker.are_you_there",
+    "subtitle": "sound.entity.hollow_stalker.are_you_there",
     "sounds" : [{
       "name" : "withered_lands:ghost/hollow_stalker/are_you_there",
       "stream" : true
@@ -105,7 +105,7 @@
   },
   "entity.hollow_stalker.extinguish" : {
     "category": "hostile",
-    "subtitle": "entity.hollow_stalker.extinguish",
+    "subtitle": "sound.entity.hollow_stalker.extinguish",
     "sounds" : [{
       "name" : "withered_lands:ghost/hollow_stalker/extinguish",
       "stream" : true
@@ -113,7 +113,7 @@
   },
   "entity.hollow_stalker.attack" : {
     "category": "hostile",
-    "subtitle": "entity.hollow_stalker.attack",
+    "subtitle": "sound.entity.hollow_stalker.attack",
     "sounds" : [{
       "name" : "withered_lands:ghost/hollow_stalker/attack",
       "stream" : true
@@ -121,7 +121,7 @@
   },
   "entity.hollow_stalker.death" : {
     "category": "hostile",
-    "subtitle": "entity.hollow_stalker.death",
+    "subtitle": "sound.entity.hollow_stalker.death",
     "sounds" : [{
       "name" : "withered_lands:ghost/hollow_stalker/death",
       "stream" : true
