@@ -29,6 +29,7 @@ public final class GameTests {
             "localization", LocalizationTests::run,
             "advancements", AdvancementTests::run,
             "resources", ResourceTests::run,
+            "loot_tables", LootTableTests::run,
             "fuel", FuelTests::run);
 
     static Identifier id(String path) {
