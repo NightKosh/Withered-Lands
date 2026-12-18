@@ -33,6 +33,7 @@ public final class GameTests {
             "spawns", SpawnTests::run,
             "structures", StructureTests::run,
             "sounds", SoundTests::run,
+            "enchantments", EnchantmentTests::run,
             "fuel", FuelTests::run);
 
     static Identifier id(String path) {
