@@ -31,6 +31,7 @@ public final class GameTests {
             "resources", ResourceTests::run,
             "loot_tables", LootTableTests::run,
             "spawns", SpawnTests::run,
+            "structures", StructureTests::run,
             "fuel", FuelTests::run);
 
     static Identifier id(String path) {
