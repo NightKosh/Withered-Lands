@@ -24,17 +24,18 @@ import java.util.function.Consumer;
 @EventBusSubscriber(modid = ModInfo.ID)
 public final class GameTests {
 
-    private static final Map<String, Consumer<GameTestHelper>> TESTS = Map.of(
-            "recipes", RecipeTests::run,
-            "localization", LocalizationTests::run,
-            "advancements", AdvancementTests::run,
-            "resources", ResourceTests::run,
-            "loot_tables", LootTableTests::run,
-            "spawns", SpawnTests::run,
-            "structures", StructureTests::run,
-            "sounds", SoundTests::run,
-            "enchantments", EnchantmentTests::run,
-            "fuel", FuelTests::run);
+    private static final Map<String, Consumer<GameTestHelper>> TESTS = Map.ofEntries(
+            Map.entry("recipes", RecipeTests::run),
+            Map.entry("localization", LocalizationTests::run),
+            Map.entry("advancements", AdvancementTests::run),
+            Map.entry("tags", TagTests::run),
+            Map.entry("resources", ResourceTests::run),
+            Map.entry("loot_tables", LootTableTests::run),
+            Map.entry("spawns", SpawnTests::run),
+            Map.entry("structures", StructureTests::run),
+            Map.entry("sounds", SoundTests::run),
+            Map.entry("enchantments", EnchantmentTests::run),
+            Map.entry("fuel", FuelTests::run));
 
     static Identifier id(String path) {
         return Identifier.fromNamespaceAndPath(ModInfo.ID, path);
