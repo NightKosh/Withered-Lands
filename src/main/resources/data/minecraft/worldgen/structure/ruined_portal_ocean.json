@@ -64,15 +64,6 @@
           }
         },
         {
-          "type": "withered_lands:jellyfish_yellow",
-          "weight": 50,
-          "count": {
-            "type": "minecraft:uniform",
-            "min_inclusive": 2,
-            "max_inclusive": 4
-          }
-        },
-        {
           "type": "withered_lands:jellyfish_green",
           "weight": 50,
           "count": {
