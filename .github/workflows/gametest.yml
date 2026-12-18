@@ -18,8 +18,8 @@ jobs:
           java-version: '25'
       - uses: gradle/actions/setup-gradle@v4
       - run: bash ./gradlew runGameTestServer --stacktrace
-      - name: Verify all eight Withered Lands suites ran
-        run: grep -F "Running test environment 'withered_lands:default' batch 0 (8 tests)" runs/gameTestServer/logs/latest.log
+      - name: Verify all nine Withered Lands suites ran
+        run: grep -F "Running test environment 'withered_lands:default' batch 0 (9 tests)" runs/gameTestServer/logs/latest.log
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
