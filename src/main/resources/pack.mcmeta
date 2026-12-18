@@ -3,7 +3,7 @@
     "description": {
       "text": "Resources used for Withered Lands mod"
     },
-    "forge:server_data_pack_format": 12,
-    "pack_format": 13
+    "min_format": [104, 0],
+    "max_format": [129, 0]
   }
 }
