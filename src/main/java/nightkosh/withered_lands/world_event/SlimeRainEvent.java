@@ -151,16 +151,18 @@ public class SlimeRainEvent {
                 var slime = (ASlime) SLIMES.getRandom(level.getRandom())
                         .orElse(WLEntities.SLIME_VERDANT.get())
                         .create(level, EntitySpawnReason.EVENT);
-                slime.addTag(ASlime.TAG_SLIME_RAIN);
-                slime.snapTo(pos.getX(), pos.getY(), pos.getZ());
-                slime.finalizeSpawn(level, level.getCurrentDifficultyAt(pos), EntitySpawnReason.EVENT, null);
-                slime.setSize(size, true);
-                if (WLConfigs.SLIME_RAIN_DROP_SLIME_CROWN.get() && size > 1 && level.getRandom().nextInt(1000) < 8) {//0.8%
-                    slime.swallowItem(new ItemStack(WLItems.SLIME_CROWN.get()));
-                } else {
-                    slime.tryToSwallowItem(WLConfigs.SLIME_RAIN_SWALLOWED_ITEMS_CHANCE_INCREASED.get());
+                if (slime != null) {
+                    slime.addTag(ASlime.TAG_SLIME_RAIN);
+                    slime.snapTo(pos.getX(), pos.getY(), pos.getZ());
+                    slime.finalizeSpawn(level, level.getCurrentDifficultyAt(pos), EntitySpawnReason.EVENT, null);
+                    slime.setSize(size, true);
+                    if (WLConfigs.SLIME_RAIN_DROP_SLIME_CROWN.get() && size > 1 && level.getRandom().nextInt(1000) < 8) {//0.8%
+                        slime.swallowItem(new ItemStack(WLItems.SLIME_CROWN.get()));
+                    } else {
+                        slime.tryToSwallowItem(WLConfigs.SLIME_RAIN_SWALLOWED_ITEMS_CHANCE_INCREASED.get());
+                    }
+                    level.addFreshEntity(slime);
                 }
-                level.addFreshEntity(slime);
             }
 
             markDirty.run();
