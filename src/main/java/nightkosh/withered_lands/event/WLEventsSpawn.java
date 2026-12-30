@@ -50,16 +50,17 @@ public class WLEventsSpawn {
                         LOGGER.info("EntityJoinLevelEvent triggered with Skeleton entity, going to replace it with custom one");
                     }
                     var newSkeleton = WLEntities.SKELETON.get().create(level, EntitySpawnReason.TRIGGERED);
-                    newSkeleton.snapTo(entity.getX(), entity.getY(), entity.getZ(),
-                            entity.getYRot(), entity.getXRot());
-                    newSkeleton.finalizeSpawn(serverLevel, serverLevel.getCurrentDifficultyAt(entity.blockPosition()),
-                            EntitySpawnReason.TRIGGERED, null);
+                    if (newSkeleton != null) {
+                        newSkeleton.snapTo(entity.getX(), entity.getY(), entity.getZ(),
+                                entity.getYRot(), entity.getXRot());
+                        newSkeleton.finalizeSpawn(serverLevel, serverLevel.getCurrentDifficultyAt(entity.blockPosition()),
+                                EntitySpawnReason.TRIGGERED, null);
 
-                    entity.discard();
-
-                    level.addFreshEntity(newSkeleton);
-
-                    event.setCanceled(true);
+                        if (level.addFreshEntity(newSkeleton)) {
+                            entity.discard();
+                            event.setCanceled(true);
+                        }
+                    }
                 }
             }
         } else if (WLConfigs.CREEPER_SPAWN.get() && entity instanceof Creeper && entity.getClass().equals(Creeper.class)) {
@@ -252,12 +253,11 @@ public class WLEventsSpawn {
                 LOGGER.info("RightClickBlock event triggered for {} chest.", chestNameLog);
                 LOGGER.info("Going to replace chest by Mimic!");
             }
-            event.setCanceled(true);
-            event.setCancellationResult(InteractionResult.FAIL);
-
-            Mimic.replaceChestByMimic(level, pos, event.getEntity(), type);
-
-            WLAdvancements.giveAdvancement(event.getEntity(), level, WLAdvancements.ITS_A_TRAP);
+            if (Mimic.replaceChestByMimic(level, pos, event.getEntity(), type)) {
+                event.setCanceled(true);
+                event.setCancellationResult(InteractionResult.FAIL);
+                WLAdvancements.giveAdvancement(event.getEntity(), level, WLAdvancements.ITS_A_TRAP);
+            }
         }
     }
 

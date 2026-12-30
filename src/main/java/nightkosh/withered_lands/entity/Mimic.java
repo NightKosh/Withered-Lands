@@ -237,16 +237,10 @@ public class Mimic extends AMonster implements IJumpingCube {
         return 1;
     }
 
-    public static void replaceChestByMimic(ServerLevel level, BlockPos pos, Player player, Type type) {
+    public static boolean replaceChestByMimic(ServerLevel level, BlockPos pos, Player player, Type type) {
         var mimic = WLEntities.MIMIC.get().create(level, EntitySpawnReason.TRIGGERED);
         if (mimic != null) {
-            level.removeBlockEntity(pos);
-            level.setBlock(pos, Blocks.AIR.defaultBlockState(), 3);
-
-            mimic.setPosRaw(pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5);
-
-            level.addFreshEntity(mimic);
-
+            mimic.setPos(pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5);
             mimic.setType(type);
             mimic.setPersistenceRequired();
             mimic.setHiding(false);
@@ -255,7 +249,14 @@ public class Mimic extends AMonster implements IJumpingCube {
             mimic.setLastHurtByMob(player);
 
             mimic.lookAt(player, 360, 360);
+
+            if (level.addFreshEntity(mimic)) {
+                level.removeBlockEntity(pos);
+                level.setBlock(pos, Blocks.AIR.defaultBlockState(), 3);
+                return true;
+            }
         }
+        return false;
     }
 
     public static AttributeSupplier createAttributeSupplier() {
